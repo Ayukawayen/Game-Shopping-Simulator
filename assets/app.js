@@ -175,7 +175,7 @@ function coverSvg(game, uid) {
 function reviewLabel(g) {
   if (!g.released) return "即將推出";
   const pct = g.reviewPct || 0;
-  const word = pct >= 90 ? "極度好評" : pct >= 80 ? "大多好評" : pct >= 70 ? "褒貶不一" : "評價普通";
+  const word = pct >= 95 ? "壓倒性好評" : pct >= 85 ? "極度好評" : pct >= 75 ? "大致好評" : pct >= 65 ? "褒貶不一" : "大致負評";
   return `${word} ${pct}%（${(g.reviewCount || 0).toLocaleString()}）`;
 }
 function gameCardHtml(g, uid) {
@@ -268,8 +268,8 @@ function storeHtml() {
     const sale = world.activeSale;
     html += `<div class="sale-banner">
       <h1>${sale ? esc(sale.name) : "Vault 商店"}</h1>
-      <p>${sale ? `特賣至 ${esc(sale.endsOn)}，還剩 ${sale.daysLeft} 天。買了就是買了。`
-                : "虛構遊戲上架中，買了就是買了。"}</p>
+      <p>${sale ? `特賣至 ${esc(sale.endsOn)}，還剩 ${sale.daysLeft} 天。買了不玩，也是一種收藏。`
+                : "虛構遊戲上架中。買了不玩，也是一種收藏。"}</p>
       ${world.nextSale ? `<p class="next-sale">下一檔：${esc(world.nextSale.name)}（${esc(world.nextSale.startsOn)} 起）</p>` : ""}
       ${world.publisherSales && world.publisherSales.length ? `<div class="publisher-sales">${
         world.publisherSales.map(s => `<span class="chip">${esc(s.name)}${s.endsOn ? " · 至 " + esc(s.endsOn) : ""}</span>`).join("")
@@ -278,12 +278,12 @@ function storeHtml() {
 
     const deals = games.filter(g => g.released && g.discountPct > 0)
       .sort((a, b) => b.discountPct - a.discountPct || b.chartScore - a.chartScore).slice(0, 8);
-    if (deals.length) html += sectionHtml("特別優惠", "折扣最深的幾款",
+    if (deals.length) html += sectionHtml("特別優惠", "折扣最深，囤起來最划算",
       `<div class="card-grid">${deals.map(g => gameCardHtml(g, "deal")).join("")}</div>`);
 
     const fresh = games.filter(g => g.released)
       .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate)).slice(0, 8);
-    if (fresh.length) html += sectionHtml("新上架", "最近發行的遊戲",
+    if (fresh.length) html += sectionHtml("新上架", "剛出爐，還沒開始積灰塵",
       `<div class="card-grid">${fresh.map(g => gameCardHtml(g, "new")).join("")}</div>`);
 
     const chart = games.filter(g => g.released)
@@ -301,12 +301,12 @@ function storeHtml() {
 
     const bundles = world.bundles.slice()
       .sort((a, b) => (b.boosted - a.boosted) || b.extraPct - a.extraPct).slice(0, 6);
-    if (bundles.length) html += sectionHtml("包裹特價", "只付你還沒擁有的部分",
+    if (bundles.length) html += sectionHtml("包裹特價", "一次囤一整包，只付你還沒擁有的部分",
       `<div class="card-grid">${bundles.map(bundleCardHtml).join("")}</div>`);
 
     const upcoming = games.filter(g => !g.released)
       .sort((a, b) => a.releaseDate.localeCompare(b.releaseDate)).slice(0, 8);
-    if (upcoming.length) html += sectionHtml("即將推出", "先放進願望清單",
+    if (upcoming.length) html += sectionHtml("即將推出", "先放進願望清單，預約囤積",
       `<div class="card-grid">${upcoming.map(g => gameCardHtml(g, "soon")).join("")}</div>`);
   }
 
@@ -325,10 +325,10 @@ function storeHtml() {
     </select>
   </div>`;
   html += sectionHtml(query ? `搜尋結果：「${query}」` : "瀏覽全部遊戲",
-    `共 ${browse.length} 款`,
+    `共 ${browse.length} 款，慢慢挑，反正買了也不玩`,
     controls + (browse.length
       ? `<div class="card-grid">${browse.map(g => gameCardHtml(g, "all")).join("")}</div>`
-      : `<div class="empty">找不到符合的遊戲，換個關鍵字或類型試試。</div>`));
+      : `<div class="empty">沒有符合條件的遊戲。換個關鍵字，或等明天新遊戲上架。</div>`));
   return html;
 }
 
@@ -350,7 +350,7 @@ function openDetail(gameId) {
   else if (carted) buyBtn = `<button class="btn btn-big btn-ghost on" data-action="goto-cart">已在購物車</button>`;
   else buyBtn = `<button class="btn btn-big btn-buy" data-action="add-cart" data-type="game" data-id="${g.id}">加入購物車</button>`;
 
-  const dlcHtml = dlcs.length ? `<h3>DLC 與附加內容</h3>` + dlcs.map(d => {
+  const dlcHtml = dlcs.length ? `<h3>此遊戲的 DLC</h3><p class="muted">本體都還沒玩，DLC 先買起來放著，也是一種完整。</p>` + dlcs.map(d => {
     const dOwned = isOwned("dlc", d.id);
     const dCarted = inCart("dlc", d.id);
     let btn;
@@ -375,6 +375,7 @@ function openDetail(gameId) {
       <button class="close-btn" data-action="close-modal" aria-label="關閉">✕</button></div>
     <div class="card-meta">${esc(g.genreLabel)} · ${reviewLabel(g)}</div>
     <p style="margin:0">${esc(g.description)}</p>
+    <p class="muted" style="margin:0">本商店只負責賣，不負責玩。買回去之後，它會與收藏庫裡的其他同伴一起積灰塵。</p>
     <div class="muted">發行商：${esc(g.publisherName)}　·　發行日期：${esc(g.releaseDate)}${g.sequelOf ? "　·　續作" : ""}</div>
     <div class="tag-row">${(g.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
     <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
@@ -400,8 +401,8 @@ function closeModal() { $("#modal-root").innerHTML = ""; currentDetailId = null;
 function wishlistHtml() {
   const items = save.wishlist.map(w => ({ w, g: gameById.get(w.id) })).filter(x => x.g);
   let html = `<h1 class="page-title">願望清單</h1>
-    <p class="page-sub">放著等降價，降了會在這裡標出來。共 ${items.length} 款。</p>`;
-  if (!items.length) return html + `<div class="empty">願望清單是空的，去商店逛逛吧。</div>`;
+    <p class="page-sub">想買但還在等特價的先放這裡。機會難得，雖然買了也不會玩。共 ${items.length} 款。</p>`;
+  if (!items.length) return html + `<div class="empty">願望清單是空的。把想買但還在等特價的遊戲放進來，降價時商店會提醒你。</div>`;
   html += `<div class="list-rows">` + items.map(({ w, g }) => {
     const owned = isOwned("game", g.id);
     const dropped = g.released && g.currentPrice < w.priceSeen;
@@ -434,9 +435,9 @@ function wishlistHtml() {
 /* ---------------- 購物車 ---------------- */
 function cartHtml() {
   let html = `<h1 class="page-title">購物車</h1>
-    <p class="page-sub">價格永遠是目前的現價，放多久都可以。</p>`;
+    <p class="page-sub">價格永遠以結帳當下的現價計算；放著不買也沒關係，特價結束了它會自己漲回去。</p>`;
   const rows = save.cart.map(item => ({ item, info: cartItemInfo(item) })).filter(x => x.info);
-  if (!rows.length) return html + `<div class="empty">購物車是空的。買遊戲就是這個遊戲的玩法，去商店挑幾款吧。</div>`;
+  if (!rows.length) return html + `<div class="empty">購物車是空的。特賣不會等人——雖然它每隔幾個月就會回來一次。</div>`;
   let total = 0, listTotal = 0;
   html += `<div class="list-rows">` + rows.map(({ item, info }) => {
     total += info.price; listTotal += info.listPrice;
@@ -462,13 +463,13 @@ function cartHtml() {
   }).join("") + `</div>`;
   const savedAmt = listTotal - total;
   html += `<div class="cart-summary">
-    <div class="row"><span>定價總計</span><span>${money(listTotal)}</span></div>
-    ${savedAmt > 0 ? `<div class="row saved-note"><span>省下</span><span>-${money(savedAmt)}</span></div>` : ""}
-    <div class="row total"><span>應付總計</span><span>${total === 0 ? "免費" : money(total)}</span></div>
+    <div class="row"><span>定價合計</span><span>${money(listTotal)}</span></div>
+    ${savedAmt > 0 ? `<div class="row saved-note"><span>特價省下</span><span>-${money(savedAmt)}</span></div>` : ""}
+    <div class="row total"><span>總計</span><span>${total === 0 ? "免費" : money(total)}</span></div>
     <div style="display:flex;justify-content:flex-end;margin-top:6px">
-      <button class="btn btn-buy btn-big" data-action="checkout">結帳</button>
+      <button class="btn btn-buy btn-big" data-action="checkout">一鍵結帳</button>
     </div>
-    <div class="muted">一鍵完成，不用填任何資料。購買後兩小時內可退款。</div>
+    <div class="muted">點下去就完成購入，不用選付款方式。後悔了嗎？購買後兩小時內可退款。</div>
   </div>`;
   return html;
 }
@@ -518,9 +519,9 @@ function checkout() {
   const totalPaid = receipt.reduce((s, p) => s + p.pricePaid, 0);
   const totalList = receipt.reduce((s, p) => s + p.listPrice, 0);
   openModal(`<div class="modal-body">
-    <div class="modal-head"><h2>購買完成</h2>
+    <div class="modal-head"><h2>購買完成！</h2>
       <button class="close-btn" data-action="close-modal" aria-label="關閉">✕</button></div>
-    <p class="muted" style="margin:0">收據 · ${fmtDateTimeFull(now)} · 已加入收藏庫（不提供遊玩，買到就是賺到）</p>
+    <p class="muted" style="margin:0">收據 · ${fmtDateTimeFull(now)} · 已加入收藏庫，開始積灰塵。後悔了嗎？兩小時內可在收藏庫退款</p>
     <div>${receipt.map(p => `<div class="receipt-row">
       <span>${esc(p.title)}${p.viaBundle ? `<span class="muted">（${esc(p.viaBundle)}）</span>` : ""}</span>
       <span>${p.pricePaid === 0 ? "免費" : money(p.pricePaid)}</span></div>`).join("")}
@@ -529,7 +530,7 @@ function checkout() {
       <span>總計${totalList > totalPaid ? `（省下 ${money(totalList - totalPaid)}）` : ""}</span>
       <span>${totalPaid === 0 ? "免費" : money(totalPaid)}</span></div>
     <div style="display:flex;gap:10px;justify-content:flex-end">
-      <button class="btn btn-ghost" data-action="goto-library">查看收藏庫</button>
+      <button class="btn btn-ghost" data-action="goto-library">去收藏庫看看</button>
       <button class="btn btn-buy" data-action="close-modal">繼續逛商店</button>
     </div>
   </div>`);
@@ -549,8 +550,8 @@ function libraryHtml() {
   const games = owned.filter(p => p.itemType === "game");
   const dlcs = owned.filter(p => p.itemType === "dlc");
   let html = `<h1 class="page-title">收藏庫</h1>
-    <p class="page-sub">共 ${games.length} 款遊戲、${dlcs.length} 個 DLC。收藏就是目的，不提供遊玩。</p>`;
-  if (!owned.length) return html + `<div class="empty">收藏庫還是空的。去商店買第一款吧。</div>`;
+    <p class="page-sub">共 ${games.length} 款遊戲、${dlcs.length} 個 DLC。未遊玩率 100%。它們被買下來的那一刻，任務就已經完成了。</p>`;
+  if (!owned.length) return html + `<div class="empty">收藏庫空空如也——算是還沒開始玩。去商店買第一款吧。</div>`;
   const rowHtml = p => {
     const g = gameById.get(p.gameId);
     const cd = refundCountdown(p);
@@ -566,6 +567,7 @@ function libraryHtml() {
       <div class="list-side">
         ${cd ? `<button class="btn btn-danger" data-action="refund" data-purchase="${p.id}">退款</button>`
              : `<span class="muted">已收藏</span>`}
+        <button class="btn btn-ghost" data-action="play">遊玩</button>
       </div>
     </div>`;
   };
@@ -576,16 +578,18 @@ function libraryHtml() {
 
 /* ---------------- 統計 ---------------- */
 const ACHIEVEMENTS = [
-  { name: "第一次入手", desc: "完成第一筆購買", test: s => s.purchaseCount >= 1 },
-  { name: "收藏家", desc: "擁有 10 款遊戲", test: s => s.ownedGames >= 10 },
-  { name: "收藏大戶", desc: "擁有 50 款遊戲", test: s => s.ownedGames >= 50 },
-  { name: "折扣獵人", desc: "單筆折扣達 75% 以上", test: s => s.biggestDiscountPct >= 75 },
-  { name: "免費仔", desc: "免費入手一款遊戲", test: s => s.freeCount >= 1 },
-  { name: "包裹拆解者", desc: "經由包裹入手一款遊戲", test: s => s.bundleCount >= 1 },
-  { name: "DLC 收藏家", desc: "擁有 5 個 DLC", test: s => s.ownedDlcs >= 5 },
-  { name: "反悔專家", desc: "完成一次退款", test: s => s.refundCount >= 1 },
-  { name: "精打細算", desc: "累計省下 NT$ 10,000", test: s => s.totalSaved >= 10000 },
-  { name: "豪擲千金", desc: "累計花費 NT$ 20,000", test: s => s.totalSpent >= 20000 }
+  { name: "初次囤積", desc: "完成第一筆購買", test: s => s.purchaseCount >= 1 },
+  { name: "小有規模", desc: "擁有 10 款遊戲", test: s => s.ownedGames >= 10 },
+  { name: "收藏大戶", desc: "擁有 25 款遊戲", test: s => s.ownedGames >= 25 },
+  { name: "傳說中的積壓", desc: "擁有 50 款遊戲", test: s => s.ownedGames >= 50 },
+  { name: "五位數玩家", desc: "累計花費 NT$ 10,000", test: s => s.totalSpent >= 10000 },
+  { name: "特賣獵人", desc: "單筆折扣達 75% 以上", test: s => s.biggestDiscountPct >= 75 },
+  { name: "包裹收藏家", desc: "經由包裹入手一款遊戲", test: s => s.bundleCount >= 1 },
+  { name: "DLC 也有份", desc: "擁有 5 個 DLC", test: s => s.ownedDlcs >= 5 },
+  { name: "願望清單管理員", desc: "願望清單放滿 10 款", test: s => s.wishlistCount >= 10 },
+  { name: "冷靜下來", desc: "完成一次退款", test: s => s.refundCount >= 1 },
+  { name: "免費的最貴", desc: "免費入手一款遊戲", test: s => s.freeCount >= 1 },
+  { name: "精打細算", desc: "累計省下 NT$ 10,000", test: s => s.totalSaved >= 10000 }
 ];
 function computeStats() {
   const active = save.purchases.filter(p => !p.refunded);
@@ -613,6 +617,7 @@ function computeStats() {
     biggestDiscountPct: active.reduce((m, p) => Math.max(m, p.discountPct || 0), 0),
     freeCount: active.filter(p => p.pricePaid === 0).length,
     bundleCount: active.filter(p => p.viaBundle).length,
+    wishlistCount: save.wishlist.length,
     byGenre: [...byGenre.values()].sort((a, b) => b.spent - a.spent),
     byPublisher: [...byPublisher.values()].sort((a, b) => b.spent - a.spent)
   };
@@ -628,17 +633,18 @@ function barRowsHtml(rows) {
 function statsHtml() {
   const s = computeStats();
   const boxes = [
-    [money(s.totalSpent), "總花費"], [money(s.totalSaved), "累計省下"],
+    [money(s.totalSpent), "累計消費"], [money(s.totalSaved), "特價省下"],
     [s.ownedGames, "擁有遊戲"], [s.ownedDlcs, "擁有 DLC"],
     [s.purchaseCount, "購買次數"], [s.refundCount, "退款次數"],
-    [s.avgDiscountPct + "%", "平均折扣"], [s.biggestDiscountPct + "%", "最大單筆折扣"]
+    [s.avgDiscountPct + "%", "平均折扣"], [s.biggestDiscountPct + "%", "最大折扣"],
+    ["0 小時", "遊玩時數（永遠）"], ["100%", "未遊玩率（完美的紀錄）"]
   ];
   let html = `<h1 class="page-title">購買統計</h1>
-    <p class="page-sub">買遊戲的成績單。金錢無限，這裡只看戰績。</p>
+    <p class="page-sub">囤積的成績單。金錢無限，這裡只看戰績——和灰塵的厚度。</p>
     <div class="stat-grid">${boxes.map(([num, label]) =>
       `<div class="stat-box"><div class="num">${num}</div><div class="label">${label}</div></div>`).join("")}</div>`;
-  html += sectionHtml("依類型", "", barRowsHtml(s.byGenre));
-  html += sectionHtml("依發行商", "", barRowsHtml(s.byPublisher.slice(0, 10)));
+  html += sectionHtml("依類型", "哪一類積得最多", barRowsHtml(s.byGenre));
+  html += sectionHtml("依發行商", "向誰貢獻最多", barRowsHtml(s.byPublisher.slice(0, 10)));
   html += sectionHtml("成就", `${ACHIEVEMENTS.filter(a => a.test(s)).length} / ${ACHIEVEMENTS.length} 已解鎖`,
     `<div class="ach-grid">${ACHIEVEMENTS.map(a => {
       const un = a.test(s);
@@ -658,9 +664,9 @@ function statsHtml() {
         <td>${p.discountPct ? "-" + p.discountPct + "%" : "—"}</td>
         <td>${p.refunded ? "已退款" : "已收藏"}</td></tr>`).join("")}</tbody></table></div>`
     : `<div class="empty">尚無購買紀錄。</div>`);
-  html += `<section class="section"><div class="section-head"><h2>帳戶</h2></div>
-    <p class="muted">重置會清除收藏庫、願望清單、購物車與購買紀錄，世界資料不受影響。</p>
-    <button class="btn btn-danger" data-action="reset">重置帳戶</button></section>`;
+  html += `<section class="section"><div class="section-head"><h2>危險區域</h2></div>
+    <p class="muted">重置遊戲會把收藏庫、願望清單、購物車與購買紀錄全部歸零，重新開始囤積。世界資料不受影響，仍每天 18:30（台北時間）更新。</p>
+    <button class="btn btn-danger" data-action="reset">重置遊戲</button></section>`;
   return html;
 }
 
@@ -698,8 +704,8 @@ function setView(v) {
 
 /* ---------------- 動作 ---------------- */
 function addToCart(type, id) {
-  if (inCart(type, id)) { toast("已經在購物車裡了。"); return; }
-  if (type !== "bundle" && isOwned(type, id)) { toast("已經擁有，不能重複購買。", "bad"); return; }
+  if (inCart(type, id)) { toast("這款已經在購物車裡了。"); return; }
+  if (type !== "bundle" && isOwned(type, id)) { toast("這款遊戲已經在你的收藏庫裡了。", "bad"); return; }
   const info = cartItemInfo({ type, id });
   if (!info) { toast("找不到這個項目。", "bad"); return; }
   if (type === "game" && !info.game.released) { toast("尚未發行，先放進願望清單吧。", "bad"); return; }
@@ -707,7 +713,7 @@ function addToCart(type, id) {
   if (type === "bundle" && !info.calc.unowned.length) { toast("包裹內容已全部擁有。", "bad"); return; }
   save.cart.push({ type, id });
   persist();
-  toast(`已加入購物車：${info.title}`, "good");
+  toast(`已將「${info.title}」加入購物車`, "good");
   render();
   if (currentDetailId) openDetail(currentDetailId);
 }
@@ -716,10 +722,10 @@ function toggleWish(id) {
   if (!g) return;
   if (inWishlist(id)) {
     save.wishlist = save.wishlist.filter(w => w.id !== id);
-    toast(`已移出願望清單：${g.title}`);
+    toast(`已將《${g.title}》移出願望清單`);
   } else {
     save.wishlist.push({ id, priceSeen: g.currentPrice });
-    toast(`已加入願望清單：${g.title}`, "good");
+    toast(`已將《${g.title}》加入願望清單`, "good");
   }
   persist();
   render();
@@ -731,7 +737,7 @@ function refund(purchaseId) {
   if (Date.now() > p.refundDeadlineMs) { toast("已超過兩小時退款期限。", "bad"); render(); return; }
   p.refunded = true;
   persist();
-  toast(`已退款：${p.title}（${p.pricePaid === 0 ? "免費" : money(p.pricePaid)}）`, "good");
+  toast(`已退款 ${p.pricePaid === 0 ? "免費" : money(p.pricePaid)}：「${p.title}」已移出收藏庫`, "good");
   render();
 }
 document.addEventListener("click", e => {
@@ -752,16 +758,17 @@ document.addEventListener("click", e => {
     case "goto-library": setView("library"); break;
     case "checkout": checkout(); break;
     case "refund": refund(Number(el.dataset.purchase)); break;
+    case "play": toast("買了就是玩過了。本商店不提供遊玩功能。"); break;
     case "genre": genreFilter = el.dataset.genre; render(); break;
     case "close-modal": case "backdrop": closeModal(); break;
     case "retry-load": loadWorld(); break;
     case "reset":
-      if (window.confirm("確定要重置帳戶嗎？收藏庫、願望清單、購物車與購買紀錄都會清除。")) {
+      if (window.confirm("確定要重置遊戲嗎？收藏庫、願望清單、購物車與購買紀錄都會歸零，重新開始囤積。")) {
         const keepDate = save.lastSeenWorldDate;
         save = emptySave();
         save.lastSeenWorldDate = keepDate;
         save.seenUpdateReportFor = world ? world.worldDate : null;
-        persist(); closeModal(); toast("帳戶已重置。", "good"); render();
+        persist(); closeModal(); toast("已歸零。新的囤積，從第一款開始。", "good"); render();
       }
       break;
   }
@@ -813,7 +820,7 @@ function maybeShowUpdateReport() {
       <button class="close-btn" data-action="close-modal" aria-label="關閉">✕</button></div>
     ${reportHtml}${eventsHtml}${dropsHtml}
     <div style="display:flex;justify-content:flex-end">
-      <button class="btn btn-buy" data-action="close-modal">開始逛商店</button></div>
+      <button class="btn btn-buy" data-action="close-modal">開始囤積</button></div>
   </div>`);
 }
 
@@ -833,7 +840,7 @@ function applyWorld(data, fromCache) {
   maybeShowUpdateReport();
 }
 async function loadWorld() {
-  $("#app").innerHTML = `<div class="loading"><div class="loading-mark">V</div><p>正在讀取世界資料…</p></div>`;
+  $("#app").innerHTML = `<div class="loading"><div class="loading-mark">V</div><p>商店開門中…</p></div>`;
   try {
     const res = await fetch(`data/world.json?v=${Date.now()}`, { cache: "no-cache" });
     if (!res.ok) throw new Error("HTTP " + res.status);
@@ -846,12 +853,12 @@ async function loadWorld() {
     try { cached = JSON.parse(localStorage.getItem(WORLD_CACHE_KEY)); } catch (e) { cached = null; }
     if (cached && Array.isArray(cached.games)) {
       applyWorld(cached, true);
-      toast("連不上世界資料，先用上次的快取。", "bad");
+      toast("商店暫時連不上，先用上次的快取開門。", "bad");
     } else {
       $("#app").innerHTML = `<div class="error-box">
-        <h2>讀不到世界資料</h2>
-        <p class="muted">data/world.json 載入失敗（${esc(err.message)}），也沒有可用的快取。</p>
-        <button class="btn btn-buy btn-big" data-action="retry-load">重試</button></div>`;
+        <h2>商店暫時無法載入</h2>
+        <p class="muted">世界資料（data/world.json）載入失敗（${esc(err.message)}），也沒有可用的快取。</p>
+        <button class="btn btn-buy btn-big" data-action="retry-load">重新載入</button></div>`;
     }
   }
 }
