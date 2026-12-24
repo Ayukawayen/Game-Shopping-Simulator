@@ -675,7 +675,7 @@ function render() {
   $("#world-clock").innerHTML =
     `世界日期 <b>${esc(world.worldDate)}</b><br>下次更新 ${fmtDateTime(world.nextUpdateAtMs)}`;
   $("#footer-world").textContent =
-    `世界資料版本 ${world.worldDate}${usingCache ? "（離線快取）" : ""} · 每天正午 12:00（台北時間）更新`;
+    `世界資料版本 ${world.worldDate}${usingCache ? "（離線快取）" : ""} · 每天 18:30（台北時間）更新`;
   const app = $("#app");
   app.innerHTML = view === "store" ? storeHtml()
     : view === "library" ? libraryHtml()
