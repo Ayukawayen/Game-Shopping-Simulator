@@ -268,8 +268,8 @@ function storeHtml() {
     const sale = world.activeSale;
     html += `<div class="sale-banner">
       <h1>${sale ? esc(sale.name) : "Vault 商店"}</h1>
-      <p>${sale ? `特賣至 ${esc(sale.endsOn)}，還剩 ${sale.daysLeft} 天。買了就是買了。`
-                : "虛構遊戲上架中，買了就是買了。"}</p>
+      <p>${sale ? `特賣至 ${esc(sale.endsOn)}，還剩 ${sale.daysLeft} 天。只買，不玩——買了就是買了。`
+                : "虛構遊戲上架中。只買，不玩——買了就是買了。"}</p>
       ${world.nextSale ? `<p class="next-sale">下一檔：${esc(world.nextSale.name)}（${esc(world.nextSale.startsOn)} 起）</p>` : ""}
       ${world.publisherSales && world.publisherSales.length ? `<div class="publisher-sales">${
         world.publisherSales.map(s => `<span class="chip">${esc(s.name)}${s.endsOn ? " · 至 " + esc(s.endsOn) : ""}</span>`).join("")
@@ -436,7 +436,7 @@ function cartHtml() {
   let html = `<h1 class="page-title">購物車</h1>
     <p class="page-sub">價格永遠是目前的現價，放多久都可以。</p>`;
   const rows = save.cart.map(item => ({ item, info: cartItemInfo(item) })).filter(x => x.info);
-  if (!rows.length) return html + `<div class="empty">購物車是空的。買遊戲就是這個遊戲的玩法，去商店挑幾款吧。</div>`;
+  if (!rows.length) return html + `<div class="empty">購物車是空的。只買，不玩——買遊戲就是這個遊戲的玩法，去商店挑幾款吧。</div>`;
   let total = 0, listTotal = 0;
   html += `<div class="list-rows">` + rows.map(({ item, info }) => {
     total += info.price; listTotal += info.listPrice;
@@ -520,7 +520,7 @@ function checkout() {
   openModal(`<div class="modal-body">
     <div class="modal-head"><h2>購買完成</h2>
       <button class="close-btn" data-action="close-modal" aria-label="關閉">✕</button></div>
-    <p class="muted" style="margin:0">收據 · ${fmtDateTimeFull(now)} · 已加入收藏庫（不提供遊玩，買到就是賺到）</p>
+    <p class="muted" style="margin:0">收據 · ${fmtDateTimeFull(now)} · 已加入收藏庫。只買，不玩，買到就是賺到</p>
     <div>${receipt.map(p => `<div class="receipt-row">
       <span>${esc(p.title)}${p.viaBundle ? `<span class="muted">（${esc(p.viaBundle)}）</span>` : ""}</span>
       <span>${p.pricePaid === 0 ? "免費" : money(p.pricePaid)}</span></div>`).join("")}
@@ -549,7 +549,7 @@ function libraryHtml() {
   const games = owned.filter(p => p.itemType === "game");
   const dlcs = owned.filter(p => p.itemType === "dlc");
   let html = `<h1 class="page-title">收藏庫</h1>
-    <p class="page-sub">共 ${games.length} 款遊戲、${dlcs.length} 個 DLC。收藏就是目的，不提供遊玩。</p>`;
+    <p class="page-sub">共 ${games.length} 款遊戲、${dlcs.length} 個 DLC。只買，不玩——收藏就是目的。</p>`;
   if (!owned.length) return html + `<div class="empty">收藏庫還是空的。去商店買第一款吧。</div>`;
   const rowHtml = p => {
     const g = gameById.get(p.gameId);
