@@ -669,8 +669,12 @@ function render() {
   if (!world) return;
   document.querySelectorAll(".nav-btn").forEach(b =>
     b.classList.toggle("active", b.dataset.nav === view));
+  const fmtCount = n => n > 999 ? "999+" : String(n);
+  $("#library-badge").textContent =
+    fmtCount(save.purchases.filter(p => !p.refunded).length);
+  $("#wishlist-badge").textContent = fmtCount(save.wishlist.length);
   const badge = $("#cart-badge");
-  badge.textContent = save.cart.length;
+  badge.textContent = fmtCount(save.cart.length);
   badge.hidden = save.cart.length === 0;
   $("#world-clock").innerHTML =
     `世界日期 <b>${esc(world.worldDate)}</b><br>下次更新 ${fmtDateTime(world.nextUpdateAtMs)}`;
