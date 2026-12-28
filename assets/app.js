@@ -763,10 +763,10 @@ function bundleTitle(b) {
   const plang = (pub && pub.lang) || "en";
   if (b.kind === "series") {
     const base = b.seriesName || b.publisherName || "";
-    return plang === "ja" ? base + " シリーズコレクション" : base + " Series Collection";
+    return plang === "ja" ? base + " シリーズコレクション" : plang === "zh" ? base + " 系列合輯" : base + " Series Collection";
   }
   const base = b.publisherName || (pub && pub.name) || "";
-  return plang === "ja" ? base + " コンプリートコレクション" : base + " Complete Collection";
+  return plang === "ja" ? base + " コンプリートコレクション" : plang === "zh" ? base + " 完整收藏包" : base + " Complete Collection";
 }
 
 function applyStaticI18n() {
