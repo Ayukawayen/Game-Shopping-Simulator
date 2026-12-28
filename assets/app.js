@@ -634,10 +634,37 @@ const I18N = {
     dlcReleased: "発売済み"
   }
 };
+function langFromUrl() {
+  try {
+    const v = new URLSearchParams(location.search).get("lang");
+    if (!v) return null;
+    const base = v.toLowerCase().split("-")[0];
+    return LANGS.includes(base) ? base : null;
+  } catch (e) { return null; }
+}
+function syncLangToUrl(push) {
+  try {
+    const url = new URL(location.href);
+    if (url.searchParams.get("lang") === lang) return;
+    url.searchParams.set("lang", lang);
+    if (push) history.pushState(null, "", url);
+    else history.replaceState(null, "", url);
+  } catch (e) { /* file:// 等環境不支援時靜默 */ }
+}
 let lang = (() => {
+  const fromUrl = langFromUrl();
+  if (fromUrl) {
+    try { localStorage.setItem(LANG_KEY, fromUrl); } catch (e) { /* 靜默 */ }
+    return fromUrl;
+  }
   try { const v = localStorage.getItem(LANG_KEY); return LANGS.includes(v) ? v : "zh"; }
   catch (e) { return "zh"; }
 })();
+syncLangToUrl(false);
+if (typeof window.addEventListener === "function") window.addEventListener("popstate", () => {
+  const fromUrl = langFromUrl();
+  if (fromUrl && fromUrl !== lang) setLanguage(fromUrl, false);
+});
 function t(key, vars) {
   let str = (I18N[lang] && I18N[lang][key]) || I18N.zh[key] || key;
   if (vars) for (const k in vars) str = str.split("{" + k + "}").join(String(vars[k]));
@@ -793,10 +820,11 @@ function applyStaticI18n() {
   const sel = $("#lang-select");
   if (sel) { sel.value = lang; sel.setAttribute("aria-label", t("langAria")); }
 }
-function setLanguage(next) {
+function setLanguage(next, pushUrl = true) {
   if (!LANGS.includes(next)) return;
   lang = next;
   try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* 靜默 */ }
+  syncLangToUrl(pushUrl);
   applyStaticI18n();
   if (world) render();
   if (currentDetailId) openDetail(currentDetailId);
