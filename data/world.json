@@ -2,7 +2,11 @@
  "activeSale": {
   "daysLeft": 5,
   "endsOn": "2027-01-02",
-  "name": "冬季特賣"
+  "name": {
+   "en": "Winter Sale",
+   "ja": "ウィンターセール",
+   "zh": "冬季特賣"
+  }
  },
  "bundles": [
   {
@@ -19,8 +23,9 @@
    "id": "bundle-pub0",
    "kind": "publisher",
    "listTotal": 4170,
+   "publisherId": "pub0",
    "publisherName": "Northlight Works",
-   "title": "Northlight Works 完整收藏包",
+   "title": null,
    "totalReleased": 5
   },
   {
@@ -38,8 +43,9 @@
    "id": "bundle-pub1",
    "kind": "publisher",
    "listTotal": 2772,
+   "publisherId": "pub1",
    "publisherName": "株式会社あおぞら工房",
-   "title": "株式会社あおぞら工房 完整收藏包",
+   "title": null,
    "totalReleased": 4
   },
   {
@@ -56,8 +62,9 @@
    "id": "bundle-pub2",
    "kind": "publisher",
    "listTotal": 1793,
+   "publisherId": "pub2",
    "publisherName": "Pixelforge",
-   "title": "Pixelforge 完整收藏包",
+   "title": null,
    "totalReleased": 4
   },
   {
@@ -75,8 +82,9 @@
    "id": "bundle-pub3",
    "kind": "publisher",
    "listTotal": 3682,
+   "publisherId": "pub3",
    "publisherName": "銀河鉄道ゲームス",
-   "title": "銀河鉄道ゲームス 完整收藏包",
+   "title": null,
    "totalReleased": 4
   },
   {
@@ -93,8 +101,9 @@
    "id": "bundle-pub4",
    "kind": "publisher",
    "listTotal": 3184,
+   "publisherId": "pub4",
    "publisherName": "Hollow Crown Interactive",
-   "title": "Hollow Crown Interactive 完整收藏包",
+   "title": null,
    "totalReleased": 3
   },
   {
@@ -111,8 +120,9 @@
    "id": "bundle-pub5",
    "kind": "publisher",
    "listTotal": 2848,
+   "publisherId": "pub5",
    "publisherName": "Studio Brume",
-   "title": "Studio Brume 完整收藏包",
+   "title": null,
    "totalReleased": 6
   },
   {
@@ -129,8 +139,9 @@
    "id": "bundle-pub6",
    "kind": "publisher",
    "listTotal": 4180,
+   "publisherId": "pub6",
    "publisherName": "鉄と薔薇社",
-   "title": "鉄と薔薇社 完整收藏包",
+   "title": null,
    "totalReleased": 5
   },
   {
@@ -147,8 +158,9 @@
    "id": "bundle-pub7",
    "kind": "publisher",
    "listTotal": 3682,
+   "publisherId": "pub7",
    "publisherName": "Velvet Circuit",
-   "title": "Velvet Circuit 完整收藏包",
+   "title": null,
    "totalReleased": 4
   },
   {
@@ -167,8 +179,9 @@
    "id": "bundle-pub8",
    "kind": "publisher",
    "listTotal": 1943,
+   "publisherId": "pub8",
    "publisherName": "山茶花堂",
-   "title": "山茶花堂 完整收藏包",
+   "title": null,
    "totalReleased": 4
   },
   {
@@ -184,8 +197,9 @@
    "id": "bundle-pub9",
    "kind": "publisher",
    "listTotal": 3894,
+   "publisherId": "pub9",
    "publisherName": "Ironpine",
-   "title": "Ironpine 完整收藏包",
+   "title": null,
    "totalReleased": 3
   },
   {
@@ -203,8 +217,9 @@
    "id": "bundle-pub10",
    "kind": "publisher",
    "listTotal": 4480,
+   "publisherId": "pub10",
    "publisherName": "NEON HARBOR",
-   "title": "NEON HARBOR 完整收藏包",
+   "title": null,
    "totalReleased": 5
   },
   {
@@ -223,8 +238,9 @@
    "id": "bundle-pub11",
    "kind": "publisher",
    "listTotal": 3329,
+   "publisherId": "pub11",
    "publisherName": "Atelier Fable",
-   "title": "Atelier Fable 完整收藏包",
+   "title": null,
    "totalReleased": 6
   },
   {
@@ -240,8 +256,9 @@
    "id": "bundle-pub12",
    "kind": "publisher",
    "listTotal": 698,
+   "publisherId": "pub12",
    "publisherName": "黒曜石ソフトウェア",
-   "title": "黒曜石ソフトウェア 完整收藏包",
+   "title": null,
    "totalReleased": 1
   },
   {
@@ -259,8 +276,9 @@
    "id": "bundle-pub13",
    "kind": "publisher",
    "listTotal": 1981,
+   "publisherId": "pub13",
    "publisherName": "Paper Lantern Games",
-   "title": "Paper Lantern Games 完整收藏包",
+   "title": null,
    "totalReleased": 5
   },
   {
@@ -279,8 +297,9 @@
    "id": "bundle-pub14",
    "kind": "publisher",
    "listTotal": 4368,
+   "publisherId": "pub14",
    "publisherName": "Vostok Nine",
-   "title": "Vostok Nine 完整收藏包",
+   "title": null,
    "totalReleased": 6
   },
   {
@@ -300,8 +319,9 @@
    "id": "bundle-pub15",
    "kind": "publisher",
    "listTotal": 2718,
+   "publisherId": "pub15",
    "publisherName": "蜜柑堂",
-   "title": "蜜柑堂 完整收藏包",
+   "title": null,
    "totalReleased": 7
   },
   {
@@ -314,8 +334,10 @@
    "id": "bundle-series-hollow-moon",
    "kind": "series",
    "listTotal": 898,
+   "publisherId": "pub4",
    "publisherName": "Hollow Crown Interactive",
-   "title": "Blade of the Hollow Moon 系列合輯",
+   "seriesName": "Blade of the Hollow Moon",
+   "title": null,
    "totalReleased": 1
   },
   {
@@ -328,8 +350,10 @@
    "id": "bundle-series-aether",
    "kind": "series",
    "listTotal": 1198,
+   "publisherId": "pub1",
    "publisherName": "株式会社あおぞら工房",
-   "title": "蒼穹のエーテルノーツ 系列合輯",
+   "seriesName": "蒼穹のエーテルノーツ",
+   "title": null,
    "totalReleased": 1
   },
   {
@@ -342,8 +366,10 @@
    "id": "bundle-series-iron-coast",
    "kind": "series",
    "listTotal": 1198,
+   "publisherId": "pub9",
    "publisherName": "Ironpine",
-   "title": "Empires of the Iron Coast 系列合輯",
+   "seriesName": "Empires of the Iron Coast",
+   "title": null,
    "totalReleased": 1
   },
   {
@@ -356,8 +382,10 @@
    "id": "bundle-series-farm",
    "kind": "series",
    "listTotal": 398,
+   "publisherId": "pub15",
    "publisherName": "蜜柑堂",
-   "title": "星屑農園 系列合輯",
+   "seriesName": "星屑農園",
+   "title": null,
    "totalReleased": 1
   },
   {
@@ -370,8 +398,10 @@
    "id": "bundle-series-fog-port",
    "kind": "series",
    "listTotal": 398,
+   "publisherId": "pub8",
    "publisherName": "山茶花堂",
-   "title": "霧の港町と消えた手紙 系列合輯",
+   "seriesName": "霧の港町と消えた手紙",
+   "title": null,
    "totalReleased": 1
   },
   {
@@ -384,8 +414,10 @@
    "id": "bundle-series-voidstrike",
    "kind": "series",
    "listTotal": 1498,
+   "publisherId": "pub10",
    "publisherName": "NEON HARBOR",
-   "title": "VOIDSTRIKE 系列合輯",
+   "seriesName": "VOIDSTRIKE",
+   "title": null,
    "totalReleased": 1
   },
   {
@@ -402,7 +434,11 @@
    "kind": "genre",
    "listTotal": 2694,
    "publisherName": null,
-   "title": "策略大師合輯",
+   "title": {
+    "en": "Master Strategist Collection",
+    "ja": "戦略マスターコレクション",
+    "zh": "策略大師合輯"
+   },
    "totalReleased": 3
   },
   {
@@ -419,7 +455,11 @@
    "kind": "genre",
    "listTotal": 1534,
    "publisherName": null,
-   "title": "地城探險家合輯",
+   "title": {
+    "en": "Dungeon Explorer Collection",
+    "ja": "ダンジョン探検家コレクション",
+    "zh": "地城探險家合輯"
+   },
    "totalReleased": 4
   },
   {
@@ -436,7 +476,11 @@
    "kind": "genre",
    "listTotal": 2272,
    "publisherName": null,
-   "title": "深夜恐怖合輯",
+   "title": {
+    "en": "Midnight Horror Collection",
+    "ja": "深夜ホラーコレクション",
+    "zh": "深夜恐怖合輯"
+   },
    "totalReleased": 4
   },
   {
@@ -453,7 +497,11 @@
    "kind": "genre",
    "listTotal": 1745,
    "publisherName": null,
-   "title": "療癒經營合輯",
+   "title": {
+    "en": "Cozy Management Collection",
+    "ja": "癒し経営コレクション",
+    "zh": "療癒經營合輯"
+   },
    "totalReleased": 3
   },
   {
@@ -466,8 +514,10 @@
    "id": "bundle-series-sunken-star",
    "kind": "series",
    "listTotal": 1498,
+   "publisherId": "pub0",
    "publisherName": "Northlight Works",
-   "title": "Chronicles of the Sunken Star 系列合輯",
+   "seriesName": "Chronicles of the Sunken Star",
+   "title": null,
    "totalReleased": 1
   }
  ],
@@ -478,7 +528,7 @@
    "discountPct": 0,
    "gameId": "g001",
    "id": "g001-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-01-14",
    "released": false,
    "saleReason": null,
@@ -490,11 +540,13 @@
    "discountPct": 45,
    "gameId": "g001",
    "id": "g001-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-07-17",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "Blade of the Hollow Moon — 擴充包「深淵迴響」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "Blade of the Hollow Moon — Expansion \"Echoes of the Abyss\""
   },
   {
    "basePrice": 438,
@@ -502,11 +554,11 @@
    "discountPct": 0,
    "gameId": "g001",
    "id": "g001-dlc3",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-02-27",
    "released": false,
    "saleReason": null,
-   "title": "Blade of the Hollow Moon — 擴充包「古龍的低語」"
+   "title": "Blade of the Hollow Moon — Expansion \"Whispers of the Ancient Dragon\""
   },
   {
    "basePrice": 388,
@@ -514,11 +566,11 @@
    "discountPct": 0,
    "gameId": "g002",
    "id": "g002-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-09-19",
    "released": false,
    "saleReason": null,
-   "title": "鋼鉄のレクイエム — 擴充包「失落王座」"
+   "title": "鋼鉄のレクイエム — 拡張パック「失われた玉座」"
   },
   {
    "basePrice": 268,
@@ -526,11 +578,11 @@
    "discountPct": 0,
    "gameId": "g003",
    "id": "g003-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-09-25",
    "released": false,
    "saleReason": null,
-   "title": "Neon Ronin: Zero District — 擴充包「機械之夢」"
+   "title": "Neon Ronin: Zero District — Expansion \"Mechanical Dreams\""
   },
   {
    "basePrice": 648,
@@ -538,11 +590,11 @@
    "discountPct": 0,
    "gameId": "g004",
    "id": "g004-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-05-05",
    "released": false,
    "saleReason": null,
-   "title": "Ashes of the Ninth Legion — 擴充包「秘境探險」"
+   "title": "Ashes of the Ninth Legion — Expansion \"Journey to the Hidden Realm\""
   },
   {
    "basePrice": 718,
@@ -550,11 +602,11 @@
    "discountPct": 0,
    "gameId": "g004",
    "id": "g004-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-05-06",
    "released": false,
    "saleReason": null,
-   "title": "Ashes of the Ninth Legion — 擴充包「終焉序曲」"
+   "title": "Ashes of the Ninth Legion — Expansion \"Overture to the End\""
   },
   {
    "basePrice": 678,
@@ -562,11 +614,11 @@
    "discountPct": 0,
    "gameId": "g004",
    "id": "g004-dlc3",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-09-07",
    "released": false,
    "saleReason": null,
-   "title": "Ashes of the Ninth Legion — 擴充包「機械之夢」"
+   "title": "Ashes of the Ninth Legion — Expansion \"Mechanical Dreams\""
   },
   {
    "basePrice": 228,
@@ -574,11 +626,13 @@
    "discountPct": 57,
    "gameId": "g005",
    "id": "g005-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-09-01",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "月影忍法帖 — 擴充包「霓虹深處」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "月影忍法帖 — 拡張パック「ネオンの奥底」"
   },
   {
    "basePrice": 268,
@@ -586,11 +640,11 @@
    "discountPct": 0,
    "gameId": "g005",
    "id": "g005-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-08-03",
    "released": true,
    "saleReason": null,
-   "title": "月影忍法帖 — 擴充包「破碎王冠」"
+   "title": "月影忍法帖 — 拡張パック「砕けた王冠」"
   },
   {
    "basePrice": 178,
@@ -598,11 +652,13 @@
    "discountPct": 62,
    "gameId": "g005",
    "id": "g005-dlc3",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-09-02",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "月影忍法帖 — 擴充包「終焉序曲」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "月影忍法帖 — 拡張パック「終焉の序曲」"
   },
   {
    "basePrice": 508,
@@ -610,11 +666,11 @@
    "discountPct": 0,
    "gameId": "g007",
    "id": "g007-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-12-31",
    "released": false,
    "saleReason": null,
-   "title": "Crimson Valkyrie Protocol — 擴充包「霧中燈塔」"
+   "title": "Crimson Valkyrie Protocol — Expansion \"The Lighthouse in the Fog\""
   },
   {
    "basePrice": 299,
@@ -622,11 +678,11 @@
    "discountPct": 0,
    "gameId": "g008",
    "id": "g008-dlc1",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2028-04-05",
    "released": false,
    "saleReason": null,
-   "title": "荒野のガンマン伝説 — 角色包「破碎王冠」"
+   "title": "荒野のガンマン伝説 — キャラクターパック「砕けた王冠」"
   },
   {
    "basePrice": 199,
@@ -634,11 +690,11 @@
    "discountPct": 0,
    "gameId": "g009",
    "id": "g009-dlc1",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2027-10-06",
    "released": false,
    "saleReason": null,
-   "title": "Shadow of the Paper Crane — Digital Artbook"
+   "title": "Shadow of the Paper Crane — Art Book"
   },
   {
    "basePrice": 168,
@@ -646,11 +702,11 @@
    "discountPct": 0,
    "gameId": "g009",
    "id": "g009-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2028-01-23",
    "released": false,
    "saleReason": null,
-   "title": "Shadow of the Paper Crane — 擴充包「時之砂」"
+   "title": "Shadow of the Paper Crane — Expansion \"Sands of Time\""
   },
   {
    "basePrice": 149,
@@ -658,7 +714,7 @@
    "discountPct": 0,
    "gameId": "g009",
    "id": "g009-dlc3",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-10-16",
    "released": false,
    "saleReason": null,
@@ -670,11 +726,11 @@
    "discountPct": 0,
    "gameId": "g010",
    "id": "g010-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2026-11-30",
    "released": true,
    "saleReason": null,
-   "title": "鉄の心臓 — Season Pass"
+   "title": "鉄の心臓 — シーズンパス"
   },
   {
    "basePrice": 199,
@@ -682,11 +738,11 @@
    "discountPct": 0,
    "gameId": "g010",
    "id": "g010-dlc2",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-02-19",
    "released": false,
    "saleReason": null,
-   "title": "鉄の心臓 — Original Soundtrack"
+   "title": "鉄の心臓 — オリジナルサウンドトラック"
   },
   {
    "basePrice": 149,
@@ -694,11 +750,11 @@
    "discountPct": 0,
    "gameId": "g012",
    "id": "g012-dlc1",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2027-08-17",
    "released": false,
    "saleReason": null,
-   "title": "夜叉姫と七つの封印 — Digital Artbook"
+   "title": "夜叉姫と七つの封印 — 設定資料集"
   },
   {
    "basePrice": 358,
@@ -706,11 +762,11 @@
    "discountPct": 0,
    "gameId": "g012",
    "id": "g012-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-11-01",
    "released": false,
    "saleReason": null,
-   "title": "夜叉姫と七つの封印 — 擴充包「寒霜之心」"
+   "title": "夜叉姫と七つの封印 — 拡張パック「氷霜の心」"
   },
   {
    "basePrice": 149,
@@ -718,11 +774,11 @@
    "discountPct": 0,
    "gameId": "g012",
    "id": "g012-dlc3",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2028-01-28",
    "released": false,
    "saleReason": null,
-   "title": "夜叉姫と七つの封印 — Original Soundtrack"
+   "title": "夜叉姫と七つの封印 — オリジナルサウンドトラック"
   },
   {
    "basePrice": 99,
@@ -730,11 +786,11 @@
    "discountPct": 0,
    "gameId": "g013",
    "id": "g013-dlc1",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2027-09-16",
    "released": false,
    "saleReason": null,
-   "title": "Blade of the Hollow Moon II — Digital Artbook"
+   "title": "Blade of the Hollow Moon II — Art Book"
   },
   {
    "basePrice": 608,
@@ -742,11 +798,11 @@
    "discountPct": 0,
    "gameId": "g013",
    "id": "g013-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-11-05",
    "released": false,
    "saleReason": null,
-   "title": "Blade of the Hollow Moon II — 擴充包「星海彼方」"
+   "title": "Blade of the Hollow Moon II — Expansion \"Beyond the Sea of Stars\""
   },
   {
    "basePrice": 698,
@@ -754,11 +810,11 @@
    "discountPct": 0,
    "gameId": "g014",
    "id": "g014-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2025-08-29",
    "released": true,
    "saleReason": null,
-   "title": "Chronicles of the Sunken Star — 擴充包「霧中燈塔」"
+   "title": "Chronicles of the Sunken Star — Expansion \"The Lighthouse in the Fog\""
   },
   {
    "basePrice": 99,
@@ -766,11 +822,13 @@
    "discountPct": 41,
    "gameId": "g015",
    "id": "g015-dlc1",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2025-09-22",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "蒼穹のエーテルノーツ — Digital Artbook"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "蒼穹のエーテルノーツ — 設定資料集"
   },
   {
    "basePrice": 249,
@@ -778,11 +836,11 @@
    "discountPct": 0,
    "gameId": "g015",
    "id": "g015-dlc2",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2025-11-09",
    "released": true,
    "saleReason": null,
-   "title": "蒼穹のエーテルノーツ — Original Soundtrack"
+   "title": "蒼穹のエーテルノーツ — オリジナルサウンドトラック"
   },
   {
    "basePrice": 488,
@@ -790,11 +848,11 @@
    "discountPct": 0,
    "gameId": "g015",
    "id": "g015-dlc3",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-01-27",
    "released": true,
    "saleReason": null,
-   "title": "蒼穹のエーテルノーツ — 擴充包「失落王座」"
+   "title": "蒼穹のエーテルノーツ — 拡張パック「失われた玉座」"
   },
   {
    "basePrice": 278,
@@ -802,11 +860,11 @@
    "discountPct": 0,
    "gameId": "g016",
    "id": "g016-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-02-17",
    "released": false,
    "saleReason": null,
-   "title": "The Last Cartographer of Eld — 擴充包「霓虹深處」"
+   "title": "The Last Cartographer of Eld — Expansion \"Depths of Neon\""
   },
   {
    "basePrice": 898,
@@ -814,11 +872,11 @@
    "discountPct": 0,
    "gameId": "g017",
    "id": "g017-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-07-21",
    "released": false,
    "saleReason": null,
-   "title": "龍脈戦記アストライア — Season Pass"
+   "title": "龍脈戦記アストライア — シーズンパス"
   },
   {
    "basePrice": 608,
@@ -826,11 +884,11 @@
    "discountPct": 0,
    "gameId": "g017",
    "id": "g017-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-03-05",
    "released": false,
    "saleReason": null,
-   "title": "龍脈戦記アストライア — 擴充包「深淵迴響」"
+   "title": "龍脈戦記アストライア — 拡張パック「深淵の残響」"
   },
   {
    "basePrice": 978,
@@ -838,11 +896,11 @@
    "discountPct": 0,
    "gameId": "g018",
    "id": "g018-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-06-04",
    "released": false,
    "saleReason": null,
-   "title": "Embers of the Fallen Throne — 擴充包「黃昏邊境」"
+   "title": "Embers of the Fallen Throne — Expansion \"The Twilight Frontier\""
   },
   {
    "basePrice": 199,
@@ -850,7 +908,7 @@
    "discountPct": 0,
    "gameId": "g018",
    "id": "g018-dlc2",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-12-10",
    "released": false,
    "saleReason": null,
@@ -862,11 +920,11 @@
    "discountPct": 0,
    "gameId": "g018",
    "id": "g018-dlc3",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2027-05-21",
    "released": false,
    "saleReason": null,
-   "title": "Embers of the Fallen Throne — Digital Artbook"
+   "title": "Embers of the Fallen Throne — Art Book"
   },
   {
    "basePrice": 348,
@@ -874,11 +932,11 @@
    "discountPct": 0,
    "gameId": "g019",
    "id": "g019-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-07-31",
    "released": false,
    "saleReason": null,
-   "title": "星屑クロニクル — Season Pass"
+   "title": "星屑クロニクル — シーズンパス"
   },
   {
    "basePrice": 249,
@@ -886,7 +944,7 @@
    "discountPct": 0,
    "gameId": "g020",
    "id": "g020-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-05-09",
    "released": false,
    "saleReason": null,
@@ -898,11 +956,11 @@
    "discountPct": 0,
    "gameId": "g020",
    "id": "g020-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-03-20",
    "released": false,
    "saleReason": null,
-   "title": "Witch of the Hollow Vale — 擴充包「霓虹深處」"
+   "title": "Witch of the Hollow Vale — Expansion \"Depths of Neon\""
   },
   {
    "basePrice": 149,
@@ -910,11 +968,11 @@
    "discountPct": 0,
    "gameId": "g021",
    "id": "g021-dlc1",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2028-01-20",
    "released": false,
    "saleReason": null,
-   "title": "幻塔の守護者たち — 角色包「終焉序曲」"
+   "title": "幻塔の守護者たち — キャラクターパック「終焉の序曲」"
   },
   {
    "basePrice": 199,
@@ -922,11 +980,11 @@
    "discountPct": 0,
    "gameId": "g021",
    "id": "g021-dlc2",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2028-04-17",
    "released": false,
    "saleReason": null,
-   "title": "幻塔の守護者たち — Original Soundtrack"
+   "title": "幻塔の守護者たち — オリジナルサウンドトラック"
   },
   {
    "basePrice": 608,
@@ -934,11 +992,13 @@
    "discountPct": 33,
    "gameId": "g022",
    "id": "g022-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-02-24",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "Ironbound Saga — 擴充包「寒霜之心」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "Ironbound Saga — Expansion \"Heart of Frost\""
   },
   {
    "basePrice": 718,
@@ -946,7 +1006,7 @@
    "discountPct": 0,
    "gameId": "g022",
    "id": "g022-dlc2",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-03-09",
    "released": false,
    "saleReason": null,
@@ -958,11 +1018,11 @@
    "discountPct": 0,
    "gameId": "g022",
    "id": "g022-dlc3",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2026-01-08",
    "released": true,
    "saleReason": null,
-   "title": "Ironbound Saga — 角色包「終焉序曲」"
+   "title": "Ironbound Saga — Character Pack \"Overture to the End\""
   },
   {
    "basePrice": 188,
@@ -970,11 +1030,13 @@
    "discountPct": 21,
    "gameId": "g023",
    "id": "g023-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2025-08-08",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "ルーンメイカーの旅 — 擴充包「黃昏邊境」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "ルーンメイカーの旅 — Expansion \"The Twilight Frontier\""
   },
   {
    "basePrice": 258,
@@ -982,11 +1044,11 @@
    "discountPct": 0,
    "gameId": "g023",
    "id": "g023-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-01-30",
    "released": false,
    "saleReason": null,
-   "title": "ルーンメイカーの旅 — 擴充包「深淵迴響」"
+   "title": "ルーンメイカーの旅 — Expansion \"Echoes of the Abyss\""
   },
   {
    "basePrice": 808,
@@ -994,11 +1056,11 @@
    "discountPct": 0,
    "gameId": "g024",
    "id": "g024-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-09-18",
    "released": false,
    "saleReason": null,
-   "title": "Kingdoms of Salt and Cinder — 擴充包「寒霜之心」"
+   "title": "Kingdoms of Salt and Cinder — Expansion \"Heart of Frost\""
   },
   {
    "basePrice": 468,
@@ -1006,11 +1068,11 @@
    "discountPct": 0,
    "gameId": "g025",
    "id": "g025-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-03-04",
    "released": false,
    "saleReason": null,
-   "title": "暁の騎士団 — 擴充包「寒霜之心」"
+   "title": "暁の騎士団 — 拡張パック「氷霜の心」"
   },
   {
    "basePrice": 149,
@@ -1018,11 +1080,11 @@
    "discountPct": 0,
    "gameId": "g026",
    "id": "g026-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-11-03",
    "released": false,
    "saleReason": null,
-   "title": "蒼穹のエーテルノーツ II — Original Soundtrack"
+   "title": "蒼穹のエーテルノーツ II — オリジナルサウンドトラック"
   },
   {
    "basePrice": 778,
@@ -1030,11 +1092,11 @@
    "discountPct": 0,
    "gameId": "g026",
    "id": "g026-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-06-03",
    "released": false,
    "saleReason": null,
-   "title": "蒼穹のエーテルノーツ II — 擴充包「古龍的低語」"
+   "title": "蒼穹のエーテルノーツ II — 拡張パック「古龍のささやき」"
   },
   {
    "basePrice": 149,
@@ -1042,10 +1104,12 @@
    "discountPct": 41,
    "gameId": "g027",
    "id": "g027-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2026-07-23",
    "released": true,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "title": "Empires of the Iron Coast — Original Soundtrack"
   },
   {
@@ -1054,11 +1118,13 @@
    "discountPct": 34,
    "gameId": "g027",
    "id": "g027-dlc2",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2025-08-08",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "Empires of the Iron Coast — 角色包「機械之夢」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "Empires of the Iron Coast — Character Pack \"Mechanical Dreams\""
   },
   {
    "basePrice": 538,
@@ -1066,11 +1132,11 @@
    "discountPct": 0,
    "gameId": "g027",
    "id": "g027-dlc3",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-01-27",
    "released": true,
    "saleReason": null,
-   "title": "Empires of the Iron Coast — 擴充包「霓虹深處」"
+   "title": "Empires of the Iron Coast — Expansion \"Depths of Neon\""
   },
   {
    "basePrice": 298,
@@ -1078,11 +1144,11 @@
    "discountPct": 0,
    "gameId": "g028",
    "id": "g028-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-08-19",
    "released": false,
    "saleReason": null,
-   "title": "群雄割拠の時代 — 擴充包「終焉序曲」"
+   "title": "群雄割拠の時代 — 拡張パック「終焉の序曲」"
   },
   {
    "basePrice": 99,
@@ -1090,11 +1156,11 @@
    "discountPct": 0,
    "gameId": "g028",
    "id": "g028-dlc2",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2028-02-03",
    "released": false,
    "saleReason": null,
-   "title": "群雄割拠の時代 — Digital Artbook"
+   "title": "群雄割拠の時代 — 設定資料集"
   },
   {
    "basePrice": 308,
@@ -1102,11 +1168,11 @@
    "discountPct": 0,
    "gameId": "g029",
    "id": "g029-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-09-04",
    "released": false,
    "saleReason": null,
-   "title": "Starforge Command — 擴充包「秘境探險」"
+   "title": "Starforge Command — Expansion \"Journey to the Hidden Realm\""
   },
   {
    "basePrice": 149,
@@ -1114,11 +1180,11 @@
    "discountPct": 0,
    "gameId": "g030",
    "id": "g030-dlc1",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2027-08-11",
    "released": false,
    "saleReason": null,
-   "title": "大戦略：北極航路 — Digital Artbook"
+   "title": "大戦略：北極航路 — Art Book"
   },
   {
    "basePrice": 478,
@@ -1126,7 +1192,7 @@
    "discountPct": 0,
    "gameId": "g031",
    "id": "g031-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-11-23",
    "released": false,
    "saleReason": null,
@@ -1138,11 +1204,11 @@
    "discountPct": 0,
    "gameId": "g031",
    "id": "g031-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-08-01",
    "released": false,
    "saleReason": null,
-   "title": "The Long Winter War — 擴充包「灰燼之境」"
+   "title": "The Long Winter War — Expansion \"Realm of Ashes\""
   },
   {
    "basePrice": 149,
@@ -1150,7 +1216,7 @@
    "discountPct": 0,
    "gameId": "g031",
    "id": "g031-dlc3",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-12-18",
    "released": false,
    "saleReason": null,
@@ -1162,11 +1228,11 @@
    "discountPct": 0,
    "gameId": "g033",
    "id": "g033-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-01-20",
    "released": false,
    "saleReason": null,
-   "title": "Galactic Senate — 擴充包「古龍的低語」"
+   "title": "Galactic Senate — Expansion \"Whispers of the Ancient Dragon\""
   },
   {
    "basePrice": 268,
@@ -1174,11 +1240,13 @@
    "discountPct": 56,
    "gameId": "g033",
    "id": "g033-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-11-17",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "Galactic Senate — 擴充包「時之砂」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "Galactic Senate — Expansion \"Sands of Time\""
   },
   {
    "basePrice": 199,
@@ -1186,11 +1254,13 @@
    "discountPct": 61,
    "gameId": "g033",
    "id": "g033-dlc3",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2026-10-21",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "Galactic Senate — 角色包「遠征北方」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "Galactic Senate — Character Pack \"The Northern Expedition\""
   },
   {
    "basePrice": 538,
@@ -1198,10 +1268,12 @@
    "discountPct": 26,
    "gameId": "g035",
    "id": "g035-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2026-08-17",
    "released": true,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "title": "Tides of Conquest — Season Pass"
   },
   {
@@ -1210,11 +1282,11 @@
    "discountPct": 0,
    "gameId": "g035",
    "id": "g035-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-03-04",
    "released": false,
    "saleReason": null,
-   "title": "Tides of Conquest — 擴充包「霓虹深處」"
+   "title": "Tides of Conquest — Expansion \"Depths of Neon\""
   },
   {
    "basePrice": 448,
@@ -1222,11 +1294,11 @@
    "discountPct": 0,
    "gameId": "g036",
    "id": "g036-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2028-03-28",
    "released": false,
    "saleReason": null,
-   "title": "機甲師団エルドラド — 擴充包「破碎王冠」"
+   "title": "機甲師団エルドラド — 拡張パック「砕けた王冠」"
   },
   {
    "basePrice": 149,
@@ -1234,7 +1306,7 @@
    "discountPct": 0,
    "gameId": "g037",
    "id": "g037-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2028-03-31",
    "released": false,
    "saleReason": null,
@@ -1246,11 +1318,11 @@
    "discountPct": 0,
    "gameId": "g039",
    "id": "g039-dlc1",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2028-01-30",
    "released": false,
    "saleReason": null,
-   "title": "Tiny Town Tycoon — 角色包「寒霜之心」"
+   "title": "Tiny Town Tycoon — Character Pack \"Heart of Frost\""
   },
   {
    "basePrice": 149,
@@ -1258,11 +1330,13 @@
    "discountPct": 34,
    "gameId": "g040",
    "id": "g040-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-04-20",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "港町食堂ものがたり — 擴充包「黃昏邊境」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "港町食堂ものがたり — 拡張パック「黄昏の辺境」"
   },
   {
    "basePrice": 149,
@@ -1270,11 +1344,13 @@
    "discountPct": 41,
    "gameId": "g040",
    "id": "g040-dlc2",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2026-02-10",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "港町食堂ものがたり — Original Soundtrack"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "港町食堂ものがたり — オリジナルサウンドトラック"
   },
   {
    "basePrice": 149,
@@ -1282,11 +1358,11 @@
    "discountPct": 0,
    "gameId": "g040",
    "id": "g040-dlc3",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-01-19",
    "released": false,
    "saleReason": null,
-   "title": "港町食堂ものがたり — 擴充包「星海彼方」"
+   "title": "港町食堂ものがたり — 拡張パック「星海の彼方」"
   },
   {
    "basePrice": 208,
@@ -1294,11 +1370,11 @@
    "discountPct": 0,
    "gameId": "g041",
    "id": "g041-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-03-17",
    "released": true,
    "saleReason": null,
-   "title": "Orbital Station Manager — 擴充包「深淵迴響」"
+   "title": "Orbital Station Manager — Expansion \"Echoes of the Abyss\""
   },
   {
    "basePrice": 418,
@@ -1306,10 +1382,12 @@
    "discountPct": 41,
    "gameId": "g041",
    "id": "g041-dlc2",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2026-04-15",
    "released": true,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "title": "Orbital Station Manager — Season Pass"
   },
   {
@@ -1318,11 +1396,13 @@
    "discountPct": 31,
    "gameId": "g043",
    "id": "g043-dlc1",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2026-09-30",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "Railroad Empire: Silk Road — Digital Artbook"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "Railroad Empire: Silk Road — 設定資料集"
   },
   {
    "basePrice": 199,
@@ -1330,11 +1410,11 @@
    "discountPct": 0,
    "gameId": "g044",
    "id": "g044-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-07-05",
    "released": false,
    "saleReason": null,
-   "title": "猫カフェ経営シミュレーション — Original Soundtrack"
+   "title": "猫カフェ経営シミュレーション — オリジナルサウンドトラック"
   },
   {
    "basePrice": 299,
@@ -1342,11 +1422,11 @@
    "discountPct": 0,
    "gameId": "g044",
    "id": "g044-dlc2",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2028-05-11",
    "released": false,
    "saleReason": null,
-   "title": "猫カフェ経営シミュレーション — Season Pass"
+   "title": "猫カフェ経営シミュレーション — シーズンパス"
   },
   {
    "basePrice": 249,
@@ -1354,7 +1434,7 @@
    "discountPct": 0,
    "gameId": "g045",
    "id": "g045-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-07-21",
    "released": false,
    "saleReason": null,
@@ -1366,7 +1446,7 @@
    "discountPct": 0,
    "gameId": "g045",
    "id": "g045-dlc2",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-04-25",
    "released": false,
    "saleReason": null,
@@ -1378,11 +1458,11 @@
    "discountPct": 0,
    "gameId": "g046",
    "id": "g046-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2028-03-14",
    "released": false,
    "saleReason": null,
-   "title": "宇宙ステーション建設記 — 擴充包「血月升起」"
+   "title": "宇宙ステーション建設記 — Expansion \"Rise of the Blood Moon\""
   },
   {
    "basePrice": 149,
@@ -1390,11 +1470,11 @@
    "discountPct": 0,
    "gameId": "g046",
    "id": "g046-dlc2",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2027-10-17",
    "released": false,
    "saleReason": null,
-   "title": "宇宙ステーション建設記 — Digital Artbook"
+   "title": "宇宙ステーション建設記 — Art Book"
   },
   {
    "basePrice": 299,
@@ -1402,11 +1482,11 @@
    "discountPct": 0,
    "gameId": "g046",
    "id": "g046-dlc3",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2027-06-27",
    "released": false,
    "saleReason": null,
-   "title": "宇宙ステーション建設記 — 角色包「遠征北方」"
+   "title": "宇宙ステーション建設記 — Character Pack \"The Northern Expedition\""
   },
   {
    "basePrice": 149,
@@ -1414,11 +1494,11 @@
    "discountPct": 0,
    "gameId": "g047",
    "id": "g047-dlc1",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2027-03-16",
    "released": false,
    "saleReason": null,
-   "title": "Vineyard of the Valley — Digital Artbook"
+   "title": "Vineyard of the Valley — Art Book"
   },
   {
    "basePrice": 299,
@@ -1426,7 +1506,7 @@
    "discountPct": 0,
    "gameId": "g047",
    "id": "g047-dlc2",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-01-01",
    "released": false,
    "saleReason": null,
@@ -1438,11 +1518,11 @@
    "discountPct": 0,
    "gameId": "g047",
    "id": "g047-dlc3",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2026-08-09",
    "released": true,
    "saleReason": null,
-   "title": "Vineyard of the Valley — Digital Artbook"
+   "title": "Vineyard of the Valley — Art Book"
   },
   {
    "basePrice": 149,
@@ -1450,11 +1530,11 @@
    "discountPct": 0,
    "gameId": "g048",
    "id": "g048-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-08-07",
    "released": false,
    "saleReason": null,
-   "title": "星屑農園 2 — 擴充包「失落王座」"
+   "title": "星屑農園 2 — 拡張パック「失われた玉座」"
   },
   {
    "basePrice": 238,
@@ -1462,11 +1542,11 @@
    "discountPct": 0,
    "gameId": "g049",
    "id": "g049-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-08-29",
    "released": false,
    "saleReason": null,
-   "title": "The Clockwork Garden — 擴充包「終焉序曲」"
+   "title": "The Clockwork Garden — Expansion \"Overture to the End\""
   },
   {
    "basePrice": 249,
@@ -1474,7 +1554,7 @@
    "discountPct": 0,
    "gameId": "g049",
    "id": "g049-dlc2",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-09-20",
    "released": false,
    "saleReason": null,
@@ -1486,10 +1566,12 @@
    "discountPct": 36,
    "gameId": "g051",
    "id": "g051-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2026-05-27",
    "released": true,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "title": "Echoes of a Distant Shore — Season Pass"
   },
   {
@@ -1498,11 +1580,11 @@
    "discountPct": 0,
    "gameId": "g052",
    "id": "g052-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-11-01",
    "released": false,
    "saleReason": null,
-   "title": "星降る夜の図書館 — Season Pass"
+   "title": "星降る夜の図書館 — シーズンパス"
   },
   {
    "basePrice": 149,
@@ -1510,11 +1592,11 @@
    "discountPct": 0,
    "gameId": "g052",
    "id": "g052-dlc2",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2028-03-27",
    "released": false,
    "saleReason": null,
-   "title": "星降る夜の図書館 — 角色包「黃昏邊境」"
+   "title": "星降る夜の図書館 — キャラクターパック「黄昏の辺境」"
   },
   {
    "basePrice": 188,
@@ -1522,11 +1604,11 @@
    "discountPct": 0,
    "gameId": "g053",
    "id": "g053-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-08-13",
    "released": true,
    "saleReason": null,
-   "title": "The Vanishing of Professor Wren — 擴充包「灰燼之境」"
+   "title": "The Vanishing of Professor Wren — Expansion \"Realm of Ashes\""
   },
   {
    "basePrice": 299,
@@ -1534,7 +1616,7 @@
    "discountPct": 0,
    "gameId": "g053",
    "id": "g053-dlc2",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-02-03",
    "released": false,
    "saleReason": null,
@@ -1546,11 +1628,11 @@
    "discountPct": 0,
    "gameId": "g053",
    "id": "g053-dlc3",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2027-03-01",
    "released": false,
    "saleReason": null,
-   "title": "The Vanishing of Professor Wren — 角色包「機械之夢」"
+   "title": "The Vanishing of Professor Wren — Character Pack \"Mechanical Dreams\""
   },
   {
    "basePrice": 378,
@@ -1558,11 +1640,11 @@
    "discountPct": 0,
    "gameId": "g058",
    "id": "g058-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-12-11",
    "released": true,
    "saleReason": null,
-   "title": "千年樹の約束 — 擴充包「霓虹深處」"
+   "title": "千年樹の約束 — 拡張パック「ネオンの奥底」"
   },
   {
    "basePrice": 798,
@@ -1570,11 +1652,13 @@
    "discountPct": 26,
    "gameId": "g061",
    "id": "g061-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-08-31",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "VOIDSTRIKE — 擴充包「深淵迴響」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "VOIDSTRIKE — Expansion \"Echoes of the Abyss\""
   },
   {
    "basePrice": 898,
@@ -1582,10 +1666,12 @@
    "discountPct": 33,
    "gameId": "g061",
    "id": "g061-dlc2",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2026-09-30",
    "released": true,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "title": "VOIDSTRIKE — Season Pass"
   },
   {
@@ -1594,11 +1680,11 @@
    "discountPct": 0,
    "gameId": "g062",
    "id": "g062-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-08-23",
    "released": false,
    "saleReason": null,
-   "title": "鉄血の狙撃手 — Original Soundtrack"
+   "title": "鉄血の狙撃手 — オリジナルサウンドトラック"
   },
   {
    "basePrice": 478,
@@ -1606,11 +1692,11 @@
    "discountPct": 0,
    "gameId": "g062",
    "id": "g062-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2028-01-11",
    "released": false,
    "saleReason": null,
-   "title": "鉄血の狙撃手 — 擴充包「古龍的低語」"
+   "title": "鉄血の狙撃手 — 拡張パック「古龍のささやき」"
   },
   {
    "basePrice": 199,
@@ -1618,11 +1704,11 @@
    "discountPct": 0,
    "gameId": "g063",
    "id": "g063-dlc1",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2027-02-23",
    "released": false,
    "saleReason": null,
-   "title": "Neon Requiem: District 9 — Digital Artbook"
+   "title": "Neon Requiem: District 9 — Art Book"
   },
   {
    "basePrice": 528,
@@ -1630,11 +1716,11 @@
    "discountPct": 0,
    "gameId": "g063",
    "id": "g063-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-03-26",
    "released": false,
    "saleReason": null,
-   "title": "Neon Requiem: District 9 — 擴充包「灰燼之境」"
+   "title": "Neon Requiem: District 9 — Expansion \"Realm of Ashes\""
   },
   {
    "basePrice": 358,
@@ -1642,11 +1728,11 @@
    "discountPct": 0,
    "gameId": "g064",
    "id": "g064-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-09-06",
    "released": false,
    "saleReason": null,
-   "title": "Star Marine: Exile — 擴充包「破碎王冠」"
+   "title": "Star Marine: Exile — Expansion \"The Shattered Crown\""
   },
   {
    "basePrice": 418,
@@ -1654,7 +1740,7 @@
    "discountPct": 0,
    "gameId": "g066",
    "id": "g066-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-10-23",
    "released": false,
    "saleReason": null,
@@ -1666,7 +1752,7 @@
    "discountPct": 0,
    "gameId": "g067",
    "id": "g067-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-03-29",
    "released": false,
    "saleReason": null,
@@ -1678,10 +1764,12 @@
    "discountPct": 29,
    "gameId": "g068",
    "id": "g068-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2026-04-17",
    "released": true,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "title": "極寒前線 1944 — Season Pass"
   },
   {
@@ -1690,10 +1778,12 @@
    "discountPct": 54,
    "gameId": "g068",
    "id": "g068-dlc2",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2026-04-14",
    "released": true,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "title": "極寒前線 1944 — Season Pass"
   },
   {
@@ -1702,10 +1792,12 @@
    "discountPct": 41,
    "gameId": "g068",
    "id": "g068-dlc3",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2026-06-17",
    "released": true,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "title": "極寒前線 1944 — Original Soundtrack"
   },
   {
@@ -1714,7 +1806,7 @@
    "discountPct": 0,
    "gameId": "g069",
    "id": "g069-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2028-02-26",
    "released": false,
    "saleReason": null,
@@ -1726,11 +1818,11 @@
    "discountPct": 0,
    "gameId": "g072",
    "id": "g072-dlc1",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2027-01-27",
    "released": false,
    "saleReason": null,
-   "title": "The Impossible Machine — Digital Artbook"
+   "title": "The Impossible Machine — Art Book"
   },
   {
    "basePrice": 249,
@@ -1738,7 +1830,7 @@
    "discountPct": 0,
    "gameId": "g073",
    "id": "g073-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2028-01-09",
    "released": false,
    "saleReason": null,
@@ -1750,11 +1842,11 @@
    "discountPct": 0,
    "gameId": "g073",
    "id": "g073-dlc2",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2027-03-16",
    "released": false,
    "saleReason": null,
-   "title": "色彩のカケラ — 角色包「血月升起」"
+   "title": "色彩のカケラ — Character Pack \"Rise of the Blood Moon\""
   },
   {
    "basePrice": 149,
@@ -1762,11 +1854,11 @@
    "discountPct": 0,
    "gameId": "g073",
    "id": "g073-dlc3",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-09-27",
    "released": false,
    "saleReason": null,
-   "title": "色彩のカケラ — 擴充包「遠征北方」"
+   "title": "色彩のカケラ — Expansion \"The Northern Expedition\""
   },
   {
    "basePrice": 198,
@@ -1774,11 +1866,11 @@
    "discountPct": 0,
    "gameId": "g076",
    "id": "g076-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-07-27",
    "released": false,
    "saleReason": null,
-   "title": "Labyrinth of Echoes — 擴充包「霧中燈塔」"
+   "title": "Labyrinth of Echoes — Expansion \"The Lighthouse in the Fog\""
   },
   {
    "basePrice": 149,
@@ -1786,7 +1878,7 @@
    "discountPct": 0,
    "gameId": "g076",
    "id": "g076-dlc2",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-09-16",
    "released": false,
    "saleReason": null,
@@ -1798,11 +1890,11 @@
    "discountPct": 0,
    "gameId": "g078",
    "id": "g078-dlc1",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2028-04-29",
    "released": false,
    "saleReason": null,
-   "title": "Midnight Grand Prix — 角色包「遠征北方」"
+   "title": "Midnight Grand Prix — Character Pack \"The Northern Expedition\""
   },
   {
    "basePrice": 228,
@@ -1810,11 +1902,11 @@
    "discountPct": 0,
    "gameId": "g079",
    "id": "g079-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-12-11",
    "released": true,
    "saleReason": null,
-   "title": "峠のドリフト王 — 擴充包「秘境探險」"
+   "title": "峠のドリフト王 — 拡張パック「秘境探検」"
   },
   {
    "basePrice": 358,
@@ -1822,11 +1914,11 @@
    "discountPct": 0,
    "gameId": "g080",
    "id": "g080-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-12-18",
    "released": false,
    "saleReason": null,
-   "title": "Skyline Racers Turbo — 擴充包「失落王座」"
+   "title": "Skyline Racers Turbo — Expansion \"The Lost Throne\""
   },
   {
    "basePrice": 299,
@@ -1834,7 +1926,7 @@
    "discountPct": 0,
    "gameId": "g080",
    "id": "g080-dlc2",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2028-02-15",
    "released": false,
    "saleReason": null,
@@ -1846,11 +1938,11 @@
    "discountPct": 0,
    "gameId": "g081",
    "id": "g081-dlc1",
-   "kind": "美術設定集",
+   "kind": "art-book",
    "releaseDate": "2028-01-11",
    "released": false,
    "saleReason": null,
-   "title": "雪原ラリー選手権 — Digital Artbook"
+   "title": "雪原ラリー選手権 — Art Book"
   },
   {
    "basePrice": 348,
@@ -1858,7 +1950,7 @@
    "discountPct": 0,
    "gameId": "g081",
    "id": "g081-dlc2",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-03-14",
    "released": false,
    "saleReason": null,
@@ -1870,11 +1962,11 @@
    "discountPct": 0,
    "gameId": "g081",
    "id": "g081-dlc3",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2026-12-15",
    "released": true,
    "saleReason": null,
-   "title": "雪原ラリー選手権 — 角色包「機械之夢」"
+   "title": "雪原ラリー選手権 — Character Pack \"Mechanical Dreams\""
   },
   {
    "basePrice": 348,
@@ -1882,11 +1974,11 @@
    "discountPct": 0,
    "gameId": "g082",
    "id": "g082-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-09-26",
    "released": true,
    "saleReason": null,
-   "title": "Neon Drift: Osaka Nights — 擴充包「深淵迴響」"
+   "title": "Neon Drift: Osaka Nights — Expansion \"Echoes of the Abyss\""
   },
   {
    "basePrice": 358,
@@ -1894,11 +1986,11 @@
    "discountPct": 0,
    "gameId": "g082",
    "id": "g082-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-06-10",
    "released": false,
    "saleReason": null,
-   "title": "Neon Drift: Osaka Nights — 擴充包「遠征北方」"
+   "title": "Neon Drift: Osaka Nights — Expansion \"The Northern Expedition\""
   },
   {
    "basePrice": 478,
@@ -1906,7 +1998,7 @@
    "discountPct": 0,
    "gameId": "g082",
    "id": "g082-dlc3",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-01-17",
    "released": false,
    "saleReason": null,
@@ -1918,11 +2010,11 @@
    "discountPct": 0,
    "gameId": "g085",
    "id": "g085-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-07-04",
    "released": false,
    "saleReason": null,
-   "title": "廃校の七不思議 — Season Pass"
+   "title": "廃校の七不思議 — シーズンパス"
   },
   {
    "basePrice": 149,
@@ -1930,11 +2022,11 @@
    "discountPct": 0,
    "gameId": "g085",
    "id": "g085-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-05-22",
    "released": false,
    "saleReason": null,
-   "title": "廃校の七不思議 — 擴充包「終焉序曲」"
+   "title": "廃校の七不思議 — 拡張パック「終焉の序曲」"
   },
   {
    "basePrice": 188,
@@ -1942,11 +2034,11 @@
    "discountPct": 0,
    "gameId": "g085",
    "id": "g085-dlc3",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-08-08",
    "released": false,
    "saleReason": null,
-   "title": "廃校の七不思議 — 擴充包「機械之夢」"
+   "title": "廃校の七不思議 — 拡張パック「機械の夢」"
   },
   {
    "basePrice": 278,
@@ -1954,11 +2046,11 @@
    "discountPct": 0,
    "gameId": "g086",
    "id": "g086-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-10-03",
    "released": false,
    "saleReason": null,
-   "title": "Signal Lost: Deep Frequency — 擴充包「星海彼方」"
+   "title": "Signal Lost: Deep Frequency — Expansion \"Beyond the Sea of Stars\""
   },
   {
    "basePrice": 149,
@@ -1966,11 +2058,11 @@
    "discountPct": 0,
    "gameId": "g093",
    "id": "g093-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-06-02",
    "released": false,
    "saleReason": null,
-   "title": "カードバトラー・クロニクル — 擴充包「霓虹深處」"
+   "title": "カードバトラー・クロニクル — Expansion \"Depths of Neon\""
   },
   {
    "basePrice": 299,
@@ -1978,11 +2070,11 @@
    "discountPct": 0,
    "gameId": "g095",
    "id": "g095-dlc1",
-   "kind": "角色包",
+   "kind": "character-pack",
    "releaseDate": "2026-12-23",
    "released": true,
    "saleReason": null,
-   "title": "骰子の神様 — 角色包「機械之夢」"
+   "title": "骰子の神様 — Character Pack \"Mechanical Dreams\""
   },
   {
    "basePrice": 149,
@@ -1990,11 +2082,13 @@
    "discountPct": 48,
    "gameId": "g095",
    "id": "g095-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-09-04",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "骰子の神様 — 擴充包「深淵迴響」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "骰子の神様 — Expansion \"Echoes of the Abyss\""
   },
   {
    "basePrice": 348,
@@ -2002,7 +2096,7 @@
    "discountPct": 0,
    "gameId": "g096",
    "id": "g096-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-11-05",
    "released": false,
    "saleReason": null,
@@ -2014,11 +2108,11 @@
    "discountPct": 0,
    "gameId": "g096",
    "id": "g096-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2028-03-30",
    "released": false,
    "saleReason": null,
-   "title": "Voidbound Delvers — 擴充包「時之砂」"
+   "title": "Voidbound Delvers — Expansion \"Sands of Time\""
   },
   {
    "basePrice": 348,
@@ -2026,7 +2120,7 @@
    "discountPct": 0,
    "gameId": "g096",
    "id": "g096-dlc3",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2028-04-25",
    "released": false,
    "saleReason": null,
@@ -2038,11 +2132,13 @@
    "discountPct": 20,
    "gameId": "g059",
    "id": "g059-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-12-24",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "Paper Plane Post — 擴充包「雪夜航線」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "Paper Plane Post — Expansion \"The Snowy Night Route\""
   },
   {
    "basePrice": 299,
@@ -2050,7 +2146,7 @@
    "discountPct": 0,
    "gameId": "g100",
    "id": "g100-dlc1",
-   "kind": "季票",
+   "kind": "season-pass",
    "releaseDate": "2027-03-01",
    "released": false,
    "saleReason": null,
@@ -2062,11 +2158,13 @@
    "discountPct": 20,
    "gameId": "g014",
    "id": "g014-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-12-25",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "Chronicles of the Sunken Star — 擴充包「沉星殘響」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "Chronicles of the Sunken Star — Expansion \"Echoes of the Sunken Star\""
   },
   {
    "basePrice": 149,
@@ -2074,11 +2172,11 @@
    "discountPct": 0,
    "gameId": "g102",
    "id": "g102-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-01-20",
    "released": false,
    "saleReason": null,
-   "title": "聖夜の灯台守 — Original Soundtrack"
+   "title": "聖夜の灯台守 — オリジナルサウンドトラック"
   },
   {
    "basePrice": 199,
@@ -2086,11 +2184,11 @@
    "discountPct": 0,
    "gameId": "g103",
    "id": "g103-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-02-05",
    "released": false,
    "saleReason": null,
-   "title": "Dungeon of the Sugarplum King — 擴充包「Gingerbread Depths」"
+   "title": "Dungeon of the Sugarplum King — Expansion \"Gingerbread Depths\""
   },
   {
    "basePrice": 149,
@@ -2098,11 +2196,11 @@
    "discountPct": 0,
    "gameId": "g105",
    "id": "g105-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-01-16",
    "released": false,
    "saleReason": null,
-   "title": "真夜中の図書室 — Original Soundtrack"
+   "title": "真夜中の図書室 — オリジナルサウンドトラック"
   },
   {
    "basePrice": 199,
@@ -2110,11 +2208,11 @@
    "discountPct": 0,
    "gameId": "g106",
    "id": "g106-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-02-06",
    "released": false,
    "saleReason": null,
-   "title": "The Frozen River Lantern Festival — 擴充包「春節燈會」"
+   "title": "The Frozen River Lantern Festival — Expansion \"Lunar New Year Lantern Festival\""
   },
   {
    "basePrice": 198,
@@ -2122,11 +2220,13 @@
    "discountPct": 20,
    "gameId": "g098",
    "id": "g098-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-12-26",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "The Snowbound Post Office — 擴充包「年賀状配達」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "The Snowbound Post Office — Expansion \"New Year's Card Delivery\""
   },
   {
    "basePrice": 149,
@@ -2134,7 +2234,7 @@
    "discountPct": 0,
    "gameId": "g107",
    "id": "g107-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-01-23",
    "released": false,
    "saleReason": null,
@@ -2146,11 +2246,11 @@
    "discountPct": 0,
    "gameId": "g108",
    "id": "g108-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-02-20",
    "released": false,
    "saleReason": null,
-   "title": "薔薇十字の決闘 — 擴充包「黒薔薇の騎士」"
+   "title": "薔薇十字の決闘 — 拡張パック「黒薔薇の騎士」"
   },
   {
    "basePrice": 198,
@@ -2158,11 +2258,13 @@
    "discountPct": 20,
    "gameId": "g042",
    "id": "g042-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-12-27",
    "released": true,
-   "saleReason": "冬季特賣",
-   "title": "温泉旅館経営録 — 擴充包「年越し宴会」"
+   "saleReason": {
+    "type": "season"
+   },
+   "title": "温泉旅館経営録 — 拡張パック「年越し宴会」"
   },
   {
    "basePrice": 298,
@@ -2170,11 +2272,14 @@
    "discountPct": 20,
    "gameId": "g003",
    "id": "g003-dlc2",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2026-12-28",
    "released": true,
-   "saleReason": "NEON HARBOR 新作發行紀念特賣",
-   "title": "Neon Ronin: Zero District — 擴充包「年末の港」"
+   "saleReason": {
+    "publisherId": "pub10",
+    "type": "publisher"
+   },
+   "title": "Neon Ronin: Zero District — Expansion \"The Year-End Harbor\""
   },
   {
    "basePrice": 149,
@@ -2182,7 +2287,7 @@
    "discountPct": 0,
    "gameId": "g109",
    "id": "g109-dlc1",
-   "kind": "原聲帶",
+   "kind": "soundtrack",
    "releaseDate": "2027-01-24",
    "released": false,
    "saleReason": null,
@@ -2194,30 +2299,53 @@
    "discountPct": 0,
    "gameId": "g110",
    "id": "g110-dlc1",
-   "kind": "擴充包",
+   "kind": "expansion",
    "releaseDate": "2027-01-31",
    "released": false,
    "saleReason": null,
-   "title": "冬空郵便局と消えた年賀状 — 擴充包「初詣の行列」"
+   "title": "冬空郵便局と消えた年賀状 — 拡張パック「初詣の行列」"
   }
  ],
  "events": [
-  "週一新作上架：NEON HARBOR《Last Train to Neon Harbor》（上市特惠 -20%）與株式会社あおぞら工房《冬空郵便局と消えた年賀状》（-15%）。",
-  "Neon Ronin: Zero District 擴充包「年末の港」今日推出，NEON HARBOR 紀念特賣 -20%，年末的港區再走一趟。",
-  "每日特惠輪替：Starfall Duelists -60%、蒸気機関車レース -70% 雙雙首次特價；峠のドリフト王轉入冬季特賣 -60%，The Endless Staircase 轉入 Atelier Fable 紀念特賣 -50%。",
-  "Vostok Nine 發行商特賣結束：Starforge Command 轉入冬季特賣 -40%、極寒前線 1944 -50%、深海 3000 メートルの闇 -60%，宇宙ステーション建設記折扣結束；完整收藏包加碼同步退場。",
-  "週末特惠 Crimson Valkyrie Protocol -80% 結束，轉入冬季特賣 -50%；冬季特賣第四波 Phantom Trigger Zero 加深至 -35%、カードバトラー・クロニクル -30%。"
+  {
+   "en": "Monday releases: NEON HARBOR's Last Train to Neon Harbor (launch sale -20%) and 株式会社あおぞら工房's 冬空郵便局と消えた年賀状 (-15%).",
+   "ja": "月曜の新発売：NEON HARBOR『Last Train to Neon Harbor』（発売記念セール -20%）と株式会社あおぞら工房『冬空郵便局と消えた年賀状』（-15%）。",
+   "zh": "週一新作上架：NEON HARBOR《Last Train to Neon Harbor》（上市特惠 -20%）與株式会社あおぞら工房《冬空郵便局と消えた年賀状》（-15%）。"
+  },
+  {
+   "en": "The Neon Ronin: Zero District expansion \"年末の港\" is out today, -20% in the NEON HARBOR celebration sale — one more trip through the year-end harbor.",
+   "ja": "Neon Ronin: Zero District 拡張パック「年末の港」が本日登場。NEON HARBOR 記念セール -20%、年末の港をもう一度歩きましょう。",
+   "zh": "Neon Ronin: Zero District 擴充包「年末の港」今日推出，NEON HARBOR 紀念特賣 -20%，年末的港區再走一趟。"
+  },
+  {
+   "en": "Daily deals rotate: Starfall Duelists -60% and 蒸気機関車レース -70%, both first-time sales; 峠のドリフト王 moves into the Winter Sale at -60%, The Endless Staircase into the Atelier Fable celebration sale at -50%.",
+   "ja": "日替わりセール更新：Starfall Duelists -60%、蒸気機関車レース -70%、どちらも初のセール。峠のドリフト王はウィンターセール -60%、The Endless Staircase は Atelier Fable 記念セール -50% へ。",
+   "zh": "每日特惠輪替：Starfall Duelists -60%、蒸気機関車レース -70% 雙雙首次特價；峠のドリフト王轉入冬季特賣 -60%，The Endless Staircase 轉入 Atelier Fable 紀念特賣 -50%。"
+  },
+  {
+   "en": "The Vostok Nine publisher sale ends: Starforge Command moves into the Winter Sale at -40%, 極寒前線 1944 -50%, 深海 3000 メートルの闇 -60%; 宇宙ステーション建設記 returns to full price and the collection boost ends.",
+   "ja": "Vostok Nine のパブリッシャーセール終了：Starforge Command はウィンターセール -40%、極寒前線 1944 -50%、深海 3000 メートルの闇 -60% へ。宇宙ステーション建設記は割引終了、コレクションのブーストも終了しました。",
+   "zh": "Vostok Nine 發行商特賣結束：Starforge Command 轉入冬季特賣 -40%、極寒前線 1944 -50%、深海 3000 メートルの闇 -60%，宇宙ステーション建設記折扣結束；完整收藏包加碼同步退場。"
+  },
+  {
+   "en": "The Crimson Valkyrie Protocol weekend deal (-80%) ends, moving into the Winter Sale at -50%; Winter Sale wave four deepens Phantom Trigger Zero to -35% and カードバトラー・クロニクル to -30%.",
+   "ja": "Crimson Valkyrie Protocol の週末セール -80% が終了し、ウィンターセール -50% へ。ウィンターセール第4波では Phantom Trigger Zero が -35%、カードバトラー・クロニクルが -30% に深化しました。",
+   "zh": "週末特惠 Crimson Valkyrie Protocol -80% 結束，轉入冬季特賣 -50%；冬季特賣第四波 Phantom Trigger Zero 加深至 -35%、カードバトラー・クロニクル -30%。"
+  }
  ],
  "games": [
   {
    "basePrice": 898,
    "chartScore": 100,
    "currentPrice": 308,
-   "description": "刀光與火花交織的高速戰鬥。Blade of the Hollow Moon 以俐落的連段與令人屏息的頭目戰，講述一段關於復仇與救贖的故事。",
+   "description": {
+    "en": "High-speed combat where blades and sparks collide. Blade of the Hollow Moon tells a story of revenge and redemption through crisp combos and breathtaking boss battles.",
+    "ja": "刃と火花が交錯する高速バトル。Blade of the Hollow Moonは、キレのあるコンボと息をのむボス戦で、復讐と救済の物語を描く。",
+    "zh": "刀光與火花交織的高速戰鬥。Blade of the Hollow Moon 以俐落的連段與令人屏息的頭目戰，講述一段關於復仇與救贖的故事。"
+   },
    "discountPct": 66,
    "dlcCount": 3,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 75,
    "id": "g001",
    "motif": "blade",
@@ -2228,15 +2356,17 @@
    "released": true,
    "reviewCount": 793,
    "reviewPct": 80,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": "hollow-moon",
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "支援控制器",
-    "合作"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "controller-support",
+    "co-op"
    ],
    "title": "Blade of the Hollow Moon"
   },
@@ -2244,11 +2374,14 @@
    "basePrice": 1198,
    "chartScore": 39,
    "currentPrice": 1198,
-   "description": "在崩壞的世界裡殺出一條血路。精準的格擋、華麗的處決，以及每一次死亡都讓你更強的成長系統。",
+   "description": {
+    "en": "Carve a bloody path through a crumbling world. Precise parries, spectacular executions, and a progression system that makes you stronger with every death.",
+    "ja": "崩壊した世界で血路を切り開け。正確なパリィ、華麗な処刑、そして死ぬたびに強くなれる成長システムが待っている。",
+    "zh": "在崩壞的世界裡殺出一條血路。精準的格擋、華麗的處決，以及每一次死亡都讓你更強的成長系統。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 94,
    "id": "g002",
    "motif": "blade",
@@ -2263,10 +2396,10 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "女性主角"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "female-protagonist"
    ],
    "title": "鋼鉄のレクイエム"
   },
@@ -2274,11 +2407,14 @@
    "basePrice": 698,
    "chartScore": 53,
    "currentPrice": 278,
-   "description": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。",
+   "description": {
+    "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
+    "ja": "息つく暇もないアクションの饗宴。廃墟の都市から雲上の要塞まで、武器こそが唯一の言葉だ。",
+    "zh": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。"
+   },
    "discountPct": 60,
    "dlcCount": 2,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 124,
    "id": "g003",
    "motif": "blade",
@@ -2289,15 +2425,18 @@
    "released": true,
    "reviewCount": 230,
    "reviewPct": 79,
-   "saleReason": "NEON HARBOR 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub10",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "像素風格",
-    "單人"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "pixel-art",
+    "single-player"
    ],
    "title": "Neon Ronin: Zero District"
   },
@@ -2305,11 +2444,14 @@
    "basePrice": 1498,
    "chartScore": 140,
    "currentPrice": 1128,
-   "description": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。",
+   "description": {
+    "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
+    "ja": "息つく暇もないアクションの饗宴。廃墟の都市から雲上の要塞まで、武器こそが唯一の言葉だ。",
+    "zh": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。"
+   },
    "discountPct": 25,
    "dlcCount": 3,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 337,
    "id": "g004",
    "motif": "blade",
@@ -2320,15 +2462,17 @@
    "released": true,
    "reviewCount": 697,
    "reviewPct": 89,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "合作",
-    "原聲帶出色"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "co-op",
+    "great-soundtrack"
    ],
    "title": "Ashes of the Ninth Legion"
   },
@@ -2336,11 +2480,14 @@
    "basePrice": 588,
    "chartScore": 98,
    "currentPrice": 278,
-   "description": "刀光與火花交織的高速戰鬥。月影忍法帖 以俐落的連段與令人屏息的頭目戰，講述一段關於復仇與救贖的故事。",
+   "description": {
+    "en": "High-speed combat where blades and sparks collide. 月影忍法帖 tells a story of revenge and redemption through crisp combos and breathtaking boss battles.",
+    "ja": "刃と火花が交錯する高速バトル。月影忍法帖は、キレのあるコンボと息をのむボス戦で、復讐と救済の物語を描く。",
+    "zh": "刀光與火花交織的高速戰鬥。月影忍法帖 以俐落的連段與令人屏息的頭目戰，講述一段關於復仇與救贖的故事。"
+   },
    "discountPct": 53,
    "dlcCount": 3,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 307,
    "id": "g005",
    "motif": "blade",
@@ -2351,15 +2498,17 @@
    "released": true,
    "reviewCount": 1029,
    "reviewPct": 95,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "氛圍",
-    "像素風格"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "atmosphere",
+    "pixel-art"
    ],
    "title": "月影忍法帖"
   },
@@ -2367,11 +2516,14 @@
    "basePrice": 488,
    "chartScore": 28,
    "currentPrice": 488,
-   "description": "在崩壞的世界裡殺出一條血路。精準的格擋、華麗的處決，以及每一次死亡都讓你更強的成長系統。",
+   "description": {
+    "en": "Carve a bloody path through a crumbling world. Precise parries, spectacular executions, and a progression system that makes you stronger with every death.",
+    "ja": "崩壊した世界で血路を切り開け。正確なパリィ、華麗な処刑、そして死ぬたびに強くなれる成長システムが待っている。",
+    "zh": "在崩壞的世界裡殺出一條血路。精準的格擋、華麗的處決，以及每一次死亡都讓你更強的成長系統。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 195,
    "id": "g006",
    "motif": "blade",
@@ -2386,10 +2538,10 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "多人"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "multiplayer"
    ],
    "title": "Gravity Breaker"
   },
@@ -2397,11 +2549,14 @@
    "basePrice": 998,
    "chartScore": 145,
    "currentPrice": 498,
-   "description": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。",
+   "description": {
+    "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
+    "ja": "息つく暇もないアクションの饗宴。廃墟の都市から雲上の要塞まで、武器こそが唯一の言葉だ。",
+    "zh": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。"
+   },
    "discountPct": 50,
    "dlcCount": 1,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 176,
    "id": "g007",
    "motif": "blade",
@@ -2412,14 +2567,16 @@
    "released": true,
    "reviewCount": 1165,
    "reviewPct": 83,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "手繪風格"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "hand-drawn"
    ],
    "title": "Crimson Valkyrie Protocol"
   },
@@ -2427,11 +2584,14 @@
    "basePrice": 698,
    "chartScore": 62,
    "currentPrice": 698,
-   "description": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。",
+   "description": {
+    "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
+    "ja": "息つく暇もないアクションの饗宴。廃墟の都市から雲上の要塞まで、武器こそが唯一の言葉だ。",
+    "zh": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 143,
    "id": "g008",
    "motif": "blade",
@@ -2446,11 +2606,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "氛圍",
-    "重玩性高"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "atmosphere",
+    "replayable"
    ],
    "title": "荒野のガンマン伝説"
   },
@@ -2458,11 +2618,14 @@
    "basePrice": 398,
    "chartScore": 64,
    "currentPrice": 398,
-   "description": "刀光與火花交織的高速戰鬥。Shadow of the Paper Crane 以俐落的連段與令人屏息的頭目戰，講述一段關於復仇與救贖的故事。",
+   "description": {
+    "en": "High-speed combat where blades and sparks collide. Shadow of the Paper Crane tells a story of revenge and redemption through crisp combos and breathtaking boss battles.",
+    "ja": "刃と火花が交錯する高速バトル。Shadow of the Paper Craneは、キレのあるコンボと息をのむボス戦で、復讐と救済の物語を描く。",
+    "zh": "刀光與火花交織的高速戰鬥。Shadow of the Paper Crane 以俐落的連段與令人屏息的頭目戰，講述一段關於復仇與救贖的故事。"
+   },
    "discountPct": 0,
    "dlcCount": 3,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 109,
    "id": "g009",
    "motif": "blade",
@@ -2477,11 +2640,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "合作",
-    "劇情豐富"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "co-op",
+    "story-rich"
    ],
    "title": "Shadow of the Paper Crane"
   },
@@ -2489,11 +2652,14 @@
    "basePrice": 798,
    "chartScore": 40,
    "currentPrice": 359,
-   "description": "刀光與火花交織的高速戰鬥。鉄の心臓 以俐落的連段與令人屏息的頭目戰，講述一段關於復仇與救贖的故事。",
+   "description": {
+    "en": "High-speed combat where blades and sparks collide. 鉄の心臓 tells a story of revenge and redemption through crisp combos and breathtaking boss battles.",
+    "ja": "刃と火花が交錯する高速バトル。鉄の心臓は、キレのあるコンボと息をのむボス戦で、復讐と救済の物語を描く。",
+    "zh": "刀光與火花交織的高速戰鬥。鉄の心臓 以俐落的連段與令人屏息的頭目戰，講述一段關於復仇與救贖的故事。"
+   },
    "discountPct": 55,
    "dlcCount": 2,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 248,
    "id": "g010",
    "motif": "blade",
@@ -2504,15 +2670,18 @@
    "released": true,
    "reviewCount": 90,
    "reviewPct": 83,
-   "saleReason": "鉄と薔薇社 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub6",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "劇情豐富",
-    "合作"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "story-rich",
+    "co-op"
    ],
    "title": "鉄の心臓"
   },
@@ -2520,11 +2689,14 @@
    "basePrice": 588,
    "chartScore": 89,
    "currentPrice": 238,
-   "description": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。",
+   "description": {
+    "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
+    "ja": "息つく暇もないアクションの饗宴。廃墟の都市から雲上の要塞まで、武器こそが唯一の言葉だ。",
+    "zh": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。"
+   },
    "discountPct": 60,
    "dlcCount": 0,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 312,
    "id": "g011",
    "motif": "blade",
@@ -2535,15 +2707,17 @@
    "released": true,
    "reviewCount": 222,
    "reviewPct": 68,
-   "saleReason": "每日特惠",
+   "saleReason": {
+    "type": "daily"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "合作",
-    "氛圍"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "co-op",
+    "atmosphere"
    ],
    "title": "Starfall Duelists"
   },
@@ -2551,11 +2725,14 @@
    "basePrice": 798,
    "chartScore": 52,
    "currentPrice": 798,
-   "description": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。",
+   "description": {
+    "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
+    "ja": "息つく暇もないアクションの饗宴。廃墟の都市から雲上の要塞まで、武器こそが唯一の言葉だ。",
+    "zh": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。"
+   },
    "discountPct": 0,
    "dlcCount": 3,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 246,
    "id": "g012",
    "motif": "blade",
@@ -2570,10 +2747,10 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "氛圍"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "atmosphere"
    ],
    "title": "夜叉姫と七つの封印"
   },
@@ -2581,11 +2758,14 @@
    "basePrice": 1498,
    "chartScore": 66,
    "currentPrice": 1498,
-   "description": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。",
+   "description": {
+    "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
+    "ja": "息つく暇もないアクションの饗宴。廃墟の都市から雲上の要塞まで、武器こそが唯一の言葉だ。",
+    "zh": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。"
+   },
    "discountPct": 0,
    "dlcCount": 2,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 255,
    "id": "g013",
    "motif": "blade",
@@ -2600,11 +2780,11 @@
    "sequelOf": "g001",
    "seriesId": "hollow-moon",
    "tags": [
-    "動作",
-    "砍殺",
-    "快節奏",
-    "單人",
-    "女性主角"
+    "action",
+    "hack-and-slash",
+    "fast-paced",
+    "single-player",
+    "female-protagonist"
    ],
    "title": "Blade of the Hollow Moon II"
   },
@@ -2612,11 +2792,14 @@
    "basePrice": 1498,
    "chartScore": 160,
    "currentPrice": 238,
-   "description": "一段橫跨大陸的壯闊旅程。與夥伴相遇、抉擇命運，在Chronicles of the Sunken Star 的世界裡寫下屬於你的傳說。",
+   "description": {
+    "en": "An epic journey across a vast continent. Meet companions, choose your fate, and write your own legend in the world of Chronicles of the Sunken Star.",
+    "ja": "大陸を横断する壮大な旅。仲間と出会い、運命を選び、Chronicles of the Sunken Starの世界に自分の伝説を刻もう。",
+    "zh": "一段橫跨大陸的壯闊旅程。與夥伴相遇、抉擇命運，在Chronicles of the Sunken Star 的世界裡寫下屬於你的傳說。"
+   },
    "discountPct": 84,
    "dlcCount": 2,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 298,
    "id": "g014",
    "motif": "castle",
@@ -2627,15 +2810,17 @@
    "released": true,
    "reviewCount": 2345,
    "reviewPct": 82,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": "sunken-star",
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "原聲帶出色",
-    "支援控制器"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "great-soundtrack",
+    "controller-support"
    ],
    "title": "Chronicles of the Sunken Star"
   },
@@ -2643,11 +2828,14 @@
    "basePrice": 1198,
    "chartScore": 150,
    "currentPrice": 398,
-   "description": "從無名小卒到傳說英雄。自由配點、職業轉換與多重結局，每一次遊玩都是不同的故事。",
+   "description": {
+    "en": "From nameless nobody to legendary hero. Free stat allocation, class changes, and multiple endings make every playthrough a different story.",
+    "ja": "無名の新人から伝説の英雄へ。自由なステータス配分、職業チェンジ、マルチエンディングで、プレイするたびに違う物語が生まれる。",
+    "zh": "從無名小卒到傳說英雄。自由配點、職業轉換與多重結局，每一次遊玩都是不同的故事。"
+   },
    "discountPct": 67,
    "dlcCount": 3,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 241,
    "id": "g015",
    "motif": "castle",
@@ -2658,15 +2846,17 @@
    "released": true,
    "reviewCount": 1678,
    "reviewPct": 93,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": "aether",
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "像素風格",
-    "重玩性高"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "pixel-art",
+    "replayable"
    ],
    "title": "蒼穹のエーテルノーツ"
   },
@@ -2674,11 +2864,14 @@
    "basePrice": 698,
    "chartScore": 106,
    "currentPrice": 523,
-   "description": "古老的預言、失落的王國、以及一群不肯放棄的旅人。超過六十小時的主線劇情與豐富的支線任務。",
+   "description": {
+    "en": "An ancient prophecy, a lost kingdom, and a band of travelers who refuse to give up. Over sixty hours of main story, plus a wealth of side quests.",
+    "ja": "古の予言、失われた王国、そして諦めない旅人たち。60時間を超えるメインストーリーと豊富なサブクエストが待っている。",
+    "zh": "古老的預言、失落的王國、以及一群不肯放棄的旅人。超過六十小時的主線劇情與豐富的支線任務。"
+   },
    "discountPct": 25,
    "dlcCount": 1,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 335,
    "id": "g016",
    "motif": "castle",
@@ -2689,15 +2882,18 @@
    "released": true,
    "reviewCount": 578,
    "reviewPct": 75,
-   "saleReason": "Atelier Fable 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub11",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "重玩性高",
-    "女性主角"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "replayable",
+    "female-protagonist"
    ],
    "title": "The Last Cartographer of Eld"
   },
@@ -2705,11 +2901,14 @@
    "basePrice": 1498,
    "chartScore": 30,
    "currentPrice": 938,
-   "description": "一段橫跨大陸的壯闊旅程。與夥伴相遇、抉擇命運，在龍脈戦記アストライア 的世界裡寫下屬於你的傳說。",
+   "description": {
+    "en": "An epic journey across a vast continent. Meet companions, choose your fate, and write your own legend in the world of 龍脈戦記アストライア.",
+    "ja": "大陸を横断する壮大な旅。仲間と出会い、運命を選び、龍脈戦記アストライアの世界に自分の伝説を刻もう。",
+    "zh": "一段橫跨大陸的壯闊旅程。與夥伴相遇、抉擇命運，在龍脈戦記アストライア 的世界裡寫下屬於你的傳說。"
+   },
    "discountPct": 37,
    "dlcCount": 2,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 189,
    "id": "g017",
    "motif": "castle",
@@ -2720,15 +2919,17 @@
    "released": true,
    "reviewCount": 222,
    "reviewPct": 91,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "支援控制器",
-    "像素風格"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "controller-support",
+    "pixel-art"
    ],
    "title": "龍脈戦記アストライア"
   },
@@ -2736,11 +2937,14 @@
    "basePrice": 1798,
    "chartScore": 139,
    "currentPrice": 1798,
-   "description": "古老的預言、失落的王國、以及一群不肯放棄的旅人。超過六十小時的主線劇情與豐富的支線任務。",
+   "description": {
+    "en": "An ancient prophecy, a lost kingdom, and a band of travelers who refuse to give up. Over sixty hours of main story, plus a wealth of side quests.",
+    "ja": "古の予言、失われた王国、そして諦めない旅人たち。60時間を超えるメインストーリーと豊富なサブクエストが待っている。",
+    "zh": "古老的預言、失落的王國、以及一群不肯放棄的旅人。超過六十小時的主線劇情與豐富的支線任務。"
+   },
    "discountPct": 0,
    "dlcCount": 3,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 222,
    "id": "g018",
    "motif": "castle",
@@ -2755,11 +2959,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "重玩性高",
-    "單人"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "replayable",
+    "single-player"
    ],
    "title": "Embers of the Fallen Throne"
   },
@@ -2767,11 +2971,14 @@
    "basePrice": 588,
    "chartScore": 79,
    "currentPrice": 353,
-   "description": "古老的預言、失落的王國、以及一群不肯放棄的旅人。超過六十小時的主線劇情與豐富的支線任務。",
+   "description": {
+    "en": "An ancient prophecy, a lost kingdom, and a band of travelers who refuse to give up. Over sixty hours of main story, plus a wealth of side quests.",
+    "ja": "古の予言、失われた王国、そして諦めない旅人たち。60時間を超えるメインストーリーと豊富なサブクエストが待っている。",
+    "zh": "古老的預言、失落的王國、以及一群不肯放棄的旅人。超過六十小時的主線劇情與豐富的支線任務。"
+   },
    "discountPct": 40,
    "dlcCount": 1,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 265,
    "id": "g019",
    "motif": "castle",
@@ -2782,15 +2989,18 @@
    "released": true,
    "reviewCount": 838,
    "reviewPct": 90,
-   "saleReason": "蜜柑堂 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub15",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "像素風格",
-    "原聲帶出色"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "pixel-art",
+    "great-soundtrack"
    ],
    "title": "星屑クロニクル"
   },
@@ -2798,11 +3008,14 @@
    "basePrice": 898,
    "chartScore": 22,
    "currentPrice": 629,
-   "description": "從無名小卒到傳說英雄。自由配點、職業轉換與多重結局，每一次遊玩都是不同的故事。",
+   "description": {
+    "en": "From nameless nobody to legendary hero. Free stat allocation, class changes, and multiple endings make every playthrough a different story.",
+    "ja": "無名の新人から伝説の英雄へ。自由なステータス配分、職業チェンジ、マルチエンディングで、プレイするたびに違う物語が生まれる。",
+    "zh": "從無名小卒到傳說英雄。自由配點、職業轉換與多重結局，每一次遊玩都是不同的故事。"
+   },
    "discountPct": 30,
    "dlcCount": 2,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 143,
    "id": "g020",
    "motif": "castle",
@@ -2813,15 +3026,18 @@
    "released": true,
    "reviewCount": 64,
    "reviewPct": 85,
-   "saleReason": "Atelier Fable 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub11",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "支援控制器",
-    "原聲帶出色"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "controller-support",
+    "great-soundtrack"
    ],
    "title": "Witch of the Hollow Vale"
   },
@@ -2829,11 +3045,14 @@
    "basePrice": 698,
    "chartScore": 75,
    "currentPrice": 698,
-   "description": "一段橫跨大陸的壯闊旅程。與夥伴相遇、抉擇命運，在幻塔の守護者たち 的世界裡寫下屬於你的傳說。",
+   "description": {
+    "en": "An epic journey across a vast continent. Meet companions, choose your fate, and write your own legend in the world of 幻塔の守護者たち.",
+    "ja": "大陸を横断する壮大な旅。仲間と出会い、運命を選び、幻塔の守護者たちの世界に自分の伝説を刻もう。",
+    "zh": "一段橫跨大陸的壯闊旅程。與夥伴相遇、抉擇命運，在幻塔の守護者たち 的世界裡寫下屬於你的傳說。"
+   },
    "discountPct": 0,
    "dlcCount": 2,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 12,
    "id": "g021",
    "motif": "castle",
@@ -2848,11 +3067,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "開放世界",
-    "單人"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "open-world",
+    "single-player"
    ],
    "title": "幻塔の守護者たち"
   },
@@ -2860,11 +3079,14 @@
    "basePrice": 1198,
    "chartScore": 114,
    "currentPrice": 478,
-   "description": "一段橫跨大陸的壯闊旅程。與夥伴相遇、抉擇命運，在Ironbound Saga 的世界裡寫下屬於你的傳說。",
+   "description": {
+    "en": "An epic journey across a vast continent. Meet companions, choose your fate, and write your own legend in the world of Ironbound Saga.",
+    "ja": "大陸を横断する壮大な旅。仲間と出会い、運命を選び、Ironbound Sagaの世界に自分の伝説を刻もう。",
+    "zh": "一段橫跨大陸的壯闊旅程。與夥伴相遇、抉擇命運，在Ironbound Saga 的世界裡寫下屬於你的傳說。"
+   },
    "discountPct": 60,
    "dlcCount": 3,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 156,
    "id": "g022",
    "motif": "castle",
@@ -2875,15 +3097,17 @@
    "released": true,
    "reviewCount": 1997,
    "reviewPct": 70,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "合作",
-    "像素風格"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "co-op",
+    "pixel-art"
    ],
    "title": "Ironbound Saga"
   },
@@ -2891,11 +3115,14 @@
    "basePrice": 488,
    "chartScore": 87,
    "currentPrice": 208,
-   "description": "古老的預言、失落的王國、以及一群不肯放棄的旅人。超過六十小時的主線劇情與豐富的支線任務。",
+   "description": {
+    "en": "An ancient prophecy, a lost kingdom, and a band of travelers who refuse to give up. Over sixty hours of main story, plus a wealth of side quests.",
+    "ja": "古の予言、失われた王国、そして諦めない旅人たち。60時間を超えるメインストーリーと豊富なサブクエストが待っている。",
+    "zh": "古老的預言、失落的王國、以及一群不肯放棄的旅人。超過六十小時的主線劇情與豐富的支線任務。"
+   },
    "discountPct": 57,
    "dlcCount": 2,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 15,
    "id": "g023",
    "motif": "castle",
@@ -2906,15 +3133,17 @@
    "released": true,
    "reviewCount": 1136,
    "reviewPct": 66,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "支援控制器",
-    "開放世界"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "controller-support",
+    "open-world"
    ],
    "title": "ルーンメイカーの旅"
   },
@@ -2922,11 +3151,14 @@
    "basePrice": 1498,
    "chartScore": 63,
    "currentPrice": 1498,
-   "description": "古老的預言、失落的王國、以及一群不肯放棄的旅人。超過六十小時的主線劇情與豐富的支線任務。",
+   "description": {
+    "en": "An ancient prophecy, a lost kingdom, and a band of travelers who refuse to give up. Over sixty hours of main story, plus a wealth of side quests.",
+    "ja": "古の予言、失われた王国、そして諦めない旅人たち。60時間を超えるメインストーリーと豊富なサブクエストが待っている。",
+    "zh": "古老的預言、失落的王國、以及一群不肯放棄的旅人。超過六十小時的主線劇情與豐富的支線任務。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 5,
    "id": "g024",
    "motif": "castle",
@@ -2941,11 +3173,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "原聲帶出色",
-    "合作"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "great-soundtrack",
+    "co-op"
    ],
    "title": "Kingdoms of Salt and Cinder"
   },
@@ -2953,11 +3185,14 @@
    "basePrice": 998,
    "chartScore": 40,
    "currentPrice": 308,
-   "description": "從無名小卒到傳說英雄。自由配點、職業轉換與多重結局，每一次遊玩都是不同的故事。",
+   "description": {
+    "en": "From nameless nobody to legendary hero. Free stat allocation, class changes, and multiple endings make every playthrough a different story.",
+    "ja": "無名の新人から伝説の英雄へ。自由なステータス配分、職業チェンジ、マルチエンディングで、プレイするたびに違う物語が生まれる。",
+    "zh": "從無名小卒到傳說英雄。自由配點、職業轉換與多重結局，每一次遊玩都是不同的故事。"
+   },
    "discountPct": 69,
    "dlcCount": 1,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 7,
    "id": "g025",
    "motif": "castle",
@@ -2968,15 +3203,17 @@
    "released": true,
    "reviewCount": 180,
    "reviewPct": 93,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "單人",
-    "開放世界"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "single-player",
+    "open-world"
    ],
    "title": "暁の騎士団"
   },
@@ -2984,11 +3221,14 @@
    "basePrice": 1498,
    "chartScore": 48,
    "currentPrice": 1498,
-   "description": "一段橫跨大陸的壯闊旅程。與夥伴相遇、抉擇命運，在蒼穹のエーテルノーツ II 的世界裡寫下屬於你的傳說。",
+   "description": {
+    "en": "An epic journey across a vast continent. Meet companions, choose your fate, and write your own legend in the world of 蒼穹のエーテルノーツ II.",
+    "ja": "大陸を横断する壮大な旅。仲間と出会い、運命を選び、蒼穹のエーテルノーツ IIの世界に自分の伝説を刻もう。",
+    "zh": "一段橫跨大陸的壯闊旅程。與夥伴相遇、抉擇命運，在蒼穹のエーテルノーツ II 的世界裡寫下屬於你的傳說。"
+   },
    "discountPct": 0,
    "dlcCount": 2,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 323,
    "id": "g026",
    "motif": "castle",
@@ -3003,11 +3243,11 @@
    "sequelOf": "g015",
    "seriesId": "aether",
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "像素風格",
-    "合作"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "pixel-art",
+    "co-op"
    ],
    "title": "蒼穹のエーテルノーツ II"
   },
@@ -3015,11 +3255,14 @@
    "basePrice": 1198,
    "chartScore": 93,
    "currentPrice": 238,
-   "description": "運籌帷幄，決勝千里。經營領地、調度軍團，在Empires of the Iron Coast 中與列強爭奪天下。",
+   "description": {
+    "en": "Plan your strategy and decide victory from afar. Manage your territory, command your legions, and vie with rival powers for dominion in Empires of the Iron Coast.",
+    "ja": "戦略を練り、遠くから勝利を決めよ。領地を経営し、軍団を指揮して、Empires of the Iron Coastで列強と天下を争え。",
+    "zh": "運籌帷幄，決勝千里。經營領地、調度軍團，在Empires of the Iron Coast 中與列強爭奪天下。"
+   },
    "discountPct": 80,
    "dlcCount": 3,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 113,
    "id": "g027",
    "motif": "banner",
@@ -3030,15 +3273,17 @@
    "released": true,
    "reviewCount": 709,
    "reviewPct": 93,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": "iron-coast",
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "合作",
-    "多人"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "co-op",
+    "multiplayer"
    ],
    "title": "Empires of the Iron Coast"
   },
@@ -3046,11 +3291,14 @@
    "basePrice": 898,
    "chartScore": 42,
    "currentPrice": 898,
-   "description": "外交、貿易與戰爭環環相扣。你的每一個決策，都將改寫這個世界的版圖。",
+   "description": {
+    "en": "Diplomacy, trade, and war are all intertwined. Every decision you make will redraw the map of this world.",
+    "ja": "外交、貿易、戦争が複雑に絡み合う。あなたの決断のひとつひとつが、この世界の版図を塗り替える。",
+    "zh": "外交、貿易與戰爭環環相扣。你的每一個決策，都將改寫這個世界的版圖。"
+   },
    "discountPct": 0,
    "dlcCount": 2,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 327,
    "id": "g028",
    "motif": "banner",
@@ -3065,11 +3313,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "女性主角",
-    "開放世界"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "female-protagonist",
+    "open-world"
    ],
    "title": "群雄割拠の時代"
   },
@@ -3077,11 +3325,14 @@
    "basePrice": 998,
    "chartScore": 127,
    "currentPrice": 598,
-   "description": "運籌帷幄，決勝千里。經營領地、調度軍團，在Starforge Command 中與列強爭奪天下。",
+   "description": {
+    "en": "Plan your strategy and decide victory from afar. Manage your territory, command your legions, and vie with rival powers for dominion in Starforge Command.",
+    "ja": "戦略を練り、遠くから勝利を決めよ。領地を経営し、軍団を指揮して、Starforge Commandで列強と天下を争え。",
+    "zh": "運籌帷幄，決勝千里。經營領地、調度軍團，在Starforge Command 中與列強爭奪天下。"
+   },
    "discountPct": 40,
    "dlcCount": 1,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 153,
    "id": "g029",
    "motif": "banner",
@@ -3092,15 +3343,17 @@
    "released": true,
    "reviewCount": 447,
    "reviewPct": 81,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "合作",
-    "女性主角"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "co-op",
+    "female-protagonist"
    ],
    "title": "Starforge Command"
   },
@@ -3108,11 +3361,14 @@
    "basePrice": 698,
    "chartScore": 35,
    "currentPrice": 698,
-   "description": "運籌帷幄，決勝千里。經營領地、調度軍團，在大戦略：北極航路 中與列強爭奪天下。",
+   "description": {
+    "en": "Plan your strategy and decide victory from afar. Manage your territory, command your legions, and vie with rival powers for dominion in 大戦略：北極航路.",
+    "ja": "戦略を練り、遠くから勝利を決めよ。領地を経営し、軍団を指揮して、大戦略：北極航路で列強と天下を争え。",
+    "zh": "運籌帷幄，決勝千里。經營領地、調度軍團，在大戦略：北極航路 中與列強爭奪天下。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 321,
    "id": "g030",
    "motif": "banner",
@@ -3127,11 +3383,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "劇情豐富",
-    "支援控制器"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "story-rich",
+    "controller-support"
    ],
    "title": "大戦略：北極航路"
   },
@@ -3139,11 +3395,14 @@
    "basePrice": 798,
    "chartScore": 130,
    "currentPrice": 798,
-   "description": "從一座小城到橫跨大陸的帝國。深度模擬的經濟與軍事系統，獻給喜歡長考的指揮官。",
+   "description": {
+    "en": "From a single small town to an empire spanning a continent. Deeply simulated economic and military systems, made for commanders who love to think long and hard.",
+    "ja": "小さな町から大陸をまたぐ帝国へ。深くシミュレーションされた経済・軍事システムは、じっくり考えるのが好きな指揮官のためのものだ。",
+    "zh": "從一座小城到橫跨大陸的帝國。深度模擬的經濟與軍事系統，獻給喜歡長考的指揮官。"
+   },
    "discountPct": 0,
    "dlcCount": 3,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 221,
    "id": "g031",
    "motif": "banner",
@@ -3158,11 +3417,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "像素風格",
-    "支援控制器"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "pixel-art",
+    "controller-support"
    ],
    "title": "The Long Winter War"
   },
@@ -3170,11 +3429,14 @@
    "basePrice": 588,
    "chartScore": 54,
    "currentPrice": 412,
-   "description": "運籌帷幄，決勝千里。經營領地、調度軍團，在城塞都市の防衛線 中與列強爭奪天下。",
+   "description": {
+    "en": "Plan your strategy and decide victory from afar. Manage your territory, command your legions, and vie with rival powers for dominion in 城塞都市の防衛線.",
+    "ja": "戦略を練り、遠くから勝利を決めよ。領地を経営し、軍団を指揮して、城塞都市の防衛線で列強と天下を争え。",
+    "zh": "運籌帷幄，決勝千里。經營領地、調度軍團，在城塞都市の防衛線 中與列強爭奪天下。"
+   },
    "discountPct": 30,
    "dlcCount": 0,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 12,
    "id": "g032",
    "motif": "banner",
@@ -3185,14 +3447,17 @@
    "released": true,
    "reviewCount": 100,
    "reviewPct": 71,
-   "saleReason": "鉄と薔薇社 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub6",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "重玩性高"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "replayable"
    ],
    "title": "城塞都市の防衛線"
   },
@@ -3200,11 +3465,14 @@
    "basePrice": 698,
    "chartScore": 87,
    "currentPrice": 168,
-   "description": "運籌帷幄，決勝千里。經營領地、調度軍團，在Galactic Senate 中與列強爭奪天下。",
+   "description": {
+    "en": "Plan your strategy and decide victory from afar. Manage your territory, command your legions, and vie with rival powers for dominion in Galactic Senate.",
+    "ja": "戦略を練り、遠くから勝利を決めよ。領地を経営し、軍団を指揮して、Galactic Senateで列強と天下を争え。",
+    "zh": "運籌帷幄，決勝千里。經營領地、調度軍團，在Galactic Senate 中與列強爭奪天下。"
+   },
    "discountPct": 76,
    "dlcCount": 3,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 352,
    "id": "g033",
    "motif": "banner",
@@ -3215,15 +3483,17 @@
    "released": true,
    "reviewCount": 683,
    "reviewPct": 96,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "原聲帶出色",
-    "重玩性高"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "great-soundtrack",
+    "replayable"
    ],
    "title": "Galactic Senate"
   },
@@ -3231,11 +3501,14 @@
    "basePrice": 488,
    "chartScore": 77,
    "currentPrice": 158,
-   "description": "外交、貿易與戰爭環環相扣。你的每一個決策，都將改寫這個世界的版圖。",
+   "description": {
+    "en": "Diplomacy, trade, and war are all intertwined. Every decision you make will redraw the map of this world.",
+    "ja": "外交、貿易、戦争が複雑に絡み合う。あなたの決断のひとつひとつが、この世界の版図を塗り替える。",
+    "zh": "外交、貿易與戰爭環環相扣。你的每一個決策，都將改寫這個世界的版圖。"
+   },
    "discountPct": 68,
    "dlcCount": 0,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 169,
    "id": "g034",
    "motif": "banner",
@@ -3246,15 +3519,17 @@
    "released": true,
    "reviewCount": 452,
    "reviewPct": 73,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "多人",
-    "像素風格"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "multiplayer",
+    "pixel-art"
    ],
    "title": "戦国商人伝"
   },
@@ -3262,11 +3537,14 @@
    "basePrice": 898,
    "chartScore": 62,
    "currentPrice": 404,
-   "description": "從一座小城到橫跨大陸的帝國。深度模擬的經濟與軍事系統，獻給喜歡長考的指揮官。",
+   "description": {
+    "en": "From a single small town to an empire spanning a continent. Deeply simulated economic and military systems, made for commanders who love to think long and hard.",
+    "ja": "小さな町から大陸をまたぐ帝国へ。深くシミュレーションされた経済・軍事システムは、じっくり考えるのが好きな指揮官のためのものだ。",
+    "zh": "從一座小城到橫跨大陸的帝國。深度模擬的經濟與軍事系統，獻給喜歡長考的指揮官。"
+   },
    "discountPct": 55,
    "dlcCount": 2,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 109,
    "id": "g035",
    "motif": "banner",
@@ -3277,15 +3555,18 @@
    "released": true,
    "reviewCount": 733,
    "reviewPct": 81,
-   "saleReason": "NEON HARBOR 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub10",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "手繪風格",
-    "原聲帶出色"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "hand-drawn",
+    "great-soundtrack"
    ],
    "title": "Tides of Conquest"
   },
@@ -3293,11 +3574,14 @@
    "basePrice": 1198,
    "chartScore": 70,
    "currentPrice": 1198,
-   "description": "運籌帷幄，決勝千里。經營領地、調度軍團，在機甲師団エルドラド 中與列強爭奪天下。",
+   "description": {
+    "en": "Plan your strategy and decide victory from afar. Manage your territory, command your legions, and vie with rival powers for dominion in 機甲師団エルドラド.",
+    "ja": "戦略を練り、遠くから勝利を決めよ。領地を経営し、軍団を指揮して、機甲師団エルドラドで列強と天下を争え。",
+    "zh": "運籌帷幄，決勝千里。經營領地、調度軍團，在機甲師団エルドラド 中與列強爭奪天下。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 156,
    "id": "g036",
    "motif": "banner",
@@ -3312,11 +3596,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "像素風格",
-    "手繪風格"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "pixel-art",
+    "hand-drawn"
    ],
    "title": "機甲師団エルドラド"
   },
@@ -3324,11 +3608,14 @@
    "basePrice": 1498,
    "chartScore": 90,
    "currentPrice": 1498,
-   "description": "從一座小城到橫跨大陸的帝國。深度模擬的經濟與軍事系統，獻給喜歡長考的指揮官。",
+   "description": {
+    "en": "From a single small town to an empire spanning a continent. Deeply simulated economic and military systems, made for commanders who love to think long and hard.",
+    "ja": "小さな町から大陸をまたぐ帝国へ。深くシミュレーションされた経済・軍事システムは、じっくり考えるのが好きな指揮官のためのものだ。",
+    "zh": "從一座小城到橫跨大陸的帝國。深度模擬的經濟與軍事系統，獻給喜歡長考的指揮官。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "strategy",
-   "genreLabel": "策略",
    "hue": 132,
    "id": "g037",
    "motif": "banner",
@@ -3343,11 +3630,11 @@
    "sequelOf": "g027",
    "seriesId": "iron-coast",
    "tags": [
-    "策略",
-    "戰棋",
-    "經營帝國",
-    "單人",
-    "劇情豐富"
+    "strategy",
+    "tactics",
+    "empire-building",
+    "single-player",
+    "story-rich"
    ],
    "title": "Empires of the Iron Coast II"
   },
@@ -3355,11 +3642,14 @@
    "basePrice": 398,
    "chartScore": 57,
    "currentPrice": 178,
-   "description": "放慢腳步，經營屬於你的小天地。星屑農園 是一款讓人不知不覺玩到深夜的療癒經營遊戲。",
+   "description": {
+    "en": "Slow down and tend your own little corner of the world. 星屑農園 is a soothing management game you'll find yourself playing late into the night.",
+    "ja": "ゆっくりと、自分だけの小さな世界を経営しよう。星屑農園は、気づけば夜更かししてしまう癒やしの経営ゲームだ。",
+    "zh": "放慢腳步，經營屬於你的小天地。星屑農園 是一款讓人不知不覺玩到深夜的療癒經營遊戲。"
+   },
    "discountPct": 55,
    "dlcCount": 0,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 257,
    "id": "g038",
    "motif": "house",
@@ -3370,15 +3660,17 @@
    "released": true,
    "reviewCount": 390,
    "reviewPct": 94,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": "farm",
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "開放世界",
-    "合作"
+    "simulation",
+    "management",
+    "cozy",
+    "open-world",
+    "co-op"
    ],
    "title": "星屑農園"
   },
@@ -3386,11 +3678,14 @@
    "basePrice": 488,
    "chartScore": 66,
    "currentPrice": 488,
-   "description": "從零開始打造夢想中的事業。招募員工、研發新品、擴張版圖，看著數字一點一點成長。",
+   "description": {
+    "en": "Build the business of your dreams from scratch. Hire staff, develop new products, expand your reach, and watch the numbers grow little by little.",
+    "ja": "ゼロから夢の事業を築き上げよう。スタッフを雇い、新商品を開発し、版図を広げながら、数字が少しずつ伸びていくのを見守ろう。",
+    "zh": "從零開始打造夢想中的事業。招募員工、研發新品、擴張版圖，看著數字一點一點成長。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 43,
    "id": "g039",
    "motif": "house",
@@ -3405,10 +3700,10 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "手繪風格"
+    "simulation",
+    "management",
+    "cozy",
+    "hand-drawn"
    ],
    "title": "Tiny Town Tycoon"
   },
@@ -3416,11 +3711,14 @@
    "basePrice": 349,
    "chartScore": 104,
    "currentPrice": 138,
-   "description": "沒有敵人，只有生活。種田、做菜、交朋友，在這個小鎮裡找到屬於自己的節奏。",
+   "description": {
+    "en": "No enemies, just life. Farm, cook, make friends, and find your own rhythm in this little town.",
+    "ja": "敵はいない、あるのは暮らしだけ。畑を耕し、料理をし、友達を作って、この小さな町で自分だけのリズムを見つけよう。",
+    "zh": "沒有敵人，只有生活。種田、做菜、交朋友，在這個小鎮裡找到屬於自己的節奏。"
+   },
    "discountPct": 60,
    "dlcCount": 3,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 283,
    "id": "g040",
    "motif": "house",
@@ -3431,15 +3729,18 @@
    "released": true,
    "reviewCount": 1299,
    "reviewPct": 85,
-   "saleReason": "山茶花堂 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub8",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "女性主角",
-    "劇情豐富"
+    "simulation",
+    "management",
+    "cozy",
+    "female-protagonist",
+    "story-rich"
    ],
    "title": "港町食堂ものがたり"
   },
@@ -3447,11 +3748,14 @@
    "basePrice": 698,
    "chartScore": 103,
    "currentPrice": 338,
-   "description": "放慢腳步，經營屬於你的小天地。Orbital Station Manager 是一款讓人不知不覺玩到深夜的療癒經營遊戲。",
+   "description": {
+    "en": "Slow down and tend your own little corner of the world. Orbital Station Manager is a soothing management game you'll find yourself playing late into the night.",
+    "ja": "ゆっくりと、自分だけの小さな世界を経営しよう。Orbital Station Managerは、気づけば夜更かししてしまう癒やしの経営ゲームだ。",
+    "zh": "放慢腳步，經營屬於你的小天地。Orbital Station Manager 是一款讓人不知不覺玩到深夜的療癒經營遊戲。"
+   },
    "discountPct": 52,
    "dlcCount": 2,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 231,
    "id": "g041",
    "motif": "house",
@@ -3462,15 +3766,17 @@
    "released": true,
    "reviewCount": 724,
    "reviewPct": 81,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "支援控制器",
-    "氛圍"
+    "simulation",
+    "management",
+    "cozy",
+    "controller-support",
+    "atmosphere"
    ],
    "title": "Orbital Station Manager"
   },
@@ -3478,11 +3784,14 @@
    "basePrice": 488,
    "chartScore": 46,
    "currentPrice": 244,
-   "description": "沒有敵人，只有生活。種田、做菜、交朋友，在這個小鎮裡找到屬於自己的節奏。",
+   "description": {
+    "en": "No enemies, just life. Farm, cook, make friends, and find your own rhythm in this little town.",
+    "ja": "敵はいない、あるのは暮らしだけ。畑を耕し、料理をし、友達を作って、この小さな町で自分だけのリズムを見つけよう。",
+    "zh": "沒有敵人，只有生活。種田、做菜、交朋友，在這個小鎮裡找到屬於自己的節奏。"
+   },
    "discountPct": 50,
    "dlcCount": 1,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 314,
    "id": "g042",
    "motif": "house",
@@ -3493,15 +3802,18 @@
    "released": true,
    "reviewCount": 592,
    "reviewPct": 96,
-   "saleReason": "株式会社あおぞら工房 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub1",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "手繪風格",
-    "氛圍"
+    "simulation",
+    "management",
+    "cozy",
+    "hand-drawn",
+    "atmosphere"
    ],
    "title": "温泉旅館経営録"
   },
@@ -3509,11 +3821,14 @@
    "basePrice": 998,
    "chartScore": 89,
    "currentPrice": 498,
-   "description": "從零開始打造夢想中的事業。招募員工、研發新品、擴張版圖，看著數字一點一點成長。",
+   "description": {
+    "en": "Build the business of your dreams from scratch. Hire staff, develop new products, expand your reach, and watch the numbers grow little by little.",
+    "ja": "ゼロから夢の事業を築き上げよう。スタッフを雇い、新商品を開発し、版図を広げながら、数字が少しずつ伸びていくのを見守ろう。",
+    "zh": "從零開始打造夢想中的事業。招募員工、研發新品、擴張版圖，看著數字一點一點成長。"
+   },
    "discountPct": 50,
    "dlcCount": 1,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 4,
    "id": "g043",
    "motif": "house",
@@ -3524,15 +3839,17 @@
    "released": true,
    "reviewCount": 1686,
    "reviewPct": 88,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "手繪風格",
-    "開放世界"
+    "simulation",
+    "management",
+    "cozy",
+    "hand-drawn",
+    "open-world"
    ],
    "title": "Railroad Empire: Silk Road"
   },
@@ -3540,11 +3857,14 @@
    "basePrice": 299,
    "chartScore": 58,
    "currentPrice": 299,
-   "description": "放慢腳步，經營屬於你的小天地。猫カフェ経営シミュレーション 是一款讓人不知不覺玩到深夜的療癒經營遊戲。",
+   "description": {
+    "en": "Slow down and tend your own little corner of the world. 猫カフェ経営シミュレーション is a soothing management game you'll find yourself playing late into the night.",
+    "ja": "ゆっくりと、自分だけの小さな世界を経営しよう。猫カフェ経営シミュレーションは、気づけば夜更かししてしまう癒やしの経営ゲームだ。",
+    "zh": "放慢腳步，經營屬於你的小天地。猫カフェ経営シミュレーション 是一款讓人不知不覺玩到深夜的療癒經營遊戲。"
+   },
    "discountPct": 0,
    "dlcCount": 2,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 118,
    "id": "g044",
    "motif": "house",
@@ -3559,11 +3879,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "開放世界",
-    "合作"
+    "simulation",
+    "management",
+    "cozy",
+    "open-world",
+    "co-op"
    ],
    "title": "猫カフェ経営シミュレーション"
   },
@@ -3571,11 +3891,14 @@
    "basePrice": 398,
    "chartScore": 99,
    "currentPrice": 318,
-   "description": "從零開始打造夢想中的事業。招募員工、研發新品、擴張版圖，看著數字一點一點成長。",
+   "description": {
+    "en": "Build the business of your dreams from scratch. Hire staff, develop new products, expand your reach, and watch the numbers grow little by little.",
+    "ja": "ゼロから夢の事業を築き上げよう。スタッフを雇い、新商品を開発し、版図を広げながら、数字が少しずつ伸びていくのを見守ろう。",
+    "zh": "從零開始打造夢想中的事業。招募員工、研發新品、擴張版圖，看著數字一點一點成長。"
+   },
    "discountPct": 20,
    "dlcCount": 2,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 173,
    "id": "g045",
    "motif": "house",
@@ -3586,15 +3909,18 @@
    "released": true,
    "reviewCount": 486,
    "reviewPct": 79,
-   "saleReason": "Paper Lantern Games 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub13",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "女性主角",
-    "劇情豐富"
+    "simulation",
+    "management",
+    "cozy",
+    "female-protagonist",
+    "story-rich"
    ],
    "title": "Deep Sea Aquarium"
   },
@@ -3602,11 +3928,14 @@
    "basePrice": 588,
    "chartScore": 106,
    "currentPrice": 588,
-   "description": "沒有敵人，只有生活。種田、做菜、交朋友，在這個小鎮裡找到屬於自己的節奏。",
+   "description": {
+    "en": "No enemies, just life. Farm, cook, make friends, and find your own rhythm in this little town.",
+    "ja": "敵はいない、あるのは暮らしだけ。畑を耕し、料理をし、友達を作って、この小さな町で自分だけのリズムを見つけよう。",
+    "zh": "沒有敵人，只有生活。種田、做菜、交朋友，在這個小鎮裡找到屬於自己的節奏。"
+   },
    "discountPct": 0,
    "dlcCount": 3,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 149,
    "id": "g046",
    "motif": "house",
@@ -3621,11 +3950,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "單人",
-    "女性主角"
+    "simulation",
+    "management",
+    "cozy",
+    "single-player",
+    "female-protagonist"
    ],
    "title": "宇宙ステーション建設記"
   },
@@ -3633,11 +3962,14 @@
    "basePrice": 488,
    "chartScore": 96,
    "currentPrice": 148,
-   "description": "放慢腳步，經營屬於你的小天地。Vineyard of the Valley 是一款讓人不知不覺玩到深夜的療癒經營遊戲。",
+   "description": {
+    "en": "Slow down and tend your own little corner of the world. Vineyard of the Valley is a soothing management game you'll find yourself playing late into the night.",
+    "ja": "ゆっくりと、自分だけの小さな世界を経営しよう。Vineyard of the Valleyは、気づけば夜更かししてしまう癒やしの経営ゲームだ。",
+    "zh": "放慢腳步，經營屬於你的小天地。Vineyard of the Valley 是一款讓人不知不覺玩到深夜的療癒經營遊戲。"
+   },
    "discountPct": 70,
    "dlcCount": 3,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 55,
    "id": "g047",
    "motif": "house",
@@ -3648,15 +3980,17 @@
    "released": true,
    "reviewCount": 749,
    "reviewPct": 82,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "劇情豐富",
-    "原聲帶出色"
+    "simulation",
+    "management",
+    "cozy",
+    "story-rich",
+    "great-soundtrack"
    ],
    "title": "Vineyard of the Valley"
   },
@@ -3664,11 +3998,14 @@
    "basePrice": 488,
    "chartScore": 74,
    "currentPrice": 488,
-   "description": "沒有敵人，只有生活。種田、做菜、交朋友，在這個小鎮裡找到屬於自己的節奏。",
+   "description": {
+    "en": "No enemies, just life. Farm, cook, make friends, and find your own rhythm in this little town.",
+    "ja": "敵はいない、あるのは暮らしだけ。畑を耕し、料理をし、友達を作って、この小さな町で自分だけのリズムを見つけよう。",
+    "zh": "沒有敵人，只有生活。種田、做菜、交朋友，在這個小鎮裡找到屬於自己的節奏。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 209,
    "id": "g048",
    "motif": "house",
@@ -3683,10 +4020,10 @@
    "sequelOf": "g038",
    "seriesId": "farm",
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "像素風格"
+    "simulation",
+    "management",
+    "cozy",
+    "pixel-art"
    ],
    "title": "星屑農園 2"
   },
@@ -3694,11 +4031,14 @@
    "basePrice": 588,
    "chartScore": 65,
    "currentPrice": 588,
-   "description": "一封來歷不明的信，一段被遺忘的過去。The Clockwork Garden 帶你走進一個充滿秘密的小鎮。",
+   "description": {
+    "en": "A letter from an unknown sender, a forgotten past. The Clockwork Garden takes you into a small town full of secrets.",
+    "ja": "差出人不明の手紙、忘れられた過去。The Clockwork Gardenが、秘密に満ちた小さな町へとあなたを誘う。",
+    "zh": "一封來歷不明的信，一段被遺忘的過去。The Clockwork Garden 帶你走進一個充滿秘密的小鎮。"
+   },
    "discountPct": 0,
    "dlcCount": 2,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 182,
    "id": "g049",
    "motif": "mountain",
@@ -3713,10 +4053,10 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "多人"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "multiplayer"
    ],
    "title": "The Clockwork Garden"
   },
@@ -3724,11 +4064,14 @@
    "basePrice": 398,
    "chartScore": 20,
    "currentPrice": 238,
-   "description": "探索、對話、拼湊真相。你的選擇將決定這段旅程的終點。",
+   "description": {
+    "en": "Explore, talk, and piece together the truth. Your choices will decide where this journey ends.",
+    "ja": "探索し、会話し、真実を組み立てよう。あなたの選択が、この旅の結末を決める。",
+    "zh": "探索、對話、拼湊真相。你的選擇將決定這段旅程的終點。"
+   },
    "discountPct": 40,
    "dlcCount": 0,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 347,
    "id": "g050",
    "motif": "mountain",
@@ -3739,15 +4082,18 @@
    "released": true,
    "reviewCount": 305,
    "reviewPct": 98,
-   "saleReason": "山茶花堂 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub8",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": "fog-port",
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "像素風格",
-    "氛圍"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "pixel-art",
+    "atmosphere"
    ],
    "title": "霧の港町と消えた手紙"
   },
@@ -3755,11 +4101,14 @@
    "basePrice": 698,
    "chartScore": 37,
    "currentPrice": 338,
-   "description": "手繪的風景、動人的配樂，以及一個關於告別與重逢的故事。適合一個安靜的夜晚。",
+   "description": {
+    "en": "Hand-drawn scenery, a moving soundtrack, and a story of farewells and reunions. Perfect for a quiet evening.",
+    "ja": "手描きの風景、心に響く音楽、そして別れと再会の物語。静かな夜にぴったりの一作。",
+    "zh": "手繪的風景、動人的配樂，以及一個關於告別與重逢的故事。適合一個安靜的夜晚。"
+   },
    "discountPct": 52,
    "dlcCount": 1,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 262,
    "id": "g051",
    "motif": "mountain",
@@ -3770,15 +4119,18 @@
    "released": true,
    "reviewCount": 159,
    "reviewPct": 90,
-   "saleReason": "Northlight Works 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub0",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "手繪風格",
-    "多人"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "hand-drawn",
+    "multiplayer"
    ],
    "title": "Echoes of a Distant Shore"
   },
@@ -3786,11 +4138,14 @@
    "basePrice": 349,
    "chartScore": 53,
    "currentPrice": 349,
-   "description": "探索、對話、拼湊真相。你的選擇將決定這段旅程的終點。",
+   "description": {
+    "en": "Explore, talk, and piece together the truth. Your choices will decide where this journey ends.",
+    "ja": "探索し、会話し、真実を組み立てよう。あなたの選択が、この旅の結末を決める。",
+    "zh": "探索、對話、拼湊真相。你的選擇將決定這段旅程的終點。"
+   },
    "discountPct": 0,
    "dlcCount": 2,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 129,
    "id": "g052",
    "motif": "mountain",
@@ -3805,11 +4160,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "像素風格",
-    "支援控制器"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "pixel-art",
+    "controller-support"
    ],
    "title": "星降る夜の図書館"
   },
@@ -3817,11 +4172,14 @@
    "basePrice": 488,
    "chartScore": 66,
    "currentPrice": 218,
-   "description": "一封來歷不明的信，一段被遺忘的過去。The Vanishing of Professor Wren 帶你走進一個充滿秘密的小鎮。",
+   "description": {
+    "en": "A letter from an unknown sender, a forgotten past. The Vanishing of Professor Wren takes you into a small town full of secrets.",
+    "ja": "差出人不明の手紙、忘れられた過去。The Vanishing of Professor Wrenが、秘密に満ちた小さな町へとあなたを誘う。",
+    "zh": "一封來歷不明的信，一段被遺忘的過去。The Vanishing of Professor Wren 帶你走進一個充滿秘密的小鎮。"
+   },
    "discountPct": 55,
    "dlcCount": 3,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 150,
    "id": "g053",
    "motif": "mountain",
@@ -3832,14 +4190,16 @@
    "released": true,
    "reviewCount": 932,
    "reviewPct": 71,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "氛圍"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "atmosphere"
    ],
    "title": "The Vanishing of Professor Wren"
   },
@@ -3847,11 +4207,14 @@
    "basePrice": 249,
    "chartScore": 87,
    "currentPrice": 28,
-   "description": "探索、對話、拼湊真相。你的選擇將決定這段旅程的終點。",
+   "description": {
+    "en": "Explore, talk, and piece together the truth. Your choices will decide where this journey ends.",
+    "ja": "探索し、会話し、真実を組み立てよう。あなたの選択が、この旅の結末を決める。",
+    "zh": "探索、對話、拼湊真相。你的選擇將決定這段旅程的終點。"
+   },
    "discountPct": 89,
    "dlcCount": 0,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 44,
    "id": "g054",
    "motif": "mountain",
@@ -3862,15 +4225,17 @@
    "released": true,
    "reviewCount": 624,
    "reviewPct": 89,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "重玩性高",
-    "像素風格"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "replayable",
+    "pixel-art"
    ],
    "title": "雨上がりのバス停"
   },
@@ -3878,11 +4243,14 @@
    "basePrice": 398,
    "chartScore": 109,
    "currentPrice": 199,
-   "description": "一封來歷不明的信，一段被遺忘的過去。Beneath a Paper Moon 帶你走進一個充滿秘密的小鎮。",
+   "description": {
+    "en": "A letter from an unknown sender, a forgotten past. Beneath a Paper Moon takes you into a small town full of secrets.",
+    "ja": "差出人不明の手紙、忘れられた過去。Beneath a Paper Moonが、秘密に満ちた小さな町へとあなたを誘う。",
+    "zh": "一封來歷不明的信，一段被遺忘的過去。Beneath a Paper Moon 帶你走進一個充滿秘密的小鎮。"
+   },
    "discountPct": 50,
    "dlcCount": 0,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 271,
    "id": "g055",
    "motif": "mountain",
@@ -3893,15 +4261,18 @@
    "released": true,
    "reviewCount": 844,
    "reviewPct": 95,
-   "saleReason": "Paper Lantern Games 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub13",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "單人",
-    "合作"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "single-player",
+    "co-op"
    ],
    "title": "Beneath a Paper Moon"
   },
@@ -3909,11 +4280,14 @@
    "basePrice": 588,
    "chartScore": 46,
    "currentPrice": 588,
-   "description": "探索、對話、拼湊真相。你的選擇將決定這段旅程的終點。",
+   "description": {
+    "en": "Explore, converse, and piece together the truth. Your choices will decide where this journey ends.",
+    "ja": "探索し、語らい、真実をつなぎ合わせよう。あなたの選択が、この旅の結末を決める。",
+    "zh": "探索、對話、拼湊真相。你的選擇將決定這段旅程的終點。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 32,
    "id": "g056",
    "motif": "mountain",
@@ -3928,10 +4302,10 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "多人"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "multiplayer"
    ],
    "title": "忘却の島のアリス"
   },
@@ -3939,11 +4313,14 @@
    "basePrice": 488,
    "chartScore": 68,
    "currentPrice": 68,
-   "description": "一封來歷不明的信，一段被遺忘的過去。The Lighthouse Keeper's Daughter 帶你走進一個充滿秘密的小鎮。",
+   "description": {
+    "en": "A letter of unknown origin, a past long forgotten. The Lighthouse Keeper's Daughter leads you into a small town full of secrets.",
+    "ja": "差出人不明の手紙と、忘れ去られた過去。The Lighthouse Keeper's Daughter が、秘密に満ちた小さな町へあなたを誘う。",
+    "zh": "一封來歷不明的信，一段被遺忘的過去。The Lighthouse Keeper's Daughter 帶你走進一個充滿秘密的小鎮。"
+   },
    "discountPct": 86,
    "dlcCount": 0,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 315,
    "id": "g057",
    "motif": "mountain",
@@ -3954,15 +4331,17 @@
    "released": true,
    "reviewCount": 591,
    "reviewPct": 81,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "像素風格",
-    "重玩性高"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "pixel-art",
+    "replayable"
    ],
    "title": "The Lighthouse Keeper's Daughter"
   },
@@ -3970,11 +4349,14 @@
    "basePrice": 698,
    "chartScore": 146,
    "currentPrice": 348,
-   "description": "手繪的風景、動人的配樂，以及一個關於告別與重逢的故事。適合一個安靜的夜晚。",
+   "description": {
+    "en": "Hand-drawn landscapes, a moving score, and a story of farewell and reunion. Perfect for a quiet evening.",
+    "ja": "手描きの風景、心に響く音楽、そして別れと再会の物語。静かな夜にぴったりの一作。",
+    "zh": "手繪的風景、動人的配樂，以及一個關於告別與重逢的故事。適合一個安靜的夜晚。"
+   },
    "discountPct": 50,
    "dlcCount": 1,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 105,
    "id": "g058",
    "motif": "mountain",
@@ -3985,15 +4367,18 @@
    "released": true,
    "reviewCount": 707,
    "reviewPct": 73,
-   "saleReason": "山茶花堂 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub8",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "氛圍",
-    "女性主角"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "atmosphere",
+    "female-protagonist"
    ],
    "title": "千年樹の約束"
   },
@@ -4001,11 +4386,14 @@
    "basePrice": 0,
    "chartScore": 111,
    "currentPrice": 0,
-   "description": "一封來歷不明的信，一段被遺忘的過去。Paper Plane Post 帶你走進一個充滿秘密的小鎮。",
+   "description": {
+    "en": "A letter of unknown origin, a past long forgotten. Paper Plane Post leads you into a small town full of secrets.",
+    "ja": "差出人不明の手紙と、忘れ去られた過去。Paper Plane Post が、秘密に満ちた小さな町へあなたを誘う。",
+    "zh": "一封來歷不明的信，一段被遺忘的過去。Paper Plane Post 帶你走進一個充滿秘密的小鎮。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 2,
    "id": "g059",
    "motif": "mountain",
@@ -4020,10 +4408,10 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "重玩性高"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "replayable"
    ],
    "title": "Paper Plane Post"
   },
@@ -4031,11 +4419,14 @@
    "basePrice": 488,
    "chartScore": 40,
    "currentPrice": 488,
-   "description": "探索、對話、拼湊真相。你的選擇將決定這段旅程的終點。",
+   "description": {
+    "en": "Explore, converse, and piece together the truth. Your choices will decide where this journey ends.",
+    "ja": "探索し、語らい、真実をつなぎ合わせよう。あなたの選択が、この旅の結末を決める。",
+    "zh": "探索、對話、拼湊真相。你的選擇將決定這段旅程的終點。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 205,
    "id": "g060",
    "motif": "mountain",
@@ -4050,10 +4441,10 @@
    "sequelOf": "g050",
    "seriesId": "fog-port",
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "單人"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "single-player"
    ],
    "title": "霧の港町と消えた手紙：続章"
   },
@@ -4061,11 +4452,14 @@
    "basePrice": 1498,
    "chartScore": 69,
    "currentPrice": 674,
-   "description": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。",
+   "description": {
+    "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
+    "ja": "ネオンと硝煙のあいだで生き延びろ。チームを組み、装備を整え、突破せよ。一戦ごとに新たな戦術が試される。",
+    "zh": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。"
+   },
    "discountPct": 55,
    "dlcCount": 2,
    "genre": "shooter",
-   "genreLabel": "射擊",
    "hue": 96,
    "id": "g061",
    "motif": "target",
@@ -4076,15 +4470,17 @@
    "released": true,
    "reviewCount": 352,
    "reviewPct": 81,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": "voidstrike",
    "tags": [
-    "射擊",
-    "第一人稱",
-    "多人",
-    "合作",
-    "氛圍"
+    "shooter",
+    "first-person",
+    "multiplayer",
+    "co-op",
+    "atmosphere"
    ],
    "title": "VOIDSTRIKE"
   },
@@ -4092,11 +4488,14 @@
    "basePrice": 898,
    "chartScore": 114,
    "currentPrice": 539,
-   "description": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。",
+   "description": {
+    "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
+    "ja": "ネオンと硝煙のあいだで生き延びろ。チームを組み、装備を整え、突破せよ。一戦ごとに新たな戦術が試される。",
+    "zh": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。"
+   },
    "discountPct": 40,
    "dlcCount": 2,
    "genre": "shooter",
-   "genreLabel": "射擊",
    "hue": 24,
    "id": "g062",
    "motif": "target",
@@ -4107,15 +4506,18 @@
    "released": true,
    "reviewCount": 454,
    "reviewPct": 82,
-   "saleReason": "鉄と薔薇社 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub6",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "射擊",
-    "第一人稱",
-    "多人",
-    "女性主角",
-    "支援控制器"
+    "shooter",
+    "first-person",
+    "multiplayer",
+    "female-protagonist",
+    "controller-support"
    ],
    "title": "鉄血の狙撃手"
   },
@@ -4123,11 +4525,14 @@
    "basePrice": 1198,
    "chartScore": 50,
    "currentPrice": 658,
-   "description": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。",
+   "description": {
+    "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
+    "ja": "ネオンと硝煙のあいだで生き延びろ。チームを組み、装備を整え、突破せよ。一戦ごとに新たな戦術が試される。",
+    "zh": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。"
+   },
    "discountPct": 45,
    "dlcCount": 2,
    "genre": "shooter",
-   "genreLabel": "射擊",
    "hue": 349,
    "id": "g063",
    "motif": "target",
@@ -4138,15 +4543,17 @@
    "released": true,
    "reviewCount": 209,
    "reviewPct": 72,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "射擊",
-    "第一人稱",
-    "多人",
-    "像素風格",
-    "劇情豐富"
+    "shooter",
+    "first-person",
+    "multiplayer",
+    "pixel-art",
+    "story-rich"
    ],
    "title": "Neon Requiem: District 9"
   },
@@ -4154,11 +4561,14 @@
    "basePrice": 998,
    "chartScore": 74,
    "currentPrice": 998,
-   "description": "槍火、掩體與腎上腺素。Star Marine: Exile 帶來拳拳到肉的射擊手感與多樣的戰場模式。",
+   "description": {
+    "en": "Gunfire, cover, and adrenaline. Star Marine: Exile delivers visceral, hard-hitting shooting and a wide variety of battlefield modes.",
+    "ja": "銃火と遮蔽物、そしてアドレナリン。Star Marine: Exile は手応え抜群の射撃感と多彩な戦場モードを届ける。",
+    "zh": "槍火、掩體與腎上腺素。Star Marine: Exile 帶來拳拳到肉的射擊手感與多樣的戰場模式。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "shooter",
-   "genreLabel": "射擊",
    "hue": 340,
    "id": "g064",
    "motif": "target",
@@ -4173,11 +4583,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "射擊",
-    "第一人稱",
-    "多人",
-    "開放世界",
-    "合作"
+    "shooter",
+    "first-person",
+    "multiplayer",
+    "open-world",
+    "co-op"
    ],
    "title": "Star Marine: Exile"
   },
@@ -4185,11 +4595,14 @@
    "basePrice": 0,
    "chartScore": 93,
    "currentPrice": 0,
-   "description": "未來的戰場沒有仁慈。精準的槍法與團隊默契，決定誰能活著離開。",
+   "description": {
+    "en": "The battlefield of the future knows no mercy. Precise aim and team coordination decide who makes it out alive.",
+    "ja": "未来の戦場に慈悲はない。正確な射撃とチームの連携が、誰が生きて帰れるかを決める。",
+    "zh": "未來的戰場沒有仁慈。精準的槍法與團隊默契，決定誰能活著離開。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "shooter",
-   "genreLabel": "射擊",
    "hue": 211,
    "id": "g065",
    "motif": "target",
@@ -4204,10 +4617,10 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "射擊",
-    "第一人稱",
-    "多人",
-    "重玩性高"
+    "shooter",
+    "first-person",
+    "multiplayer",
+    "replayable"
    ],
    "title": "弾幕少女大戦"
   },
@@ -4215,11 +4628,14 @@
    "basePrice": 698,
    "chartScore": 66,
    "currentPrice": 698,
-   "description": "槍火、掩體與腎上腺素。Rust and Ruin 帶來拳拳到肉的射擊手感與多樣的戰場模式。",
+   "description": {
+    "en": "Gunfire, cover, and adrenaline. Rust and Ruin delivers visceral, hard-hitting shooting and a wide variety of battlefield modes.",
+    "ja": "銃火と遮蔽物、そしてアドレナリン。Rust and Ruin は手応え抜群の射撃感と多彩な戦場モードを届ける。",
+    "zh": "槍火、掩體與腎上腺素。Rust and Ruin 帶來拳拳到肉的射擊手感與多樣的戰場模式。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "shooter",
-   "genreLabel": "射擊",
    "hue": 326,
    "id": "g066",
    "motif": "target",
@@ -4234,11 +4650,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "射擊",
-    "第一人稱",
-    "多人",
-    "劇情豐富",
-    "單人"
+    "shooter",
+    "first-person",
+    "multiplayer",
+    "story-rich",
+    "single-player"
    ],
    "title": "Rust and Ruin"
   },
@@ -4246,11 +4662,14 @@
    "basePrice": 898,
    "chartScore": 73,
    "currentPrice": 588,
-   "description": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。",
+   "description": {
+    "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
+    "ja": "ネオンと硝煙のあいだで生き延びろ。チームを組み、装備を整え、突破せよ。一戦ごとに新たな戦術が試される。",
+    "zh": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。"
+   },
    "discountPct": 35,
    "dlcCount": 1,
    "genre": "shooter",
-   "genreLabel": "射擊",
    "hue": 18,
    "id": "g067",
    "motif": "target",
@@ -4261,15 +4680,17 @@
    "released": true,
    "reviewCount": 195,
    "reviewPct": 66,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "射擊",
-    "第一人稱",
-    "多人",
-    "重玩性高",
-    "原聲帶出色"
+    "shooter",
+    "first-person",
+    "multiplayer",
+    "replayable",
+    "great-soundtrack"
    ],
    "title": "Phantom Trigger Zero"
   },
@@ -4277,11 +4698,14 @@
    "basePrice": 798,
    "chartScore": 101,
    "currentPrice": 399,
-   "description": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。",
+   "description": {
+    "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
+    "ja": "ネオンと硝煙のあいだで生き延びろ。チームを組み、装備を整え、突破せよ。一戦ごとに新たな戦術が試される。",
+    "zh": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。"
+   },
    "discountPct": 50,
    "dlcCount": 3,
    "genre": "shooter",
-   "genreLabel": "射擊",
    "hue": 122,
    "id": "g068",
    "motif": "target",
@@ -4292,15 +4716,17 @@
    "released": true,
    "reviewCount": 912,
    "reviewPct": 72,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "射擊",
-    "第一人稱",
-    "多人",
-    "支援控制器",
-    "劇情豐富"
+    "shooter",
+    "first-person",
+    "multiplayer",
+    "controller-support",
+    "story-rich"
    ],
    "title": "極寒前線 1944"
   },
@@ -4308,11 +4734,14 @@
    "basePrice": 1798,
    "chartScore": 72,
    "currentPrice": 1798,
-   "description": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。",
+   "description": {
+    "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
+    "ja": "ネオンと硝煙のあいだで生き延びろ。チームを組み、装備を整え、突破せよ。一戦ごとに新たな戦術が試される。",
+    "zh": "在霓虹與硝煙之間求生。組隊、配裝、突圍，每一局都是新的戰術考驗。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "shooter",
-   "genreLabel": "射擊",
    "hue": 201,
    "id": "g069",
    "motif": "target",
@@ -4327,10 +4756,10 @@
    "sequelOf": "g061",
    "seriesId": "voidstrike",
    "tags": [
-    "射擊",
-    "第一人稱",
-    "多人",
-    "氛圍"
+    "shooter",
+    "first-person",
+    "multiplayer",
+    "atmosphere"
    ],
    "title": "VOIDSTRIKE: Eclipse"
   },
@@ -4338,11 +4767,14 @@
    "basePrice": 299,
    "chartScore": 53,
    "currentPrice": 68,
-   "description": "色彩、形狀與聲音的交響。適合碎片時間，也適合一口氣通關。",
+   "description": {
+    "en": "A symphony of color, shape, and sound. Perfect for a spare moment—and just as perfect for clearing in one sitting.",
+    "ja": "色彩と形と音のシンフォニー。ちょっとした空き時間にも、一気にクリアするのにもぴったり。",
+    "zh": "色彩、形狀與聲音的交響。適合碎片時間，也適合一口氣通關。"
+   },
    "discountPct": 77,
    "dlcCount": 0,
    "genre": "puzzle",
-   "genreLabel": "益智",
    "hue": 187,
    "id": "g070",
    "motif": "prism",
@@ -4353,15 +4785,17 @@
    "released": true,
    "reviewCount": 204,
    "reviewPct": 70,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "益智",
-    "解謎",
-    "邏輯",
-    "女性主角",
-    "劇情豐富"
+    "puzzle",
+    "puzzle-solving",
+    "logic",
+    "female-protagonist",
+    "story-rich"
    ],
    "title": "Prismatica"
   },
@@ -4369,11 +4803,14 @@
    "basePrice": 199,
    "chartScore": 37,
    "currentPrice": 199,
-   "description": "色彩、形狀與聲音的交響。適合碎片時間，也適合一口氣通關。",
+   "description": {
+    "en": "A symphony of color, shape, and sound. Perfect for a spare moment—and just as perfect for clearing in one sitting.",
+    "ja": "色彩と形と音のシンフォニー。ちょっとした空き時間にも、一気にクリアするのにもぴったり。",
+    "zh": "色彩、形狀與聲音的交響。適合碎片時間，也適合一口氣通關。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "puzzle",
-   "genreLabel": "益智",
    "hue": 243,
    "id": "g071",
    "motif": "prism",
@@ -4388,11 +4825,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "益智",
-    "解謎",
-    "邏輯",
-    "氛圍",
-    "劇情豐富"
+    "puzzle",
+    "puzzle-solving",
+    "logic",
+    "atmosphere",
+    "story-rich"
    ],
    "title": "数独の迷宮"
   },
@@ -4400,11 +4837,14 @@
    "basePrice": 398,
    "chartScore": 77,
    "currentPrice": 199,
-   "description": "色彩、形狀與聲音的交響。適合碎片時間，也適合一口氣通關。",
+   "description": {
+    "en": "A symphony of color, shape, and sound. Perfect for a spare moment—and just as perfect for clearing in one sitting.",
+    "ja": "色彩と形と音のシンフォニー。ちょっとした空き時間にも、一気にクリアするのにもぴったり。",
+    "zh": "色彩、形狀與聲音的交響。適合碎片時間，也適合一口氣通關。"
+   },
    "discountPct": 50,
    "dlcCount": 1,
    "genre": "puzzle",
-   "genreLabel": "益智",
    "hue": 194,
    "id": "g072",
    "motif": "prism",
@@ -4415,15 +4855,17 @@
    "released": true,
    "reviewCount": 690,
    "reviewPct": 87,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "益智",
-    "解謎",
-    "邏輯",
-    "開放世界",
-    "單人"
+    "puzzle",
+    "puzzle-solving",
+    "logic",
+    "open-world",
+    "single-player"
    ],
    "title": "The Impossible Machine"
   },
@@ -4431,11 +4873,14 @@
    "basePrice": 249,
    "chartScore": 81,
    "currentPrice": 249,
-   "description": "每一關都是一個小小的頓悟。沒有時間壓力，只有解開謎題時的滿足感。",
+   "description": {
+    "en": "Every stage is a small epiphany. No time pressure—just the satisfaction of solving each puzzle.",
+    "ja": "どのステージも、小さなひらめきの連続。時間制限はなし。謎が解けたときの満足感だけが残る。",
+    "zh": "每一關都是一個小小的頓悟。沒有時間壓力，只有解開謎題時的滿足感。"
+   },
    "discountPct": 0,
    "dlcCount": 3,
    "genre": "puzzle",
-   "genreLabel": "益智",
    "hue": 289,
    "id": "g073",
    "motif": "prism",
@@ -4450,11 +4895,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "益智",
-    "解謎",
-    "邏輯",
-    "合作",
-    "原聲帶出色"
+    "puzzle",
+    "puzzle-solving",
+    "logic",
+    "co-op",
+    "great-soundtrack"
    ],
    "title": "色彩のカケラ"
   },
@@ -4462,11 +4907,14 @@
    "basePrice": 0,
    "chartScore": 78,
    "currentPrice": 0,
-   "description": "簡單的規則，無窮的變化。Quantum Chess Club 用優雅的謎題設計，挑戰你的邏輯與想像力。",
+   "description": {
+    "en": "Simple rules, endless possibilities. Quantum Chess Club challenges your logic and imagination with elegant puzzle design.",
+    "ja": "シンプルなルール、無限の変化。Quantum Chess Club は洗練されたパズル設計で、あなたの論理と思像力に挑む。",
+    "zh": "簡單的規則，無窮的變化。Quantum Chess Club 用優雅的謎題設計，挑戰你的邏輯與想像力。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "puzzle",
-   "genreLabel": "益智",
    "hue": 238,
    "id": "g074",
    "motif": "prism",
@@ -4481,10 +4929,10 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "益智",
-    "解謎",
-    "邏輯",
-    "合作"
+    "puzzle",
+    "puzzle-solving",
+    "logic",
+    "co-op"
    ],
    "title": "Quantum Chess Club"
   },
@@ -4492,11 +4940,14 @@
    "basePrice": 199,
    "chartScore": 44,
    "currentPrice": 68,
-   "description": "每一關都是一個小小的頓悟。沒有時間壓力，只有解開謎題時的滿足感。",
+   "description": {
+    "en": "Every stage is a small epiphany. No time pressure—just the satisfaction of solving each puzzle.",
+    "ja": "どのステージも、小さなひらめきの連続。時間制限はなし。謎が解けたときの満足感だけが残る。",
+    "zh": "每一關都是一個小小的頓悟。沒有時間壓力，只有解開謎題時的滿足感。"
+   },
    "discountPct": 66,
    "dlcCount": 0,
    "genre": "puzzle",
-   "genreLabel": "益智",
    "hue": 173,
    "id": "g075",
    "motif": "prism",
@@ -4507,15 +4958,17 @@
    "released": true,
    "reviewCount": 285,
    "reviewPct": 73,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "益智",
-    "解謎",
-    "邏輯",
-    "女性主角",
-    "開放世界"
+    "puzzle",
+    "puzzle-solving",
+    "logic",
+    "female-protagonist",
+    "open-world"
    ],
    "title": "折り紙パズル工房"
   },
@@ -4523,11 +4976,14 @@
    "basePrice": 398,
    "chartScore": 132,
    "currentPrice": 158,
-   "description": "每一關都是一個小小的頓悟。沒有時間壓力，只有解開謎題時的滿足感。",
+   "description": {
+    "en": "Every stage is a small epiphany. No time pressure—just the satisfaction of solving each puzzle.",
+    "ja": "どのステージも、小さなひらめきの連続。時間制限はなし。謎が解けたときの満足感だけが残る。",
+    "zh": "每一關都是一個小小的頓悟。沒有時間壓力，只有解開謎題時的滿足感。"
+   },
    "discountPct": 60,
    "dlcCount": 2,
    "genre": "puzzle",
-   "genreLabel": "益智",
    "hue": 213,
    "id": "g076",
    "motif": "prism",
@@ -4538,14 +4994,16 @@
    "released": true,
    "reviewCount": 635,
    "reviewPct": 69,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "益智",
-    "解謎",
-    "邏輯",
-    "單人"
+    "puzzle",
+    "puzzle-solving",
+    "logic",
+    "single-player"
    ],
    "title": "Labyrinth of Echoes"
   },
@@ -4553,11 +5011,14 @@
    "basePrice": 299,
    "chartScore": 35,
    "currentPrice": 299,
-   "description": "色彩、形狀與聲音的交響。適合碎片時間，也適合一口氣通關。",
+   "description": {
+    "en": "A symphony of color, shape, and sound. Perfect for a spare moment—and just as perfect for clearing in one sitting.",
+    "ja": "色彩と形と音のシンフォニー。ちょっとした空き時間にも、一気にクリアするのにもぴったり。",
+    "zh": "色彩、形狀與聲音的交響。適合碎片時間，也適合一口氣通關。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "puzzle",
-   "genreLabel": "益智",
    "hue": 111,
    "id": "g077",
    "motif": "prism",
@@ -4572,11 +5033,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "益智",
-    "解謎",
-    "邏輯",
-    "女性主角",
-    "開放世界"
+    "puzzle",
+    "puzzle-solving",
+    "logic",
+    "female-protagonist",
+    "open-world"
    ],
    "title": "重力反転ルーム"
   },
@@ -4584,11 +5045,14 @@
    "basePrice": 1198,
    "chartScore": 47,
    "currentPrice": 1198,
-   "description": "速度就是一切。漂移、氮氣、極限超車，成為傳說中的車手。",
+   "description": {
+    "en": "Speed is everything. Drift, boost, and overtake at the limit to become a legendary racer.",
+    "ja": "スピードこそすべて。ドリフトとニトロ、限界の追い越しで、伝説のレーサーになれ。",
+    "zh": "速度就是一切。漂移、氮氣、極限超車，成為傳說中的車手。"
+   },
    "discountPct": 0,
    "dlcCount": 1,
    "genre": "racing",
-   "genreLabel": "賽車",
    "hue": 50,
    "id": "g078",
    "motif": "road",
@@ -4603,11 +5067,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "賽車",
-    "競速",
-    "多人",
-    "劇情豐富",
-    "單人"
+    "racing",
+    "competitive-racing",
+    "multiplayer",
+    "story-rich",
+    "single-player"
    ],
    "title": "Midnight Grand Prix"
   },
@@ -4615,11 +5079,14 @@
    "basePrice": 698,
    "chartScore": 80,
    "currentPrice": 278,
-   "description": "引擎轟鳴，霓虹飛逝。峠のドリフト王 讓你在午夜的街道上與對手一決勝負。",
+   "description": {
+    "en": "Engines roar, neon blurs past. 峠のドリフト王 puts you head-to-head with rivals on midnight streets.",
+    "ja": "エンジンが唸り、ネオンが流れ去る。峠のドリフト王 で真夜中の街を舞台にライバルと勝負しよう。",
+    "zh": "引擎轟鳴，霓虹飛逝。峠のドリフト王 讓你在午夜的街道上與對手一決勝負。"
+   },
    "discountPct": 60,
    "dlcCount": 1,
    "genre": "racing",
-   "genreLabel": "賽車",
    "hue": 338,
    "id": "g079",
    "motif": "road",
@@ -4630,15 +5097,17 @@
    "released": true,
    "reviewCount": 624,
    "reviewPct": 90,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "賽車",
-    "競速",
-    "多人",
-    "女性主角",
-    "重玩性高"
+    "racing",
+    "competitive-racing",
+    "multiplayer",
+    "female-protagonist",
+    "replayable"
    ],
    "title": "峠のドリフト王"
   },
@@ -4646,11 +5115,14 @@
    "basePrice": 898,
    "chartScore": 25,
    "currentPrice": 898,
-   "description": "引擎轟鳴，霓虹飛逝。Skyline Racers Turbo 讓你在午夜的街道上與對手一決勝負。",
+   "description": {
+    "en": "Engines roar, neon blurs past. Skyline Racers Turbo puts you head-to-head with rivals on midnight streets.",
+    "ja": "エンジンが唸り、ネオンが流れ去る。Skyline Racers Turbo で真夜中の街を舞台にライバルと勝負しよう。",
+    "zh": "引擎轟鳴，霓虹飛逝。Skyline Racers Turbo 讓你在午夜的街道上與對手一決勝負。"
+   },
    "discountPct": 0,
    "dlcCount": 2,
    "genre": "racing",
-   "genreLabel": "賽車",
    "hue": 326,
    "id": "g080",
    "motif": "road",
@@ -4665,11 +5137,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "賽車",
-    "競速",
-    "多人",
-    "重玩性高",
-    "合作"
+    "racing",
+    "competitive-racing",
+    "multiplayer",
+    "replayable",
+    "co-op"
    ],
    "title": "Skyline Racers Turbo"
   },
@@ -4677,11 +5149,14 @@
    "basePrice": 588,
    "chartScore": 110,
    "currentPrice": 208,
-   "description": "引擎轟鳴，霓虹飛逝。雪原ラリー選手権 讓你在午夜的街道上與對手一決勝負。",
+   "description": {
+    "en": "Engines roar, neon blurs past. 雪原ラリー選手権 puts you head-to-head with rivals on midnight streets.",
+    "ja": "エンジンが唸り、ネオンが流れ去る。雪原ラリー選手権 で真夜中の街を舞台にライバルと勝負しよう。",
+    "zh": "引擎轟鳴，霓虹飛逝。雪原ラリー選手権 讓你在午夜的街道上與對手一決勝負。"
+   },
    "discountPct": 65,
    "dlcCount": 3,
    "genre": "racing",
-   "genreLabel": "賽車",
    "hue": 219,
    "id": "g081",
    "motif": "road",
@@ -4692,15 +5167,17 @@
    "released": true,
    "reviewCount": 371,
    "reviewPct": 87,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "賽車",
-    "競速",
-    "多人",
-    "合作",
-    "重玩性高"
+    "racing",
+    "competitive-racing",
+    "multiplayer",
+    "co-op",
+    "replayable"
    ],
    "title": "雪原ラリー選手権"
   },
@@ -4708,11 +5185,14 @@
    "basePrice": 798,
    "chartScore": 112,
    "currentPrice": 268,
-   "description": "引擎轟鳴，霓虹飛逝。Neon Drift: Osaka Nights 讓你在午夜的街道上與對手一決勝負。",
+   "description": {
+    "en": "Engines roar, neon blurs past. Neon Drift: Osaka Nights puts you head-to-head with rivals on midnight streets.",
+    "ja": "エンジンが唸り、ネオンが流れ去る。Neon Drift: Osaka Nights で真夜中の街を舞台にライバルと勝負しよう。",
+    "zh": "引擎轟鳴，霓虹飛逝。Neon Drift: Osaka Nights 讓你在午夜的街道上與對手一決勝負。"
+   },
    "discountPct": 66,
    "dlcCount": 3,
    "genre": "racing",
-   "genreLabel": "賽車",
    "hue": 85,
    "id": "g082",
    "motif": "road",
@@ -4723,15 +5203,17 @@
    "released": true,
    "reviewCount": 609,
    "reviewPct": 74,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "賽車",
-    "競速",
-    "多人",
-    "氛圍",
-    "女性主角"
+    "racing",
+    "competitive-racing",
+    "multiplayer",
+    "atmosphere",
+    "female-protagonist"
    ],
    "title": "Neon Drift: Osaka Nights"
   },
@@ -4739,11 +5221,14 @@
    "basePrice": 488,
    "chartScore": 61,
    "currentPrice": 148,
-   "description": "引擎轟鳴，霓虹飛逝。蒸気機関車レース 讓你在午夜的街道上與對手一決勝負。",
+   "description": {
+    "en": "Engines roar, neon blurs past. 蒸気機関車レース puts you head-to-head with rivals on midnight streets.",
+    "ja": "エンジンが唸り、ネオンが流れ去る。蒸気機関車レース で真夜中の街を舞台にライバルと勝負しよう。",
+    "zh": "引擎轟鳴，霓虹飛逝。蒸気機関車レース 讓你在午夜的街道上與對手一決勝負。"
+   },
    "discountPct": 70,
    "dlcCount": 0,
    "genre": "racing",
-   "genreLabel": "賽車",
    "hue": 248,
    "id": "g083",
    "motif": "road",
@@ -4754,15 +5239,17 @@
    "released": true,
    "reviewCount": 230,
    "reviewPct": 90,
-   "saleReason": "每日特惠",
+   "saleReason": {
+    "type": "daily"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "賽車",
-    "競速",
-    "多人",
-    "劇情豐富",
-    "手繪風格"
+    "racing",
+    "competitive-racing",
+    "multiplayer",
+    "story-rich",
+    "hand-drawn"
    ],
    "title": "蒸気機関車レース"
   },
@@ -4770,11 +5257,14 @@
    "basePrice": 588,
    "chartScore": 57,
    "currentPrice": 328,
-   "description": "燈光閃爍的走廊、若有似無的低語。這裡發生過什麼，而你又為什麼在這裡？",
+   "description": {
+    "en": "Flickering corridors, whispers just at the edge of hearing. What happened here—and why are you here?",
+    "ja": "明滅する廊下、かすかに聞こえる囁き。ここで何が起きたのか。そして、なぜあなたはここにいるのか？",
+    "zh": "燈光閃爍的走廊、若有似無的低語。這裡發生過什麼，而你又為什麼在這裡？"
+   },
    "discountPct": 44,
    "dlcCount": 0,
    "genre": "horror",
-   "genreLabel": "恐怖",
    "hue": 234,
    "id": "g084",
    "motif": "moon",
@@ -4785,15 +5275,17 @@
    "released": true,
    "reviewCount": 333,
    "reviewPct": 72,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "恐怖",
-    "心理恐怖",
-    "氛圍",
-    "多人",
-    "劇情豐富"
+    "horror",
+    "psychological-horror",
+    "atmosphere",
+    "multiplayer",
+    "story-rich"
    ],
    "title": "The Hollow House on Rue Brume"
   },
@@ -4801,11 +5293,14 @@
    "basePrice": 398,
    "chartScore": 52,
    "currentPrice": 398,
-   "description": "不要回頭。廃校の七不思議 以壓抑的氛圍與細思極恐的劇情，挑戰你的膽量極限。",
+   "description": {
+    "en": "Don't look back. 廃校の七不思議 tests the limits of your courage with an oppressive atmosphere and a story that grows more terrifying the more you think about it.",
+    "ja": "振り返るな。廃校の七不思議 は息苦しいほどの雰囲気と、考えれば考えるほど恐ろしい物語で、あなたの度胸の限界に挑む。",
+    "zh": "不要回頭。廃校の七不思議 以壓抑的氛圍與細思極恐的劇情，挑戰你的膽量極限。"
+   },
    "discountPct": 0,
    "dlcCount": 3,
    "genre": "horror",
-   "genreLabel": "恐怖",
    "hue": 332,
    "id": "g085",
    "motif": "moon",
@@ -4820,11 +5315,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "恐怖",
-    "心理恐怖",
-    "氛圍",
-    "劇情豐富",
-    "原聲帶出色"
+    "horror",
+    "psychological-horror",
+    "atmosphere",
+    "story-rich",
+    "great-soundtrack"
    ],
    "title": "廃校の七不思議"
   },
@@ -4832,11 +5327,14 @@
    "basePrice": 698,
    "chartScore": 111,
    "currentPrice": 418,
-   "description": "資源有限，恐懼無限。在黑暗中摸索真相，或者成為黑暗的一部分。",
+   "description": {
+    "en": "Resources are scarce; fear is endless. Feel your way toward the truth in the darkness—or become part of it.",
+    "ja": "資源は限られ、恐怖は無限。暗闇の中で真実を探るか、それとも暗闇の一部になるか。",
+    "zh": "資源有限，恐懼無限。在黑暗中摸索真相，或者成為黑暗的一部分。"
+   },
    "discountPct": 40,
    "dlcCount": 1,
    "genre": "horror",
-   "genreLabel": "恐怖",
    "hue": 174,
    "id": "g086",
    "motif": "moon",
@@ -4847,15 +5345,17 @@
    "released": true,
    "reviewCount": 741,
    "reviewPct": 80,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "恐怖",
-    "心理恐怖",
-    "氛圍",
-    "支援控制器",
-    "重玩性高"
+    "horror",
+    "psychological-horror",
+    "atmosphere",
+    "controller-support",
+    "replayable"
    ],
    "title": "Signal Lost: Deep Frequency"
   },
@@ -4863,11 +5363,14 @@
    "basePrice": 488,
    "chartScore": 19,
    "currentPrice": 488,
-   "description": "燈光閃爍的走廊、若有似無的低語。這裡發生過什麼，而你又為什麼在這裡？",
+   "description": {
+    "en": "Flickering corridors, whispers just at the edge of hearing. What happened here—and why are you here?",
+    "ja": "明滅する廊下、かすかに聞こえる囁き。ここで何が起きたのか。そして、なぜあなたはここにいるのか？",
+    "zh": "燈光閃爍的走廊、若有似無的低語。這裡發生過什麼，而你又為什麼在這裡？"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "horror",
-   "genreLabel": "恐怖",
    "hue": 308,
    "id": "g087",
    "motif": "moon",
@@ -4882,11 +5385,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "恐怖",
-    "心理恐怖",
-    "氛圍",
-    "像素風格",
-    "合作"
+    "horror",
+    "psychological-horror",
+    "atmosphere",
+    "pixel-art",
+    "co-op"
    ],
    "title": "人形館の夜"
   },
@@ -4894,11 +5397,14 @@
    "basePrice": 398,
    "chartScore": 33,
    "currentPrice": 148,
-   "description": "不要回頭。Whispers in the Static 以壓抑的氛圍與細思極恐的劇情，挑戰你的膽量極限。",
+   "description": {
+    "en": "Don't look back. Whispers in the Static tests the limits of your courage with an oppressive atmosphere and a story that grows more terrifying the more you think about it.",
+    "ja": "振り返るな。Whispers in the Static は息苦しいほどの雰囲気と、考えれば考えるほど恐ろしい物語で、あなたの度胸の限界に挑む。",
+    "zh": "不要回頭。Whispers in the Static 以壓抑的氛圍與細思極恐的劇情，挑戰你的膽量極限。"
+   },
    "discountPct": 63,
    "dlcCount": 0,
    "genre": "horror",
-   "genreLabel": "恐怖",
    "hue": 278,
    "id": "g088",
    "motif": "moon",
@@ -4909,15 +5415,17 @@
    "released": true,
    "reviewCount": 95,
    "reviewPct": 76,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "恐怖",
-    "心理恐怖",
-    "氛圍",
-    "支援控制器",
-    "合作"
+    "horror",
+    "psychological-horror",
+    "atmosphere",
+    "controller-support",
+    "co-op"
    ],
    "title": "Whispers in the Static"
   },
@@ -4925,11 +5433,14 @@
    "basePrice": 588,
    "chartScore": 83,
    "currentPrice": 238,
-   "description": "燈光閃爍的走廊、若有似無的低語。這裡發生過什麼，而你又為什麼在這裡？",
+   "description": {
+    "en": "Flickering corridors, whispers just at the edge of hearing. What happened here—and why are you here?",
+    "ja": "明滅する廊下、かすかに聞こえる囁き。ここで何が起きたのか。そして、なぜあなたはここにいるのか？",
+    "zh": "燈光閃爍的走廊、若有似無的低語。這裡發生過什麼，而你又為什麼在這裡？"
+   },
    "discountPct": 60,
    "dlcCount": 0,
    "genre": "horror",
-   "genreLabel": "恐怖",
    "hue": 77,
    "id": "g089",
    "motif": "moon",
@@ -4940,15 +5451,17 @@
    "released": true,
    "reviewCount": 402,
    "reviewPct": 75,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "恐怖",
-    "心理恐怖",
-    "氛圍",
-    "開放世界",
-    "支援控制器"
+    "horror",
+    "psychological-horror",
+    "atmosphere",
+    "open-world",
+    "controller-support"
    ],
    "title": "深海 3000 メートルの闇"
   },
@@ -4956,11 +5469,14 @@
    "basePrice": 488,
    "chartScore": 69,
    "currentPrice": 195,
-   "description": "運氣與策略的完美平衡。抽牌、擲骰、抉擇，在深淵中一步步向下。",
+   "description": {
+    "en": "A perfect balance of luck and strategy. Draw cards, roll dice, and make your choices as you descend, step by step, into the abyss.",
+    "ja": "運と戦略の完璧なバランス。カードを引き、ダイスを振り、選択を重ねながら、深淵へ一歩ずつ降りていこう。",
+    "zh": "運氣與策略的完美平衡。抽牌、擲骰、抉擇，在深淵中一步步向下。"
+   },
    "discountPct": 60,
    "dlcCount": 0,
    "genre": "roguelike",
-   "genreLabel": "Roguelike",
    "hue": 79,
    "id": "g090",
    "motif": "dice",
@@ -4971,15 +5487,17 @@
    "released": true,
    "reviewCount": 364,
    "reviewPct": 77,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "Roguelike",
-    "牌組構築",
-    "地城探索",
-    "單人",
-    "女性主角"
+    "roguelike",
+    "deck-building",
+    "dungeon-crawling",
+    "single-player",
+    "female-protagonist"
    ],
    "title": "Dice of the Fallen God"
   },
@@ -4987,11 +5505,14 @@
    "basePrice": 398,
    "chartScore": 51,
    "currentPrice": 138,
-   "description": "沒有兩局是相同的。解鎖新角色、新遺物，挑戰越來越深的地城。",
+   "description": {
+    "en": "No two runs are ever the same. Unlock new characters and relics, and take on ever-deeper dungeons.",
+    "ja": "同じ冒険は二度とない。新たなキャラクターと遺物を解放し、ますます深くなるダンジョンに挑もう。",
+    "zh": "沒有兩局是相同的。解鎖新角色、新遺物，挑戰越來越深的地城。"
+   },
    "discountPct": 65,
    "dlcCount": 0,
    "genre": "roguelike",
-   "genreLabel": "Roguelike",
    "hue": 270,
    "id": "g091",
    "motif": "dice",
@@ -5002,15 +5523,17 @@
    "released": true,
    "reviewCount": 190,
    "reviewPct": 85,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "Roguelike",
-    "牌組構築",
-    "地城探索",
-    "支援控制器",
-    "多人"
+    "roguelike",
+    "deck-building",
+    "dungeon-crawling",
+    "controller-support",
+    "multiplayer"
    ],
    "title": "迷宮の料理人"
   },
@@ -5018,11 +5541,14 @@
    "basePrice": 588,
    "chartScore": 38,
    "currentPrice": 588,
-   "description": "運氣與策略的完美平衡。抽牌、擲骰、抉擇，在深淵中一步步向下。",
+   "description": {
+    "en": "A perfect balance of luck and strategy. Draw cards, roll dice, and make your choices as you descend, step by step, into the abyss.",
+    "ja": "運と戦略の完璧なバランス。カードを引き、ダイスを振り、選択を重ねながら、深淵へ一歩ずつ降りていこう。",
+    "zh": "運氣與策略的完美平衡。抽牌、擲骰、抉擇，在深淵中一步步向下。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "roguelike",
-   "genreLabel": "Roguelike",
    "hue": 161,
    "id": "g092",
    "motif": "dice",
@@ -5037,11 +5563,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "Roguelike",
-    "牌組構築",
-    "地城探索",
-    "開放世界",
-    "劇情豐富"
+    "roguelike",
+    "deck-building",
+    "dungeon-crawling",
+    "open-world",
+    "story-rich"
    ],
    "title": "Neon Depths"
   },
@@ -5049,11 +5575,14 @@
    "basePrice": 398,
    "chartScore": 98,
    "currentPrice": 278,
-   "description": "每一次死亡都是新的開始。隨機生成的地城、無數種構築流派，カードバトラー・クロニクル 讓你一局接一局停不下來。",
+   "description": {
+    "en": "Every death is a new beginning. Procedurally generated dungeons and countless build styles make カードバトラー・クロニクル impossible to put down, run after run.",
+    "ja": "死ぬたびに、新たな始まり。自動生成されるダンジョンと無数のビルドで、カードバトラー・クロニクル は何度でも遊びたくなる一作。",
+    "zh": "每一次死亡都是新的開始。隨機生成的地城、無數種構築流派，カードバトラー・クロニクル 讓你一局接一局停不下來。"
+   },
    "discountPct": 30,
    "dlcCount": 1,
    "genre": "roguelike",
-   "genreLabel": "Roguelike",
    "hue": 32,
    "id": "g093",
    "motif": "dice",
@@ -5064,15 +5593,17 @@
    "released": true,
    "reviewCount": 337,
    "reviewPct": 86,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "Roguelike",
-    "牌組構築",
-    "地城探索",
-    "像素風格",
-    "單人"
+    "roguelike",
+    "deck-building",
+    "dungeon-crawling",
+    "pixel-art",
+    "single-player"
    ],
    "title": "カードバトラー・クロニクル"
   },
@@ -5080,11 +5611,14 @@
    "basePrice": 349,
    "chartScore": 86,
    "currentPrice": 174,
-   "description": "沒有兩局是相同的。解鎖新角色、新遺物，挑戰越來越深的地城。",
+   "description": {
+    "en": "No two runs are ever the same. Unlock new characters and relics, and take on ever-deeper dungeons.",
+    "ja": "同じ冒険は二度とない。新たなキャラクターと遺物を解放し、ますます深くなるダンジョンに挑もう。",
+    "zh": "沒有兩局是相同的。解鎖新角色、新遺物，挑戰越來越深的地城。"
+   },
    "discountPct": 50,
    "dlcCount": 0,
    "genre": "roguelike",
-   "genreLabel": "Roguelike",
    "hue": 206,
    "id": "g094",
    "motif": "dice",
@@ -5095,15 +5629,18 @@
    "released": true,
    "reviewCount": 246,
    "reviewPct": 66,
-   "saleReason": "Atelier Fable 新作發行紀念特賣",
+   "saleReason": {
+    "publisherId": "pub11",
+    "type": "publisher"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "Roguelike",
-    "牌組構築",
-    "地城探索",
-    "手繪風格",
-    "開放世界"
+    "roguelike",
+    "deck-building",
+    "dungeon-crawling",
+    "hand-drawn",
+    "open-world"
    ],
    "title": "The Endless Staircase"
   },
@@ -5111,11 +5648,14 @@
    "basePrice": 299,
    "chartScore": 71,
    "currentPrice": 128,
-   "description": "每一次死亡都是新的開始。隨機生成的地城、無數種構築流派，骰子の神様 讓你一局接一局停不下來。",
+   "description": {
+    "en": "Every death is a new beginning. Procedurally generated dungeons and countless build styles make 骰子の神様 impossible to put down, run after run.",
+    "ja": "死ぬたびに、新たな始まり。自動生成されるダンジョンと無数のビルドで、骰子の神様 は何度でも遊びたくなる一作。",
+    "zh": "每一次死亡都是新的開始。隨機生成的地城、無數種構築流派，骰子の神様 讓你一局接一局停不下來。"
+   },
    "discountPct": 57,
    "dlcCount": 2,
    "genre": "roguelike",
-   "genreLabel": "Roguelike",
    "hue": 257,
    "id": "g095",
    "motif": "dice",
@@ -5126,15 +5666,17 @@
    "released": true,
    "reviewCount": 623,
    "reviewPct": 73,
-   "saleReason": "冬季特賣",
+   "saleReason": {
+    "type": "season"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "Roguelike",
-    "牌組構築",
-    "地城探索",
-    "氛圍",
-    "支援控制器"
+    "roguelike",
+    "deck-building",
+    "dungeon-crawling",
+    "atmosphere",
+    "controller-support"
    ],
    "title": "骰子の神様"
   },
@@ -5142,11 +5684,14 @@
    "basePrice": 588,
    "chartScore": 80,
    "currentPrice": 588,
-   "description": "每一次死亡都是新的開始。隨機生成的地城、無數種構築流派，Voidbound Delvers 讓你一局接一局停不下來。",
+   "description": {
+    "en": "Every death is a new beginning. Procedurally generated dungeons and countless build styles make Voidbound Delvers impossible to put down, run after run.",
+    "ja": "死ぬたびに、新たな始まり。自動生成されるダンジョンと無数のビルドで、Voidbound Delvers は何度でも遊びたくなる一作。",
+    "zh": "每一次死亡都是新的開始。隨機生成的地城、無數種構築流派，Voidbound Delvers 讓你一局接一局停不下來。"
+   },
    "discountPct": 0,
    "dlcCount": 3,
    "genre": "roguelike",
-   "genreLabel": "Roguelike",
    "hue": 359,
    "id": "g096",
    "motif": "dice",
@@ -5161,11 +5706,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "Roguelike",
-    "牌組構築",
-    "地城探索",
-    "支援控制器",
-    "重玩性高"
+    "roguelike",
+    "deck-building",
+    "dungeon-crawling",
+    "controller-support",
+    "replayable"
    ],
    "title": "Voidbound Delvers"
   },
@@ -5173,11 +5718,14 @@
    "basePrice": 488,
    "chartScore": 25,
    "currentPrice": 488,
-   "description": "沒有兩局是相同的。解鎖新角色、新遺物，挑戰越來越深的地城。",
+   "description": {
+    "en": "No two runs are ever the same. Unlock new characters and relics, and take on ever-deeper dungeons.",
+    "ja": "同じ冒険は二度とない。新たなキャラクターと遺物を解放し、ますます深くなるダンジョンに挑もう。",
+    "zh": "沒有兩局是相同的。解鎖新角色、新遺物，挑戰越來越深的地城。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "roguelike",
-   "genreLabel": "Roguelike",
    "hue": 133,
    "id": "g097",
    "motif": "dice",
@@ -5192,11 +5740,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "Roguelike",
-    "牌組構築",
-    "地城探索",
-    "支援控制器",
-    "原聲帶出色"
+    "roguelike",
+    "deck-building",
+    "dungeon-crawling",
+    "controller-support",
+    "great-soundtrack"
    ],
    "title": "錬金術師の地下迷宮"
   },
@@ -5204,11 +5752,14 @@
    "basePrice": 488,
    "chartScore": 97,
    "currentPrice": 415,
-   "description": "暴風雪封住了山中小鎮，郵局裡還剩最後一袋沒送出的信。在聖誕前夕的夜裡，挨家挨戶把信送到收件人手上——每一封信，都藏著一段沒說出口的話。",
+   "description": {
+    "en": "A blizzard has sealed off the mountain town, and one last sack of undelivered letters remains at the post office. On Christmas Eve night, go door to door delivering each letter into its recipient's hands—every one holds something left unsaid.",
+    "ja": "吹雪に閉ざされた山あいの町。郵便局には、まだ届けられていない手紙の袋が最後に一つ残っている。クリスマスイブの夜、一軒一軒を回って手紙を届けよう。その一通一通に、言えなかった想いが秘められている。",
+    "zh": "暴風雪封住了山中小鎮，郵局裡還剩最後一袋沒送出的信。在聖誕前夕的夜裡，挨家挨戶把信送到收件人手上——每一封信，都藏著一段沒說出口的話。"
+   },
    "discountPct": 15,
    "dlcCount": 1,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 212,
    "id": "g098",
    "motif": "mountain",
@@ -5219,15 +5770,17 @@
    "released": true,
    "reviewCount": 281,
    "reviewPct": 93,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "氛圍",
-    "手繪風格"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "atmosphere",
+    "hand-drawn"
    ],
    "title": "The Snowbound Post Office"
   },
@@ -5235,11 +5788,14 @@
    "basePrice": 398,
    "chartScore": 109,
    "currentPrice": 358,
-   "description": "在雪夜的商店街經營一間小小的麵包店。揉麵、發酵、烘烤，為趕路的人留一盞燈和一顆熱騰騰的聖誕麵包。",
+   "description": {
+    "en": "Run a tiny bakery on a snowy shopping street at night. Knead, proof, and bake, leaving a light on—and a piping-hot Christmas loaf—for those still on their way home.",
+    "ja": "雪の夜の商店街で、小さなパン屋を営もう。こねて、発酵させて、焼き上げて。帰路を急ぐ人のために、明かりと焼きたてのクリスマスブレッドを残しておこう。",
+    "zh": "在雪夜的商店街經營一間小小的麵包店。揉麵、發酵、烘烤，為趕路的人留一盞燈和一顆熱騰騰的聖誕麵包。"
+   },
    "discountPct": 10,
    "dlcCount": 0,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 32,
    "id": "g099",
    "motif": "house",
@@ -5250,15 +5806,17 @@
    "released": true,
    "reviewCount": 239,
    "reviewPct": 91,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬",
-    "經營",
-    "療癒",
-    "手繪風格",
-    "劇情豐富"
+    "simulation",
+    "management",
+    "cozy",
+    "hand-drawn",
+    "story-rich"
    ],
    "title": "聖夜ベーカリー物語"
   },
@@ -5266,11 +5824,14 @@
    "basePrice": 588,
    "chartScore": 106,
    "currentPrice": 500,
-   "description": "駕著雪橇在星空下的雪原賽道狂飆！漂移、跳躍、收集星光，在午夜鐘聲響起前衝過終點線。支援四人同樂。",
+   "description": {
+    "en": "Race your sleigh across snowy tracks beneath a starry sky! Drift, jump, and gather starlight, and cross the finish line before the midnight bells toll. Supports up to four players.",
+    "ja": "星空の下の雪原コースを、そりで駆け抜けろ！ドリフトし、ジャンプし、星の光を集めて、真夜中の鐘が鳴る前にゴールしよう。最大4人で遊べる。",
+    "zh": "駕著雪橇在星空下的雪原賽道狂飆！漂移、跳躍、收集星光，在午夜鐘聲響起前衝過終點線。支援四人同樂。"
+   },
    "discountPct": 15,
    "dlcCount": 1,
    "genre": "racing",
-   "genreLabel": "賽車",
    "hue": 350,
    "id": "g100",
    "motif": "road",
@@ -5281,15 +5842,17 @@
    "released": true,
    "reviewCount": 337,
    "reviewPct": 84,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "賽車",
-    "競速",
-    "多人",
-    "合作",
-    "重玩性高"
+    "racing",
+    "competitive-racing",
+    "multiplayer",
+    "co-op",
+    "replayable"
    ],
    "title": "Starlight Reindeer Rally"
   },
@@ -5297,11 +5860,14 @@
    "basePrice": 698,
    "chartScore": 54,
    "currentPrice": 698,
-   "description": "搭上潛入深海的觀光列車，在窗外游過的發光生物與沉沒的遺跡之間，解開這條海底鐵路停駛五十年的秘密。2027 年 2 月 14 日發車。",
+   "description": {
+    "en": "Board a sightseeing train that dives into the deep sea, and unravel the secret behind this undersea railway's fifty-year shutdown amid glowing creatures and sunken ruins drifting past your window. Departing February 14, 2027.",
+    "ja": "深海へ潜る観光列車に乗り、窓の外を泳ぐ発光生物と沈んだ遺跡のあいだで、この海底鉄道が50年も止まっていた秘密を解き明かそう。2027年2月14日、出発。",
+    "zh": "搭上潛入深海的觀光列車，在窗外游過的發光生物與沉沒的遺跡之間，解開這條海底鐵路停駛五十年的秘密。2027 年 2 月 14 日發車。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 196,
    "id": "g101",
    "motif": "mountain",
@@ -5316,11 +5882,11 @@
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "探索",
-    "氛圍",
-    "原聲帶出色"
+    "adventure",
+    "story-rich",
+    "exploration",
+    "atmosphere",
+    "great-soundtrack"
    ],
    "title": "深海列車シーライン"
   },
@@ -5328,11 +5894,14 @@
    "basePrice": 498,
    "chartScore": 91,
    "currentPrice": 398,
-   "description": "聖誕夜，暴風雪中的燈塔熄了。身為最後一任燈塔守，你要在天亮前爬上九十九級階梯，重新點亮那盞為歸航船隻而亮的燈——沿途每一扇窗後，都住著一段小鎮的往事。",
+   "description": {
+    "en": "On Christmas night, the lighthouse light goes out in a blizzard. As its final keeper, climb ninety-nine steps before dawn to relight the beacon that guides ships home—behind every window along the way lives a piece of the town's past.",
+    "ja": "クリスマスの夜、吹雪の中で灯台の明かりが消えた。最後の灯台守として、夜明けまでに九十九段の階段を登り、帰航する船を導く灯を再びともそう。その道すがらの窓の一つひとつの向こうに、町の昔話が眠っている。",
+    "zh": "聖誕夜，暴風雪中的燈塔熄了。身為最後一任燈塔守，你要在天亮前爬上九十九級階梯，重新點亮那盞為歸航船隻而亮的燈——沿途每一扇窗後，都住著一段小鎮的往事。"
+   },
    "discountPct": 20,
    "dlcCount": 1,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 42,
    "id": "g102",
    "motif": "moon",
@@ -5343,15 +5912,17 @@
    "released": true,
    "reviewCount": 186,
    "reviewPct": 90,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "氛圍",
-    "探索",
-    "手繪風格"
+    "adventure",
+    "story-rich",
+    "atmosphere",
+    "exploration",
+    "hand-drawn"
    ],
    "title": "聖夜の灯台守"
   },
@@ -5359,11 +5930,14 @@
    "basePrice": 398,
    "chartScore": 95,
    "currentPrice": 298,
-   "description": "糖梅國王把整座王國的聖誕禮物都鎖進了地城深處。深入薑餅迴廊與薄荷陷阱，在回合制的甜點大軍包圍下，把禮物一件件搶回來——買回家放著，也是一種守護。",
+   "description": {
+    "en": "The Sugarplum King has locked away every Christmas present in the kingdom deep inside a dungeon. Venture through gingerbread corridors and peppermint traps, and reclaim the gifts one by one from a turn-based army of desserts—buying it and keeping it at home is its own kind of guardianship, too.",
+    "ja": "シュガープラム王は、王国のクリスマスプレゼントをすべてダンジョンの奥深くに閉じ込めた。ジンジャーブレッドの回廊とペパーミントの罠を進み、ターン制のデザート軍団に囲まれながら、プレゼントを一つずつ取り戻そう。買って家に置いておくことも、また一つの守り方だ。",
+    "zh": "糖梅國王把整座王國的聖誕禮物都鎖進了地城深處。深入薑餅迴廊與薄荷陷阱，在回合制的甜點大軍包圍下，把禮物一件件搶回來——買回家放著，也是一種守護。"
+   },
    "discountPct": 25,
    "dlcCount": 1,
    "genre": "roguelike",
-   "genreLabel": "Roguelike",
    "hue": 285,
    "id": "g103",
    "motif": "dice",
@@ -5374,15 +5948,17 @@
    "released": true,
    "reviewCount": 236,
    "reviewPct": 85,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "Roguelike",
-    "地城探索",
-    "回合制",
-    "重玩性高",
-    "像素風格"
+    "roguelike",
+    "dungeon-crawling",
+    "turn-based",
+    "replayable",
+    "pixel-art"
    ],
    "title": "Dungeon of the Sugarplum King"
   },
@@ -5390,11 +5966,14 @@
    "basePrice": 1498,
    "chartScore": 82,
    "currentPrice": 1498,
-   "description": "沉星升起之後，大陸的潮汐開始逆流。Chronicles of the Sunken Star 正統續作，新的夥伴、新的抉擇，以及一張比前作大上三倍的地圖——先加入願望清單，2027 年 4 月 10 日啟程。",
+   "description": {
+    "en": "Since the sunken star rose, the continent's tides have begun to flow backward. The true sequel to Chronicles of the Sunken Star brings new companions, new choices, and a map three times the size of the original—add it to your wishlist now and set out on April 10, 2027.",
+    "ja": "沈んだ星が昇って以来、大陸の潮の流れは逆向きになり始めた。Chronicles of the Sunken Star の正統続編に、新たな仲間、新たな選択、そして前作の3倍の広さのマップが登場。ウィッシュリストに入れて、2027年4月10日の出発を待とう。",
+    "zh": "沉星升起之後，大陸的潮汐開始逆流。Chronicles of the Sunken Star 正統續作，新的夥伴、新的抉擇，以及一張比前作大上三倍的地圖——先加入願望清單，2027 年 4 月 10 日啟程。"
+   },
    "discountPct": 0,
    "dlcCount": 0,
    "genre": "rpg",
-   "genreLabel": "角色扮演",
    "hue": 298,
    "id": "g104",
    "motif": "castle",
@@ -5409,11 +5988,11 @@
    "sequelOf": "g014",
    "seriesId": "sunken-star",
    "tags": [
-    "角色扮演",
-    "劇情豐富",
-    "奇幻",
-    "開放世界",
-    "支援控制器"
+    "rpg",
+    "story-rich",
+    "fantasy",
+    "open-world",
+    "controller-support"
    ],
    "title": "Chronicles of the Sunken Star II"
   },
@@ -5421,11 +6000,14 @@
    "basePrice": 698,
    "chartScore": 96,
    "currentPrice": 558,
-   "description": "只在午夜零時開門的圖書室，借書證上寫著你的名字，卻不是你的筆跡。在打烊的鐘聲響起前，把散落各層書架的「遺失章節」一頁頁找齊——有些書一旦借出，就再也還不回來了。",
+   "description": {
+    "en": "A library room that opens only at midnight, where the library card bears your name—in handwriting that isn't yours. Before the closing bell rings, gather the scattered 'lost chapters' from shelves on every floor—some books, once borrowed, can never be returned.",
+    "ja": "真夜中0時にだけ開く図書室。貸出カードにはあなたの名前が書かれているが、それはあなたの字ではない。閉館の鐘が鳴る前に、各階の書棚に散らばった「失われた章」を一ページずつ集めよう。一度借りたら、二度と返せない本もある。",
+    "zh": "只在午夜零時開門的圖書室，借書證上寫著你的名字，卻不是你的筆跡。在打烊的鐘聲響起前，把散落各層書架的「遺失章節」一頁頁找齊——有些書一旦借出，就再也還不回來了。"
+   },
    "discountPct": 20,
    "dlcCount": 1,
    "genre": "horror",
-   "genreLabel": "恐怖",
    "hue": 262,
    "id": "g105",
    "motif": "moon",
@@ -5436,15 +6018,17 @@
    "released": true,
    "reviewCount": 135,
    "reviewPct": 87,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "恐怖",
-    "探索",
-    "劇情豐富",
-    "氛圍",
-    "多重結局"
+    "horror",
+    "exploration",
+    "story-rich",
+    "atmosphere",
+    "multiple-endings"
    ],
    "title": "真夜中の図書室"
   },
@@ -5452,11 +6036,14 @@
    "basePrice": 398,
    "chartScore": 86,
    "currentPrice": 338,
-   "description": "結冰的河面上，一年一度的燈會只辦七個晚上。佈置攤位、調配熱飲、為每一盞河燈寫下願望，在冰層融化之前把小鎮的冬天點亮——燈會結束後，收藏庫裡的燈還會繼續亮著。",
+   "description": {
+    "en": "On the frozen river, the annual lantern festival lasts just seven nights. Set up stalls, mix hot drinks, and write a wish on every river lantern to light up the town's winter before the ice melts—long after the festival ends, the lanterns in your library will keep on glowing.",
+    "ja": "凍った川の上で開かれる年に一度の灯籠祭りは、わずか七夜だけ。屋台を並べ、温かい飲み物を用意し、川灯籠の一つひとつに願いを書いて、氷が溶ける前に町の冬を照らそう。祭りが終わった後も、ライブラリの灯籠は光り続ける。",
+    "zh": "結冰的河面上，一年一度的燈會只辦七個晚上。佈置攤位、調配熱飲、為每一盞河燈寫下願望，在冰層融化之前把小鎮的冬天點亮——燈會結束後，收藏庫裡的燈還會繼續亮著。"
+   },
    "discountPct": 15,
    "dlcCount": 1,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 18,
    "id": "g106",
    "motif": "banner",
@@ -5467,15 +6054,17 @@
    "released": true,
    "reviewCount": 127,
    "reviewPct": 91,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬經營",
-    "放鬆",
-    "建造",
-    "季節活動",
-    "支援控制器"
+    "sim-management",
+    "relaxing",
+    "building",
+    "seasonal-events",
+    "controller-support"
    ],
    "title": "The Frozen River Lantern Festival"
   },
@@ -5483,11 +6072,14 @@
    "basePrice": 498,
    "chartScore": 94,
    "currentPrice": 398,
-   "description": "玻璃溫室裡養著一群翅膀透光的蜜蜂，每採一次蜜，就會在花瓣上留下一小段不屬於任何人的記憶。年末的花季只剩七天，把蜂群引向正確的花，拼出這座花園真正的主人是誰。",
+   "description": {
+    "en": "In a glass greenhouse lives a swarm of bees with translucent, light-filled wings; each time they gather nectar, they leave a small memory that belongs to no one on a petal. With only seven days left in the year-end flower season, guide the swarm to the right flowers and piece together who this garden truly belongs to.",
+    "ja": "ガラスの温室で暮らすのは、光を通す羽を持つミツバチたち。蜜を集めるたび、花びらに誰のものでもない小さな記憶を残していく。年末の花の季節は残り七日。蜂の群れを正しい花へ導き、この庭の本当の持ち主が誰なのかを解き明かそう。",
+    "zh": "玻璃溫室裡養著一群翅膀透光的蜜蜂，每採一次蜜，就會在花瓣上留下一小段不屬於任何人的記憶。年末的花季只剩七天，把蜂群引向正確的花，拼出這座花園真正的主人是誰。"
+   },
    "discountPct": 20,
    "dlcCount": 1,
    "genre": "puzzle",
-   "genreLabel": "益智",
    "hue": 140,
    "id": "g107",
    "motif": "prism",
@@ -5498,15 +6090,17 @@
    "released": true,
    "reviewCount": 108,
    "reviewPct": 90,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "益智",
-    "放鬆",
-    "劇情豐富",
-    "氛圍",
-    "支援控制器"
+    "puzzle",
+    "relaxing",
+    "story-rich",
+    "atmosphere",
+    "controller-support"
    ],
    "title": "A Garden of Glass Bees"
   },
@@ -5514,11 +6108,14 @@
    "basePrice": 898,
    "chartScore": 98,
    "currentPrice": 763,
-   "description": "薔薇十字騎士團的繼承決鬥在除夕前夜舉行，劍尖所指之處，玫瑰與鐵鏽一同綻放。以一對一的決鬥連戰攀上騎士團頂點——贏下每一場，收藏庫裡就多一朵不會凋謝的薔薇。",
+   "description": {
+    "en": "The succession duels of the Order of the Rosy Cross are held on the night before New Year's Eve, where roses and rust bloom together at the tip of every blade. Fight through one-on-one duels to climb to the order's pinnacle—win each bout, and another unfading rose joins your library.",
+    "ja": "薔薇十字騎士団の継承決闘は、大晦日の前夜に行われる。剣先の向かう先では、薔薇と錆がともに咲く。一対一の決闘を勝ち抜いて騎士団の頂点へ登り詰めよう。勝つたびに、ライブラリに枯れない薔薇が一輪増えていく。",
+    "zh": "薔薇十字騎士團的繼承決鬥在除夕前夜舉行，劍尖所指之處，玫瑰與鐵鏽一同綻放。以一對一的決鬥連戰攀上騎士團頂點——贏下每一場，收藏庫裡就多一朵不會凋謝的薔薇。"
+   },
    "discountPct": 15,
    "dlcCount": 1,
    "genre": "action",
-   "genreLabel": "動作",
    "hue": 350,
    "id": "g108",
    "motif": "blade",
@@ -5529,15 +6126,17 @@
    "released": true,
    "reviewCount": 109,
    "reviewPct": 87,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "動作",
-    "砍殺",
-    "決鬥",
-    "劇情豐富",
-    "支援控制器"
+    "action",
+    "hack-and-slash",
+    "dueling",
+    "story-rich",
+    "controller-support"
    ],
    "title": "薔薇十字の決闘"
   },
@@ -5545,11 +6144,14 @@
    "basePrice": 588,
    "chartScore": 96,
    "currentPrice": 468,
-   "description": "末班電車開進霓虹港區後就再也沒有駛出。身為夜班站務員，你要在天亮前走遍整座港都，替每一位錯過末班車的乘客找到回家的路——有些人的家，已經不在地圖上了。",
+   "description": {
+    "en": "The last train pulled into Neon Harbor and never came out again. As the night-shift station attendant, walk the whole port city before dawn and find every passenger who missed the last train a way home—even those whose homes are no longer on any map.",
+    "ja": "終電はネオンハーバーに到着したまま、二度と出てこなかった。夜勤の駅員として、夜明けまでに港町全体を歩き回り、終電を逃した乗客一人ひとりに帰り道を見つけてあげよう。中には、もう地図に載っていない家へ帰る人もいる。",
+    "zh": "末班電車開進霓虹港區後就再也沒有駛出。身為夜班站務員，你要在天亮前走遍整座港都，替每一位錯過末班車的乘客找到回家的路——有些人的家，已經不在地圖上了。"
+   },
    "discountPct": 20,
    "dlcCount": 1,
    "genre": "adventure",
-   "genreLabel": "冒險",
    "hue": 192,
    "id": "g109",
    "motif": "road",
@@ -5560,15 +6162,17 @@
    "released": true,
    "reviewCount": 76,
    "reviewPct": 88,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "冒險",
-    "劇情豐富",
-    "氛圍",
-    "探索",
-    "多重結局"
+    "adventure",
+    "story-rich",
+    "atmosphere",
+    "exploration",
+    "multiple-endings"
    ],
    "title": "Last Train to Neon Harbor"
   },
@@ -5576,11 +6180,14 @@
    "basePrice": 498,
    "chartScore": 93,
    "currentPrice": 423,
-   "description": "冬空鎮的郵局每年只在年末忙碌一週。今年寄出的年賀狀有一張沒有收件人、沒有寄件人，卻每天準時出現在分揀台上。在除夕鐘聲響起前，決定這張賀卡最後要送到誰手裡。",
+   "description": {
+    "en": "The post office in Fuyuzora Town is busy only one week a year, at year's end. This year, one New Year's card has no recipient and no sender, yet appears on the sorting table right on time every day. Before the New Year's Eve bells toll, decide whose hands it should finally reach.",
+    "ja": "冬空町の郵便局が忙しいのは、年末の一週間だけ。今年届いた年賀状の中に、宛先も差出人もないのに、毎日決まった時刻に仕分け台へ現れる一枚がある。除夜の鐘が鳴る前に、この賀状を最後に誰へ届けるか決めよう。",
+    "zh": "冬空鎮的郵局每年只在年末忙碌一週。今年寄出的年賀狀有一張沒有收件人、沒有寄件人，卻每天準時出現在分揀台上。在除夕鐘聲響起前，決定這張賀卡最後要送到誰手裡。"
+   },
    "discountPct": 15,
    "dlcCount": 1,
    "genre": "sim",
-   "genreLabel": "模擬經營",
    "hue": 205,
    "id": "g110",
    "motif": "house",
@@ -5591,15 +6198,17 @@
    "released": true,
    "reviewCount": 61,
    "reviewPct": 91,
-   "saleReason": "上市特惠",
+   "saleReason": {
+    "type": "launch"
+   },
    "sequelOf": null,
    "seriesId": null,
    "tags": [
-    "模擬經營",
-    "放鬆",
-    "劇情豐富",
-    "氛圍",
-    "支援控制器"
+    "sim-management",
+    "relaxing",
+    "story-rich",
+    "atmosphere",
+    "controller-support"
    ],
    "title": "冬空郵便局と消えた年賀状"
   }
@@ -5607,144 +6216,175 @@
  "generatedAtMs": 1798453980549,
  "nextSale": {
   "daysUntil": 40,
-  "name": "春節特賣",
+  "name": {
+   "en": "Lunar New Year Sale",
+   "ja": "春節セール",
+   "zh": "春節特賣"
+  },
   "startsOn": "2027-02-06"
  },
  "nextUpdateAtMs": 1798540200000,
  "publisherSales": [
   {
    "endsOn": null,
-   "name": "Northlight Works 新作發行紀念特賣",
    "publisherId": "pub0"
   },
   {
    "endsOn": null,
-   "name": "Hollow Crown Interactive 新作發行紀念特賣",
    "publisherId": "pub4"
   },
   {
    "endsOn": null,
-   "name": "Ironpine 新作發行紀念特賣",
    "publisherId": "pub9"
   },
   {
    "endsOn": "2026-12-31",
-   "name": "蜜柑堂 新作發行紀念特賣",
    "publisherId": "pub15"
   },
   {
    "endsOn": "2026-12-31",
-   "name": "山茶花堂 新作發行紀念特賣",
    "publisherId": "pub8"
   },
   {
    "endsOn": "2027-01-02",
-   "name": "黒曜石ソフトウェア 新作發行紀念特賣",
    "publisherId": "pub12"
   },
   {
    "endsOn": "2027-01-02",
-   "name": "Paper Lantern Games 新作發行紀念特賣",
    "publisherId": "pub13"
   },
   {
    "endsOn": "2027-01-03",
-   "name": "Atelier Fable 新作發行紀念特賣",
    "publisherId": "pub11"
   },
   {
    "endsOn": "2027-01-03",
-   "name": "鉄と薔薇社 新作發行紀念特賣",
    "publisherId": "pub6"
   },
   {
    "endsOn": "2027-01-04",
-   "name": "NEON HARBOR 新作發行紀念特賣",
    "publisherId": "pub10"
   },
   {
    "endsOn": "2027-01-04",
-   "name": "株式会社あおぞら工房 新作發行紀念特賣",
    "publisherId": "pub1"
   }
  ],
  "publishers": [
   {
    "id": "pub0",
+   "lang": "en",
    "name": "Northlight Works"
   },
   {
    "id": "pub1",
+   "lang": "ja",
    "name": "株式会社あおぞら工房"
   },
   {
    "id": "pub2",
+   "lang": "en",
    "name": "Pixelforge"
   },
   {
    "id": "pub3",
+   "lang": "ja",
    "name": "銀河鉄道ゲームス"
   },
   {
    "id": "pub4",
+   "lang": "en",
    "name": "Hollow Crown Interactive"
   },
   {
    "id": "pub5",
+   "lang": "en",
    "name": "Studio Brume"
   },
   {
    "id": "pub6",
+   "lang": "ja",
    "name": "鉄と薔薇社"
   },
   {
    "id": "pub7",
+   "lang": "en",
    "name": "Velvet Circuit"
   },
   {
    "id": "pub8",
+   "lang": "ja",
    "name": "山茶花堂"
   },
   {
    "id": "pub9",
+   "lang": "en",
    "name": "Ironpine"
   },
   {
    "id": "pub10",
+   "lang": "en",
    "name": "NEON HARBOR"
   },
   {
    "id": "pub11",
+   "lang": "en",
    "name": "Atelier Fable"
   },
   {
    "id": "pub12",
+   "lang": "ja",
    "name": "黒曜石ソフトウェア"
   },
   {
    "id": "pub13",
+   "lang": "en",
    "name": "Paper Lantern Games"
   },
   {
    "id": "pub14",
+   "lang": "en",
    "name": "Vostok Nine"
   },
   {
    "id": "pub15",
+   "lang": "ja",
    "name": "蜜柑堂"
   }
  ],
- "schemaVersion": 1,
+ "schemaVersion": 2,
  "updateReport": {
-  "lines": [
-   "新上架：Last Train to Neon Harbor（NEON HARBOR，上市特惠 -20%）、冬空郵便局と消えた年賀状（株式会社あおぞら工房，-15%），年末收藏庫再添一班末班車與一間郵局。",
-   "新擴充包：Neon Ronin: Zero District「年末の港」今日發行，紀念特賣 -20%；Last Train to Neon Harbor 原聲帶 1 月 24 日、冬空郵便局擴充包「初詣の行列」1 月 31 日接力登場。",
-   "每日特惠輪替：Starfall Duelists -60%、蒸気機関車レース -70%，兩款都是首次特價；峠のドリフト王轉入冬季特賣 -60%，The Endless Staircase 轉入 Atelier Fable 紀念特賣 -50%。",
-   "NEON HARBOR 與株式会社あおぞら工房新作發行紀念特賣至 1 月 4 日：Neon Ronin: Zero District 加深至 -60%、Tides of Conquest -55%、温泉旅館経営録 -50%，兩家完整收藏包同步加碼至額外 25% 折扣。",
-   "Vostok Nine 發行商特賣結束：Starforge Command、極寒前線 1944、Signal Lost: Deep Frequency、深海 3000 メートルの闇轉入冬季特賣，宇宙ステーション建設記折扣結束，完整收藏包加碼退場。",
-   "週末特惠 Crimson Valkyrie Protocol -80% 結束轉入冬季特賣 -50%；冬季特賣第四波 Phantom Trigger Zero -35%、カードバトラー・クロニクル -30%。冬季特賣至 2027 年 1 月 2 日，還剩 5 天。"
-  ],
-  "title": "12 月 28 日世界更新：末班電車與冬空郵便局、每日特惠換新"
+  "lines": {
+   "en": [
+    "New releases: Last Train to Neon Harbor (NEON HARBOR, launch sale -20%) and 冬空郵便局と消えた年賀状 (株式会社あおぞら工房, -15%) — one last train and one post office join the year-end library.",
+    "New expansion: Neon Ronin: Zero District \"年末の港\" launches today at -20% in the celebration sale; the Last Train to Neon Harbor soundtrack follows on Jan 24 and the 冬空郵便局 expansion 「初詣の行列」 on Jan 31.",
+    "Daily deals rotate: Starfall Duelists -60% and 蒸気機関車レース -70%, both on sale for the first time; 峠のドリフト王 moves into the Winter Sale at -60%, and The Endless Staircase joins the Atelier Fable celebration sale at -50%.",
+    "NEON HARBOR and 株式会社あおぞら工房 new-release celebration sales run until Jan 4: Neon Ronin: Zero District deepens to -60%, Tides of Conquest -55%, 温泉旅館経営録 -50%, and both complete collections are boosted to an extra 25% off.",
+    "The Vostok Nine publisher sale has ended: Starforge Command, 極寒前線 1944, Signal Lost: Deep Frequency and 深海 3000 メートルの闇 move into the Winter Sale, 宇宙ステーション建設記 returns to full price, and the complete collection boost ends.",
+    "The weekend deal on Crimson Valkyrie Protocol (-80%) ends and moves into the Winter Sale at -50%; Winter Sale wave four adds Phantom Trigger Zero -35% and カードバトラー・クロニクル -30%. The Winter Sale runs until Jan 2, 2027 — 5 days left."
+   ],
+   "ja": [
+    "新発売：Last Train to Neon Harbor（NEON HARBOR、発売記念セール -20%）と冬空郵便局と消えた年賀状（株式会社あおぞら工房、-15%）。年末のライブラリに最終電車と郵便局が加わりました。",
+    "新拡張パック：Neon Ronin: Zero District「年末の港」が本日発売、記念セール -20%。Last Train to Neon Harbor のサウンドトラックは1月24日、冬空郵便局の拡張パック「初詣の行列」は1月31日に登場します。",
+    "日替わりセール更新：Starfall Duelists -60%、蒸気機関車レース -70%、どちらも初のセール。峠のドリフト王はウィンターセール -60% へ、The Endless Staircase は Atelier Fable 記念セール -50% へ移行しました。",
+    "NEON HARBOR と株式会社あおぞら工房の新作発売記念セールは1月4日まで：Neon Ronin: Zero District は -60% に深化、Tides of Conquest -55%、温泉旅館経営録 -50%。両社のコンプリートコレクションも追加25%オフにブースト中です。",
+    "Vostok Nine のパブリッシャーセールが終了：Starforge Command、極寒前線 1944、Signal Lost: Deep Frequency、深海 3000 メートルの闇はウィンターセールへ、宇宙ステーション建設記は割引終了、コンプリートコレクションのブーストも終了しました。",
+    "週末セールの Crimson Valkyrie Protocol -80% が終了し、ウィンターセール -50% へ移行。ウィンターセール第4波は Phantom Trigger Zero -35%、カードバトラー・クロニクル -30%。ウィンターセールは2027年1月2日まで、あと5日です。"
+   ],
+   "zh": [
+    "新上架：Last Train to Neon Harbor（NEON HARBOR，上市特惠 -20%）、冬空郵便局と消えた年賀状（株式会社あおぞら工房，-15%），年末收藏庫再添一班末班車與一間郵局。",
+    "新擴充包：Neon Ronin: Zero District「年末の港」今日發行，紀念特賣 -20%；Last Train to Neon Harbor 原聲帶 1 月 24 日、冬空郵便局擴充包「初詣の行列」1 月 31 日接力登場。",
+    "每日特惠輪替：Starfall Duelists -60%、蒸気機関車レース -70%，兩款都是首次特價；峠のドリフト王轉入冬季特賣 -60%，The Endless Staircase 轉入 Atelier Fable 紀念特賣 -50%。",
+    "NEON HARBOR 與株式会社あおぞら工房新作發行紀念特賣至 1 月 4 日：Neon Ronin: Zero District 加深至 -60%、Tides of Conquest -55%、温泉旅館経営録 -50%，兩家完整收藏包同步加碼至額外 25% 折扣。",
+    "Vostok Nine 發行商特賣結束：Starforge Command、極寒前線 1944、Signal Lost: Deep Frequency、深海 3000 メートルの闇轉入冬季特賣，宇宙ステーション建設記折扣結束，完整收藏包加碼退場。",
+    "週末特惠 Crimson Valkyrie Protocol -80% 結束轉入冬季特賣 -50%；冬季特賣第四波 Phantom Trigger Zero -35%、カードバトラー・クロニクル -30%。冬季特賣至 2027 年 1 月 2 日，還剩 5 天。"
+   ]
+  },
+  "title": {
+   "en": "Dec 28 World Update: The Last Train and the Winter Post Office, Fresh Daily Deals",
+   "ja": "12月28日ワールド更新：最終電車と冬空郵便局、日替わりセール更新",
+   "zh": "12 月 28 日世界更新：末班電車與冬空郵便局、每日特惠換新"
+  }
  },
  "worldDate": "2026-12-28"
 }
