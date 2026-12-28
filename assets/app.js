@@ -145,7 +145,7 @@ const I18N = {
     ach4Name: "傳說中的積壓",
     ach4Desc: "擁有 50 款遊戲",
     ach5Name: "五位數玩家",
-    ach5Desc: "累計花費 NT$ 10,000",
+    ach5Desc: "累計花費 {amount}",
     ach6Name: "特賣獵人",
     ach6Desc: "單筆折扣達 75% 以上",
     ach7Name: "包裹收藏家",
@@ -159,7 +159,7 @@ const I18N = {
     ach11Name: "免費的最貴",
     ach11Desc: "免費入手一款遊戲",
     ach12Name: "精打細算",
-    ach12Desc: "累計省下 NT$ 10,000",
+    ach12Desc: "累計省下 {amount}",
     statsTitle: "購買統計",
     statsSub: "囤積的成績單。金錢無限，這裡只看戰績——和灰塵的厚度。",
     statSpent: "累計消費",
@@ -351,7 +351,7 @@ const I18N = {
     ach4Name: "Legendary Backlog",
     ach4Desc: "Own 50 games",
     ach5Name: "Five-Figure Player",
-    ach5Desc: "Spend NT$ 10,000 in total",
+    ach5Desc: "Spend {amount} in total",
     ach6Name: "Sale Hunter",
     ach6Desc: "Get 75% or more off a single purchase",
     ach7Name: "Bundle Collector",
@@ -365,7 +365,7 @@ const I18N = {
     ach11Name: "Free Is the Most Expensive",
     ach11Desc: "Get a game for free",
     ach12Name: "Careful Accountant",
-    ach12Desc: "Save NT$ 10,000 in total",
+    ach12Desc: "Save {amount} in total",
     statsTitle: "Purchase Stats",
     statsSub: "Your hoarding report card. Money is unlimited; only the record matters — and the thickness of the dust.",
     statSpent: "Total spent",
@@ -557,7 +557,7 @@ const I18N = {
     ach4Name: "伝説の積みゲー",
     ach4Desc: "ゲームを50本所有する",
     ach5Name: "五桁プレイヤー",
-    ach5Desc: "累計NT$ 10,000使う",
+    ach5Desc: "累計{amount}使う",
     ach6Name: "セールハンター",
     ach6Desc: "1回の購入で75%以上の割引を受ける",
     ach7Name: "バンドルコレクター",
@@ -571,7 +571,7 @@ const I18N = {
     ach11Name: "無料が一番高い",
     ach11Desc: "ゲームを無料で入手する",
     ach12Name: "しっかり節約",
-    ach12Desc: "累計NT$ 10,000節約する",
+    ach12Desc: "累計{amount}節約する",
     statsTitle: "購入統計",
     statsSub: "積みゲーの成績表。お金は無限、見るのは戦績と埃の厚さだけ。",
     statSpent: "累計消費",
@@ -882,8 +882,14 @@ function esc(s) {
   return String(s == null ? "" : s).replace(/[&<>"']/g, c =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
+/* 固定匯率顯示換算：底層一律以新台幣整數計算（價格、總額、統計、存檔），
+   只在顯示時依介面語言換算。NT$30 = US$1、NT$1 = ¥5，固定不隨市場調整。
+   總額由底層總額換算，不加總各行顯示值，避免尾數累積誤差。 */
 function money(n) {
-  return "NT$ " + Math.round(Number(n) || 0).toLocaleString("en-US");
+  const twd = Math.round(Number(n) || 0);
+  if (lang === "en") return "US$ " + (twd / 30).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  if (lang === "ja") return "¥ " + (twd * 5).toLocaleString("ja-JP");
+  return "NT$ " + twd.toLocaleString("en-US");
 }
 function fmtDateTime(ms) {
   if (!ms) return "";
@@ -1477,7 +1483,7 @@ function statsHtml() {
       const un = a.test(s);
       return `<div class="ach ${un ? "unlocked" : ""}">
         <div class="ach-name">${un ? "★" : "☆"} ${esc(t(a.nameKey))}</div>
-        <div class="ach-desc">${esc(t(a.descKey))}</div></div>`;
+        <div class="ach-desc">${esc(t(a.descKey, { amount: money(10000) }))}</div></div>`;
     }).join("")}</div>`);
   const records = save.purchases.slice().sort((a, b) => b.purchasedAtMs - a.purchasedAtMs);
   html += sectionHtml(t("records"), t("recordsSub", { count: records.length }),
