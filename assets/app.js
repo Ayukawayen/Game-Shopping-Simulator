@@ -79,6 +79,8 @@ const I18N = {
     secUpcoming: "即將推出",
     secUpcomingSub: "先放進願望清單，預約囤積",
     genreAll: "全部",
+    tagFilter: "標籤：{tag}",
+    clearTag: "清除標籤篩選",
     sortAria: "排序方式",
     sortChart: "熱門程度",
     sortDiscount: "折扣幅度",
@@ -285,6 +287,8 @@ const I18N = {
     secUpcoming: "Coming Soon",
     secUpcomingSub: "Wishlist now, reserve your future hoard",
     genreAll: "All",
+    tagFilter: "Tag: {tag}",
+    clearTag: "Clear tag filter",
     sortAria: "Sort by",
     sortChart: "Popularity",
     sortDiscount: "Discount",
@@ -491,6 +495,8 @@ const I18N = {
     secUpcoming: "近日発売",
     secUpcomingSub: "ウィッシュリストに入れて、積みゲーを予約",
     genreAll: "すべて",
+    tagFilter: "タグ：{tag}",
+    clearTag: "タグ絞り込みを解除",
     sortAria: "並び替え",
     sortChart: "人気順",
     sortDiscount: "割引率順",
@@ -834,6 +840,7 @@ let world = null;
 let save = loadSave();
 let view = "store";           // store | library | wishlist | cart | stats
 let genreFilter = "all";
+let tagFilter = null;
 let sortMode = "chart";
 let query = "";
 let usingCache = false;
@@ -1145,11 +1152,13 @@ function storeHtml() {
   const genres = [...new Map(games.map(g => [g.genre, vocabLabel("genre", g.genre || g.genreLabel)])).entries()];
   let browse = games.filter(matchesQuery);
   if (genreFilter !== "all") browse = browse.filter(g => g.genre === genreFilter);
+  if (tagFilter) browse = browse.filter(g => (g.tags || []).includes(tagFilter));
   browse = sortGames(browse);
   const controls = `<div class="browse-controls">
     <button class="genre-btn ${genreFilter === "all" ? "active" : ""}" data-action="genre" data-genre="all">${t("genreAll")}</button>
     ${genres.map(([id, label]) => `<button class="genre-btn ${genreFilter === id ? "active" : ""}"
       data-action="genre" data-genre="${esc(id)}">${esc(label)}</button>`).join("")}
+    ${tagFilter ? `<button class="genre-btn active" data-action="clear-tag" title="${t("clearTag")}">${t("tagFilter", { tag: esc(vocabLabel("tag", tagFilter)) })} ✕</button>` : ""}
     <select class="sort-select" id="sort-select" aria-label="${t("sortAria")}">
       ${[["chart", t("sortChart")], ["discount", t("sortDiscount")], ["price-asc", t("sortPriceAsc")],
          ["price-desc", t("sortPriceDesc")], ["release", t("sortRelease")], ["title", t("sortTitle")]]
@@ -1209,7 +1218,7 @@ function openDetail(gameId) {
     <p style="margin:0">${esc(loc(g.description))}</p>
     <p class="muted" style="margin:0">${t("detailDust")}</p>
     <div class="muted">${t("detailMeta", { publisher: esc(g.publisherName), date: esc(g.releaseDate) })}${g.sequelOf ? t("sequelSuffix") : ""}</div>
-    <div class="tag-row">${(g.tags || []).map(tag => `<span class="tag">${esc(vocabLabel("tag", tag))}</span>`).join("")}</div>
+    <div class="tag-row">${(g.tags || []).map(tag => `<button class="tag tag-btn" data-action="tag" data-tag="${esc(tag)}">${esc(vocabLabel("tag", tag))}</button>`).join("")}</div>
     <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
       ${g.released ? priceBlockHtml(g.basePrice, g.currentPrice, g.discountPct)
                    : `<span class="muted">${t("listPrice", { price: money(g.basePrice) })}</span>`}
@@ -1593,6 +1602,11 @@ document.addEventListener("click", e => {
     case "refund": refund(Number(el.dataset.purchase)); break;
     case "play": toast(t("playToast")); break;
     case "genre": genreFilter = el.dataset.genre; render(); break;
+    case "tag":
+      tagFilter = el.dataset.tag; genreFilter = "all"; query = "";
+      { const si = $("#search-input"); if (si) si.value = ""; }
+      closeModal(); setView("store"); break;
+    case "clear-tag": tagFilter = null; render(); break;
     case "close-modal": case "backdrop": closeModal(); break;
     case "retry-load": loadWorld(); break;
     case "reset":

@@ -156,6 +156,8 @@ img,svg{display:block;max-width:100%}
 .muted{color:var(--muted);font-size:13px}
 .tag-row{display:flex;gap:6px;flex-wrap:wrap}
 .tag{background:rgba(103,193,245,.14);color:#a8d8f5;font-size:12px;padding:2px 8px;border-radius:3px}
+.tag-btn{border:none;cursor:pointer;font:inherit}
+.tag-btn:hover{background:rgba(103,193,245,.32);color:#fff}
 .cart-summary{background:var(--panel2);border:1px solid var(--border);border-radius:5px;
   padding:18px;margin-top:16px;display:flex;flex-direction:column;gap:8px}
 .cart-summary .row{display:flex;justify-content:space-between;gap:12px}
