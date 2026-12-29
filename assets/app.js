@@ -1072,8 +1072,8 @@ function bundleCardHtml(b) {
     </div>
   </article>`;
 }
-function sectionHtml(title, sub, inner) {
-  return `<section class="section"><div class="section-head"><h2>${esc(title)}</h2>
+function sectionHtml(title, sub, inner, id) {
+  return `<section class="section"${id ? ` id="${id}"` : ""}><div class="section-head"><h2>${esc(title)}</h2>
     ${sub ? `<span class="sub">${esc(sub)}</span>` : ""}</div>${inner}</section>`;
 }
 
@@ -1169,7 +1169,7 @@ function storeHtml() {
     t("browseSub", { count: browse.length }),
     controls + (browse.length
       ? `<div class="card-grid">${browse.map(g => gameCardHtml(g, "all")).join("")}</div>`
-      : `<div class="empty">${t("browseEmpty")}</div>`));
+      : `<div class="empty">${t("browseEmpty")}</div>`), "browse-all");
   return html;
 }
 
@@ -1605,7 +1605,12 @@ document.addEventListener("click", e => {
     case "tag":
       tagFilter = el.dataset.tag; genreFilter = "all"; query = "";
       { const si = $("#search-input"); if (si) si.value = ""; }
-      closeModal(); setView("store"); break;
+      closeModal(); setView("store");
+      requestAnimationFrame(() => {
+        const el = document.getElementById("browse-all");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      break;
     case "clear-tag": tagFilter = null; render(); break;
     case "close-modal": case "backdrop": closeModal(); break;
     case "retry-load": loadWorld(); break;
