@@ -1,6 +1,6 @@
 {
  "activeSale": {
-  "daysLeft": 1,
+  "daysLeft": 0,
   "endsOn": "2027-01-02",
   "name": {
    "en": "Winter Sale",
@@ -167,8 +167,8 @@
    "totalReleased": 4
   },
   {
-   "boosted": false,
-   "extraPct": 15,
+   "boosted": true,
+   "extraPct": 25,
    "gameIds": [
     "g021",
     "g028",
@@ -177,15 +177,16 @@
     "g058",
     "g060",
     "g087",
-    "g102"
+    "g102",
+    "g120"
    ],
    "id": "bundle-pub8",
    "kind": "publisher",
-   "listTotal": 1943,
+   "listTotal": 2541,
    "publisherId": "pub8",
    "publisherName": "山茶花堂",
    "title": null,
-   "totalReleased": 4
+   "totalReleased": 5
   },
   {
    "boosted": true,
@@ -489,25 +490,26 @@
    "totalReleased": 4
   },
   {
-   "boosted": false,
-   "extraPct": 25,
+   "boosted": true,
+   "extraPct": 30,
    "gameIds": [
     "g043",
     "g048",
     "g039",
     "g045",
-    "g040"
+    "g040",
+    "g119"
    ],
    "id": "bundle-genre-sim",
    "kind": "genre",
-   "listTotal": 1745,
+   "listTotal": 2243,
    "publisherName": null,
    "title": {
     "en": "Cozy Management Collection",
     "ja": "癒し経営コレクション",
     "zh": "療癒經營合輯"
    },
-   "totalReleased": 3
+   "totalReleased": 4
   },
   {
    "boosted": true,
@@ -531,15 +533,16 @@
    "gameIds": [
     "g111",
     "g112",
-    "g116"
+    "g116",
+    "g119"
    ],
    "id": "bundle-pub16",
    "kind": "publisher",
-   "listTotal": 1584,
+   "listTotal": 2082,
    "publisherId": "pub16",
    "publisherName": "青禾互動",
    "title": null,
-   "totalReleased": 3
+   "totalReleased": 4
   }
  ],
  "dlcs": [
@@ -2449,39 +2452,77 @@
    "released": false,
    "saleReason": null,
    "title": "初詣ダンジョン：鈴の音と108の願い — 拡張パック「絵馬の迷宮」"
+  },
+  {
+   "basePrice": 198,
+   "currentPrice": 198,
+   "discountPct": 0,
+   "gameId": "g119",
+   "id": "g119-dlc1",
+   "kind": "expansion",
+   "releaseDate": "2027-01-30",
+   "released": false,
+   "saleReason": null,
+   "title": "拾光修錶店 — 擴充包「老鐘樓的秘密」"
+  },
+  {
+   "basePrice": 148,
+   "currentPrice": 148,
+   "discountPct": 0,
+   "gameId": "g120",
+   "id": "g120-dlc1",
+   "kind": "soundtrack",
+   "releaseDate": "2027-01-25",
+   "released": false,
+   "saleReason": null,
+   "title": "猫と炬燵と三月の手紙 — オリジナルサウンドトラック"
+  },
+  {
+   "basePrice": 148,
+   "currentPrice": 118,
+   "discountPct": 20,
+   "gameId": "g116",
+   "id": "g116-dlc2",
+   "kind": "soundtrack",
+   "releaseDate": "2027-01-02",
+   "released": true,
+   "saleReason": {
+    "type": "launch"
+   },
+   "title": "除夕守歲人 — 原聲帶"
   }
  ],
  "events": [
   {
-   "en": "New releases: Hollow Crown Interactive's adventure The First Light Archive (launch sale -20%) and 黒曜石ソフトウェア's roguelike 初詣ダンジョン：鈴の音と108の願い (-15%) launch on New Year's Day, alongside the Vineyard of the Valley Season Pass (launch sale -20%).",
-   "ja": "新作発売：Hollow Crown Interactive のアドベンチャー『The First Light Archive』（発売記念セール -20%）と黒曜石ソフトウェアのローグライク『初詣ダンジョン：鈴の音と108の願い』（-15%）が元日に同時発売。Vineyard of the Valley のシーズンパス（-20%）も登場しました。",
-   "zh": "新作上架：Hollow Crown Interactive 的冒險《The First Light Archive》（上市特惠 -20%）與黒曜石ソフトウェア的 Roguelike《初詣ダンジョン：鈴の音と108の願い》（-15%）元旦同步發行；Vineyard of the Valley 季票也正式推出（上市特惠 -20%）。"
+   "en": "New releases: 青禾互動's management sim 拾光修錶店 (launch sale -20%) and 山茶花堂's adventure 猫と炬燵と三月の手紙 (-15%) launch this weekend, alongside the 除夕守歲人 Original Soundtrack (launch sale -20%).",
+   "ja": "新作発売：青禾互動の経営シミュレーション『拾光修錶店』（発売記念セール -20%）と山茶花堂のアドベンチャー『猫と炬燵と三月の手紙』（-15%）が週末に同時発売。『除夕守歲人』のオリジナルサウンドトラック（-20%）も登場しました。",
+   "zh": "新作上架：青禾互動的模擬經營《拾光修錶店》（上市特惠 -20%）與山茶花堂的冒險《猫と炬燵と三月の手紙》（-15%）週末同步發行；《除夕守歲人》原聲帶也正式推出（上市特惠 -20%）。"
   },
   {
-   "en": "The Hollow Crown Interactive celebration sale runs until Jan 7 with its complete collection boosted to an extra 30% off; the 黒曜石ソフトウェア sale is extended to Jan 7 and the roguelike collection is boosted to an extra 30% off.",
-   "ja": "Hollow Crown Interactive の発売記念セールは1月7日まで、コンプリートコレクションは追加30%オフにブースト中。黒曜石ソフトウェアのセールは1月7日まで延長され、ローグライクコレクションも追加30%オフにブーストされました。",
-   "zh": "Hollow Crown Interactive 新作紀念特賣開跑至 1 月 7 日，完整收藏包加碼至額外 30% 折扣；黒曜石ソフトウェア特賣延長至 1 月 7 日，Roguelike 合輯同步加碼至額外 30%。"
+   "en": "The 山茶花堂 celebration sale runs until Jan 8 with its complete collection boosted to an extra 25% off; the 青禾互動 sale is extended to Jan 8 and the Cozy Management Collection is boosted to an extra 30% off.",
+   "ja": "山茶花堂の発売記念セールは1月8日まで、コンプリートコレクションは追加25%オフにブースト中。青禾互動のセールは1月8日まで延長され、癒し経営コレクションも追加30%オフにブーストされました。",
+   "zh": "山茶花堂新作紀念特賣開跑至 1 月 8 日，完整收藏包加碼至額外 25% 折扣；青禾互動特賣延長至 1 月 8 日，療癒經營合輯同步加碼至額外 30%。"
   },
   {
-   "en": "Daily deals rotate: Dice of the Fallen God -75% and Prismatica -85%; yesterday's Ashes of the Ninth Legion and Labyrinth of Echoes move into the Winter Sale at -50% and -60%.",
-   "ja": "日替わりセール更新：Dice of the Fallen God -75%、Prismatica -85%。昨日の Ashes of the Ninth Legion と Labyrinth of Echoes はウィンターセール -50% と -60% へ移行しました。",
-   "zh": "每日特惠輪替：Dice of the Fallen God -75%、Prismatica -85%；昨日的 Ashes of the Ninth Legion 與 Labyrinth of Echoes 轉入冬季特賣，分別為 -50% 與 -60%。"
+   "en": "Weekend deals arrive: Ashes of the Ninth Legion -70%, 千年樹の約束 -60%, and Labyrinth of Echoes -75%. Yesterday's daily deals Dice of the Fallen God and Prismatica move into the Winter Sale at -50% and -60%.",
+   "ja": "週末セール登場：Ashes of the Ninth Legion -70%、千年樹の約束 -60%、Labyrinth of Echoes -75%。日替わりセールの Dice of the Fallen God と Prismatica はウィンターセールへ移行し、それぞれ -50% と -60% です。",
+   "zh": "週末特惠登場：Ashes of the Ninth Legion -70%、千年樹の約束 -60%、Labyrinth of Echoes -75%；每日特惠的 Dice of the Fallen God 與 Prismatica 轉入冬季特賣，分別為 -50% 與 -60%。"
   },
   {
-   "en": "Winter Sale wave eight: Blade of the Hollow Moon deepens to -75% and カードバトラー・クロニクル to -55%. The Winter Sale runs until Jan 2 — 1 day left; the 蜜柑堂 and 山茶花堂 publisher sales have ended, their games move into the Winter Sale and their collection boosts end.",
-   "ja": "ウィンターセール第8波：Blade of the Hollow Moon は -75%、カードバトラー・クロニクルは -55% に深化。ウィンターセールは1月2日まで、あと1日です。蜜柑堂と山茶花堂のパブリッシャーセールは終了し、対象作品はウィンターセールへ移行、コレクションのブーストも終了しました。",
-   "zh": "冬季特賣第八波：Blade of the Hollow Moon 加深至 -75%、カードバトラー・クロニクル加深至 -55%。冬季特賣至 1 月 2 日，還剩 1 天；蜜柑堂與山茶花堂發行商特賣已結束，相關遊戲轉入冬季特賣，兩家收藏包加碼同步結束。"
+   "en": "Winter Sale wave nine — and its final day: Crimson Valkyrie Protocol deepens to -65% and The Long Winter War to -60% before the sale ends tonight. The Paper Lantern Games publisher sale is also on its final day.",
+   "ja": "ウィンターセール第九波にして最終日：Crimson Valkyrie Protocol は -65%、The Long Winter War は -60% に深化。今夜の終了までにお見逃しなく。Paper Lantern Games のパブリッシャーセールも最終日です。",
+   "zh": "冬季特賣第九波、也是最後一天：Crimson Valkyrie Protocol 加深至 -65%、The Long Winter War 加深至 -60%，今晚結束前把握機會。Paper Lantern Games 發行商特賣同樣進入最後一天。"
   },
   {
-   "en": "Launch sales end for 聖夜の灯台守 and Dungeon of the Sugarplum King, moving into the Winter Sale at -35% and -40%. A wave of new releases arrives on Jan 6.",
-   "ja": "聖夜の灯台守と Dungeon of the Sugarplum King の発売記念セールが終了し、ウィンターセール -35% と -40% へ移行しました。1月6日には新作が集中発売します。",
-   "zh": "聖夜の灯台守與 Dungeon of the Sugarplum King 上市特惠結束，轉入冬季特賣 -35% 與 -40%。1 月 6 日將有多款新作集中發行，敬請期待。"
+   "en": "Launch sales end for 真夜中の図書室 and The Frozen River Lantern Festival, moving into the Winter Sale at -35% and -30%. Seven new releases arrive together on Jan 6.",
+   "ja": "真夜中の図書室と The Frozen River Lantern Festival の発売記念セールが終了し、ウィンターセール -35% と -30% に移行しました。1月6日には新作7タイトルが集中発売されます。",
+   "zh": "真夜中の図書室與 The Frozen River Lantern Festival 上市特惠結束，轉入冬季特賣 -35% 與 -30%。1 月 6 日將有七款新作集中發行，敬請期待。"
   }
  ],
  "games": [
   {
    "basePrice": 898,
-   "chartScore": 105,
+   "chartScore": 103,
    "currentPrice": 224,
    "description": {
     "en": "High-speed combat where blades and sparks collide. Blade of the Hollow Moon tells a story of revenge and redemption through crisp combos and breathtaking boss battles.",
@@ -2494,12 +2535,12 @@
    "hue": 75,
    "id": "g001",
    "motif": "blade",
-   "popularity": 52,
+   "popularity": 50,
    "publisherId": "pub4",
    "publisherName": "Hollow Crown Interactive",
    "releaseDate": "2025-11-18",
    "released": true,
-   "reviewCount": 842,
+   "reviewCount": 844,
    "reviewPct": 80,
    "saleReason": {
     "type": "season"
@@ -2550,7 +2591,7 @@
   },
   {
    "basePrice": 698,
-   "chartScore": 53,
+   "chartScore": 57,
    "currentPrice": 278,
    "description": {
     "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
@@ -2568,7 +2609,7 @@
    "publisherName": "NEON HARBOR",
    "releaseDate": "2026-08-27",
    "released": true,
-   "reviewCount": 253,
+   "reviewCount": 254,
    "reviewPct": 79,
    "saleReason": {
     "publisherId": "pub10",
@@ -2588,27 +2629,27 @@
   {
    "basePrice": 1498,
    "chartScore": 139,
-   "currentPrice": 749,
+   "currentPrice": 448,
    "description": {
     "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
     "ja": "息つく暇もないアクションの饗宴。廃墟の都市から雲上の要塞まで、武器こそが唯一の言葉だ。",
     "zh": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。"
    },
-   "discountPct": 50,
+   "discountPct": 70,
    "dlcCount": 3,
    "genre": "action",
    "hue": 337,
    "id": "g004",
    "motif": "blade",
-   "popularity": 88,
+   "popularity": 89,
    "publisherId": "pub9",
    "publisherName": "Ironpine",
    "releaseDate": "2026-12-19",
    "released": true,
-   "reviewCount": 759,
+   "reviewCount": 765,
    "reviewPct": 89,
    "saleReason": {
-    "type": "season"
+    "type": "weekend"
    },
    "sequelOf": null,
    "seriesId": null,
@@ -2623,7 +2664,7 @@
   },
   {
    "basePrice": 588,
-   "chartScore": 88,
+   "chartScore": 91,
    "currentPrice": 278,
    "description": {
     "en": "High-speed combat where blades and sparks collide. 月影忍法帖 tells a story of revenge and redemption through crisp combos and breathtaking boss battles.",
@@ -2636,12 +2677,12 @@
    "hue": 307,
    "id": "g005",
    "motif": "blade",
-   "popularity": 58,
+   "popularity": 59,
    "publisherId": "pub1",
    "publisherName": "株式会社あおぞら工房",
    "releaseDate": "2025-09-12",
    "released": true,
-   "reviewCount": 1082,
+   "reviewCount": 1084,
    "reviewPct": 95,
    "saleReason": {
     "type": "season"
@@ -2692,25 +2733,25 @@
   },
   {
    "basePrice": 998,
-   "chartScore": 144,
-   "currentPrice": 498,
+   "chartScore": 147,
+   "currentPrice": 348,
    "description": {
     "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
     "ja": "息つく暇もないアクションの饗宴。廃墟の都市から雲上の要塞まで、武器こそが唯一の言葉だ。",
     "zh": "一場不留喘息空間的動作盛宴。從廢墟都市到雲端要塞，你的武器就是唯一的語言。"
    },
-   "discountPct": 50,
+   "discountPct": 65,
    "dlcCount": 1,
    "genre": "action",
    "hue": 176,
    "id": "g007",
    "motif": "blade",
-   "popularity": 82,
+   "popularity": 80,
    "publisherId": "pub7",
    "publisherName": "Velvet Circuit",
    "releaseDate": "2026-03-09",
    "released": true,
-   "reviewCount": 1209,
+   "reviewCount": 1212,
    "reviewPct": 83,
    "saleReason": {
     "type": "season"
@@ -2795,7 +2836,7 @@
   },
   {
    "basePrice": 798,
-   "chartScore": 49,
+   "chartScore": 47,
    "currentPrice": 359,
    "description": {
     "en": "High-speed combat where blades and sparks collide. 鉄の心臓 tells a story of revenge and redemption through crisp combos and breathtaking boss battles.",
@@ -2808,12 +2849,12 @@
    "hue": 248,
    "id": "g010",
    "motif": "blade",
-   "popularity": 22,
+   "popularity": 21,
    "publisherId": "pub6",
    "publisherName": "鉄と薔薇社",
    "releaseDate": "2026-08-21",
    "released": true,
-   "reviewCount": 111,
+   "reviewCount": 112,
    "reviewPct": 83,
    "saleReason": {
     "publisherId": "pub6",
@@ -2832,7 +2873,7 @@
   },
   {
    "basePrice": 588,
-   "chartScore": 87,
+   "chartScore": 92,
    "currentPrice": 294,
    "description": {
     "en": "A relentless action feast with no room to breathe. From ruined cities to fortresses in the clouds, your weapon is the only language you need.",
@@ -2845,12 +2886,12 @@
    "hue": 312,
    "id": "g011",
    "motif": "blade",
-   "popularity": 38,
+   "popularity": 37,
    "publisherId": "pub0",
    "publisherName": "Northlight Works",
    "releaseDate": "2026-12-08",
    "released": true,
-   "reviewCount": 270,
+   "reviewCount": 271,
    "reviewPct": 68,
    "saleReason": {
     "type": "season"
@@ -2948,12 +2989,12 @@
    "hue": 298,
    "id": "g014",
    "motif": "castle",
-   "popularity": 91,
+   "popularity": 92,
    "publisherId": "pub0",
    "publisherName": "Northlight Works",
    "releaseDate": "2025-04-29",
    "released": true,
-   "reviewCount": 2392,
+   "reviewCount": 2399,
    "reviewPct": 82,
    "saleReason": {
     "type": "season"
@@ -2971,7 +3012,7 @@
   },
   {
    "basePrice": 1198,
-   "chartScore": 154,
+   "chartScore": 160,
    "currentPrice": 398,
    "description": {
     "en": "From nameless nobody to legendary hero. Free stat allocation, class changes, and multiple endings make every playthrough a different story.",
@@ -2984,12 +3025,12 @@
    "hue": 241,
    "id": "g015",
    "motif": "castle",
-   "popularity": 86,
+   "popularity": 87,
    "publisherId": "pub1",
    "publisherName": "株式会社あおぞら工房",
    "releaseDate": "2025-07-21",
    "released": true,
-   "reviewCount": 1724,
+   "reviewCount": 1729,
    "reviewPct": 93,
    "saleReason": {
     "type": "season"
@@ -3007,7 +3048,7 @@
   },
   {
    "basePrice": 698,
-   "chartScore": 100,
+   "chartScore": 101,
    "currentPrice": 523,
    "description": {
     "en": "An ancient prophecy, a lost kingdom, and a band of travelers who refuse to give up. Over sixty hours of main story, plus a wealth of side quests.",
@@ -3020,12 +3061,12 @@
    "hue": 335,
    "id": "g016",
    "motif": "castle",
-   "popularity": 64,
+   "popularity": 66,
    "publisherId": "pub11",
    "publisherName": "Atelier Fable",
    "releaseDate": "2026-12-12",
    "released": true,
-   "reviewCount": 641,
+   "reviewCount": 645,
    "reviewPct": 75,
    "saleReason": {
     "publisherId": "pub11",
@@ -3057,12 +3098,12 @@
    "hue": 189,
    "id": "g017",
    "motif": "castle",
-   "popularity": 41,
+   "popularity": 40,
    "publisherId": "pub3",
    "publisherName": "銀河鉄道ゲームス",
    "releaseDate": "2026-08-05",
    "released": true,
-   "reviewCount": 244,
+   "reviewCount": 246,
    "reviewPct": 91,
    "saleReason": {
     "publisherId": "pub3",
@@ -3081,7 +3122,7 @@
   },
   {
    "basePrice": 1798,
-   "chartScore": 150,
+   "chartScore": 146,
    "currentPrice": 1258,
    "description": {
     "en": "An ancient prophecy, a lost kingdom, and a band of travelers who refuse to give up. Over sixty hours of main story, plus a wealth of side quests.",
@@ -3094,12 +3135,12 @@
    "hue": 222,
    "id": "g018",
    "motif": "castle",
-   "popularity": 83,
+   "popularity": 81,
    "publisherId": "pub4",
    "publisherName": "Hollow Crown Interactive",
    "releaseDate": "2026-12-15",
    "released": true,
-   "reviewCount": 682,
+   "reviewCount": 687,
    "reviewPct": 87,
    "saleReason": {
     "publisherId": "pub4",
@@ -3118,7 +3159,7 @@
   },
   {
    "basePrice": 588,
-   "chartScore": 72,
+   "chartScore": 67,
    "currentPrice": 382,
    "description": {
     "en": "An ancient prophecy, a lost kingdom, and a band of travelers who refuse to give up. Over sixty hours of main story, plus a wealth of side quests.",
@@ -3131,12 +3172,12 @@
    "hue": 265,
    "id": "g019",
    "motif": "castle",
-   "popularity": 66,
+   "popularity": 64,
    "publisherId": "pub15",
    "publisherName": "蜜柑堂",
    "releaseDate": "2026-08-26",
    "released": true,
-   "reviewCount": 852,
+   "reviewCount": 856,
    "reviewPct": 90,
    "saleReason": {
     "type": "season"
@@ -3167,12 +3208,12 @@
    "hue": 143,
    "id": "g020",
    "motif": "castle",
-   "popularity": 21,
+   "popularity": 23,
    "publisherId": "pub11",
    "publisherName": "Atelier Fable",
    "releaseDate": "2026-12-09",
    "released": true,
-   "reviewCount": 101,
+   "reviewCount": 102,
    "reviewPct": 85,
    "saleReason": {
     "publisherId": "pub11",
@@ -3238,12 +3279,12 @@
    "hue": 156,
    "id": "g022",
    "motif": "castle",
-   "popularity": 68,
+   "popularity": 70,
    "publisherId": "pub9",
    "publisherName": "Ironpine",
    "releaseDate": "2025-02-04",
    "released": true,
-   "reviewCount": 2024,
+   "reviewCount": 2030,
    "reviewPct": 70,
    "saleReason": {
     "type": "season"
@@ -3261,7 +3302,7 @@
   },
   {
    "basePrice": 488,
-   "chartScore": 88,
+   "chartScore": 85,
    "currentPrice": 208,
    "description": {
     "en": "An ancient prophecy, a lost kingdom, and a band of travelers who refuse to give up. Over sixty hours of main story, plus a wealth of side quests.",
@@ -3274,12 +3315,12 @@
    "hue": 15,
    "id": "g023",
    "motif": "castle",
-   "popularity": 59,
+   "popularity": 58,
    "publisherId": "pub13",
    "publisherName": "Paper Lantern Games",
    "releaseDate": "2025-06-11",
    "released": true,
-   "reviewCount": 1182,
+   "reviewCount": 1186,
    "reviewPct": 66,
    "saleReason": {
     "type": "season"
@@ -3331,7 +3372,7 @@
   },
   {
    "basePrice": 998,
-   "chartScore": 43,
+   "chartScore": 45,
    "currentPrice": 308,
    "description": {
     "en": "From nameless nobody to legendary hero. Free stat allocation, class changes, and multiple endings make every playthrough a different story.",
@@ -3349,7 +3390,7 @@
    "publisherName": "鉄と薔薇社",
    "releaseDate": "2025-09-28",
    "released": true,
-   "reviewCount": 203,
+   "reviewCount": 204,
    "reviewPct": 93,
    "saleReason": {
     "type": "season"
@@ -3401,7 +3442,7 @@
   },
   {
    "basePrice": 1198,
-   "chartScore": 100,
+   "chartScore": 104,
    "currentPrice": 238,
    "description": {
     "en": "Plan your strategy and decide victory from afar. Manage your territory, command your legions, and vie with rival powers for dominion in Empires of the Iron Coast.",
@@ -3419,7 +3460,7 @@
    "publisherName": "Ironpine",
    "releaseDate": "2025-04-22",
    "released": true,
-   "reviewCount": 764,
+   "reviewCount": 766,
    "reviewPct": 93,
    "saleReason": {
     "type": "season"
@@ -3471,7 +3512,7 @@
   },
   {
    "basePrice": 998,
-   "chartScore": 123,
+   "chartScore": 126,
    "currentPrice": 449,
    "description": {
     "en": "Plan your strategy and decide victory from afar. Manage your territory, command your legions, and vie with rival powers for dominion in Starforge Command.",
@@ -3484,12 +3525,12 @@
    "hue": 153,
    "id": "g029",
    "motif": "banner",
-   "popularity": 71,
+   "popularity": 70,
    "publisherId": "pub14",
    "publisherName": "Vostok Nine",
    "releaseDate": "2026-11-25",
    "released": true,
-   "reviewCount": 485,
+   "reviewCount": 489,
    "reviewPct": 81,
    "saleReason": {
     "type": "season"
@@ -3541,25 +3582,25 @@
   },
   {
    "basePrice": 798,
-   "chartScore": 138,
-   "currentPrice": 398,
+   "chartScore": 137,
+   "currentPrice": 318,
    "description": {
     "en": "From a single small town to an empire spanning a continent. Deeply simulated economic and military systems, made for commanders who love to think long and hard.",
     "ja": "小さな町から大陸をまたぐ帝国へ。深くシミュレーションされた経済・軍事システムは、じっくり考えるのが好きな指揮官のためのものだ。",
     "zh": "從一座小城到橫跨大陸的帝國。深度模擬的經濟與軍事系統，獻給喜歡長考的指揮官。"
    },
-   "discountPct": 50,
+   "discountPct": 60,
    "dlcCount": 3,
    "genre": "strategy",
    "hue": 221,
    "id": "g031",
    "motif": "banner",
-   "popularity": 76,
+   "popularity": 78,
    "publisherId": "pub0",
    "publisherName": "Northlight Works",
    "releaseDate": "2026-12-15",
    "released": true,
-   "reviewCount": 671,
+   "reviewCount": 677,
    "reviewPct": 70,
    "saleReason": {
     "type": "season"
@@ -3577,7 +3618,7 @@
   },
   {
    "basePrice": 588,
-   "chartScore": 51,
+   "chartScore": 52,
    "currentPrice": 412,
    "description": {
     "en": "Plan your strategy and decide victory from afar. Manage your territory, command your legions, and vie with rival powers for dominion in 城塞都市の防衛線.",
@@ -3590,12 +3631,12 @@
    "hue": 12,
    "id": "g032",
    "motif": "banner",
-   "popularity": 31,
+   "popularity": 32,
    "publisherId": "pub6",
    "publisherName": "鉄と薔薇社",
    "releaseDate": "2026-12-15",
    "released": true,
-   "reviewCount": 126,
+   "reviewCount": 127,
    "reviewPct": 71,
    "saleReason": {
     "publisherId": "pub6",
@@ -3613,7 +3654,7 @@
   },
   {
    "basePrice": 698,
-   "chartScore": 89,
+   "chartScore": 86,
    "currentPrice": 168,
    "description": {
     "en": "Plan your strategy and decide victory from afar. Manage your territory, command your legions, and vie with rival powers for dominion in Galactic Senate.",
@@ -3631,7 +3672,7 @@
    "publisherName": "Pixelforge",
    "releaseDate": "2025-11-11",
    "released": true,
-   "reviewCount": 733,
+   "reviewCount": 736,
    "reviewPct": 96,
    "saleReason": {
     "type": "season"
@@ -3649,7 +3690,7 @@
   },
   {
    "basePrice": 488,
-   "chartScore": 69,
+   "chartScore": 71,
    "currentPrice": 158,
    "description": {
     "en": "Diplomacy, trade, and war are all intertwined. Every decision you make will redraw the map of this world.",
@@ -3662,12 +3703,12 @@
    "hue": 169,
    "id": "g034",
    "motif": "banner",
-   "popularity": 39,
+   "popularity": 41,
    "publisherId": "pub15",
    "publisherName": "蜜柑堂",
    "releaseDate": "2025-01-05",
    "released": true,
-   "reviewCount": 500,
+   "reviewCount": 501,
    "reviewPct": 73,
    "saleReason": {
     "type": "season"
@@ -3685,7 +3726,7 @@
   },
   {
    "basePrice": 898,
-   "chartScore": 58,
+   "chartScore": 59,
    "currentPrice": 404,
    "description": {
     "en": "From a single small town to an empire spanning a continent. Deeply simulated economic and military systems, made for commanders who love to think long and hard.",
@@ -3698,12 +3739,12 @@
    "hue": 109,
    "id": "g035",
    "motif": "banner",
-   "popularity": 50,
+   "popularity": 52,
    "publisherId": "pub10",
    "publisherName": "NEON HARBOR",
    "releaseDate": "2025-11-27",
    "released": true,
-   "reviewCount": 759,
+   "reviewCount": 762,
    "reviewPct": 81,
    "saleReason": {
     "publisherId": "pub10",
@@ -3790,7 +3831,7 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 66,
+   "chartScore": 65,
    "currentPrice": 178,
    "description": {
     "en": "Slow down and tend your own little corner of the world. 星屑農園 is a soothing management game you'll find yourself playing late into the night.",
@@ -3808,7 +3849,7 @@
    "publisherName": "蜜柑堂",
    "releaseDate": "2026-02-26",
    "released": true,
-   "reviewCount": 427,
+   "reviewCount": 429,
    "reviewPct": 94,
    "saleReason": {
     "type": "season"
@@ -3859,7 +3900,7 @@
   },
   {
    "basePrice": 349,
-   "chartScore": 110,
+   "chartScore": 108,
    "currentPrice": 174,
    "description": {
     "en": "No enemies, just life. Farm, cook, make friends, and find your own rhythm in this little town.",
@@ -3872,12 +3913,12 @@
    "hue": 283,
    "id": "g040",
    "motif": "house",
-   "popularity": 68,
+   "popularity": 69,
    "publisherId": "pub8",
    "publisherName": "山茶花堂",
    "releaseDate": "2025-06-13",
    "released": true,
-   "reviewCount": 1354,
+   "reviewCount": 1360,
    "reviewPct": 85,
    "saleReason": {
     "type": "season"
@@ -3895,7 +3936,7 @@
   },
   {
    "basePrice": 698,
-   "chartScore": 109,
+   "chartScore": 108,
    "currentPrice": 338,
    "description": {
     "en": "Slow down and tend your own little corner of the world. Orbital Station Manager is a soothing management game you'll find yourself playing late into the night.",
@@ -3908,12 +3949,12 @@
    "hue": 231,
    "id": "g041",
    "motif": "house",
-   "popularity": 53,
+   "popularity": 51,
    "publisherId": "pub14",
    "publisherName": "Vostok Nine",
    "releaseDate": "2025-11-11",
    "released": true,
-   "reviewCount": 754,
+   "reviewCount": 757,
    "reviewPct": 81,
    "saleReason": {
     "type": "season"
@@ -3931,7 +3972,7 @@
   },
   {
    "basePrice": 488,
-   "chartScore": 44,
+   "chartScore": 45,
    "currentPrice": 244,
    "description": {
     "en": "No enemies, just life. Farm, cook, make friends, and find your own rhythm in this little town.",
@@ -3944,12 +3985,12 @@
    "hue": 314,
    "id": "g042",
    "motif": "house",
-   "popularity": 47,
+   "popularity": 45,
    "publisherId": "pub1",
    "publisherName": "株式会社あおぞら工房",
    "releaseDate": "2025-11-15",
    "released": true,
-   "reviewCount": 614,
+   "reviewCount": 615,
    "reviewPct": 96,
    "saleReason": {
     "publisherId": "pub1",
@@ -3968,7 +4009,7 @@
   },
   {
    "basePrice": 998,
-   "chartScore": 94,
+   "chartScore": 97,
    "currentPrice": 399,
    "description": {
     "en": "Build the business of your dreams from scratch. Hire staff, develop new products, expand your reach, and watch the numbers grow little by little.",
@@ -3986,7 +4027,7 @@
    "publisherName": "銀河鉄道ゲームス",
    "releaseDate": "2025-09-15",
    "released": true,
-   "reviewCount": 1737,
+   "reviewCount": 1742,
    "reviewPct": 88,
    "saleReason": {
     "type": "season"
@@ -4038,7 +4079,7 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 106,
+   "chartScore": 109,
    "currentPrice": 318,
    "description": {
     "en": "Build the business of your dreams from scratch. Hire staff, develop new products, expand your reach, and watch the numbers grow little by little.",
@@ -4051,12 +4092,12 @@
    "hue": 173,
    "id": "g045",
    "motif": "house",
-   "popularity": 64,
+   "popularity": 62,
    "publisherId": "pub13",
    "publisherName": "Paper Lantern Games",
    "releaseDate": "2026-12-15",
    "released": true,
-   "reviewCount": 537,
+   "reviewCount": 541,
    "reviewPct": 79,
    "saleReason": {
     "publisherId": "pub13",
@@ -4075,7 +4116,7 @@
   },
   {
    "basePrice": 588,
-   "chartScore": 119,
+   "chartScore": 122,
    "currentPrice": 294,
    "description": {
     "en": "No enemies, just life. Farm, cook, make friends, and find your own rhythm in this little town.",
@@ -4093,7 +4134,7 @@
    "publisherName": "Vostok Nine",
    "releaseDate": "2026-12-07",
    "released": true,
-   "reviewCount": 563,
+   "reviewCount": 567,
    "reviewPct": 92,
    "saleReason": {
     "type": "season"
@@ -4124,12 +4165,12 @@
    "hue": 55,
    "id": "g047",
    "motif": "house",
-   "popularity": 67,
+   "popularity": 69,
    "publisherId": "pub11",
    "publisherName": "Atelier Fable",
    "releaseDate": "2026-03-26",
    "released": true,
-   "reviewCount": 784,
+   "reviewCount": 788,
    "reviewPct": 82,
    "saleReason": {
     "type": "season"
@@ -4213,7 +4254,7 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 18,
+   "chartScore": 16,
    "currentPrice": 258,
    "description": {
     "en": "Explore, talk, and piece together the truth. Your choices will decide where this journey ends.",
@@ -4231,7 +4272,7 @@
    "publisherName": "山茶花堂",
    "releaseDate": "2026-04-07",
    "released": true,
-   "reviewCount": 342,
+   "reviewCount": 343,
    "reviewPct": 98,
    "saleReason": {
     "type": "season"
@@ -4249,7 +4290,7 @@
   },
   {
    "basePrice": 698,
-   "chartScore": 45,
+   "chartScore": 41,
    "currentPrice": 338,
    "description": {
     "en": "Hand-drawn scenery, a moving soundtrack, and a story of farewells and reunions. Perfect for a quiet evening.",
@@ -4262,12 +4303,12 @@
    "hue": 262,
    "id": "g051",
    "motif": "mountain",
-   "popularity": 24,
+   "popularity": 23,
    "publisherId": "pub0",
    "publisherName": "Northlight Works",
    "releaseDate": "2026-02-26",
    "released": true,
-   "reviewCount": 207,
+   "reviewCount": 208,
    "reviewPct": 90,
    "saleReason": {
     "publisherId": "pub0",
@@ -4320,7 +4361,7 @@
   },
   {
    "basePrice": 488,
-   "chartScore": 78,
+   "chartScore": 77,
    "currentPrice": 218,
    "description": {
     "en": "A letter from an unknown sender, a forgotten past. The Vanishing of Professor Wren takes you into a small town full of secrets.",
@@ -4333,12 +4374,12 @@
    "hue": 150,
    "id": "g053",
    "motif": "mountain",
-   "popularity": 58,
+   "popularity": 60,
    "publisherId": "pub5",
    "publisherName": "Studio Brume",
    "releaseDate": "2025-11-06",
    "released": true,
-   "reviewCount": 955,
+   "reviewCount": 958,
    "reviewPct": 71,
    "saleReason": {
     "type": "season"
@@ -4355,7 +4396,7 @@
   },
   {
    "basePrice": 249,
-   "chartScore": 94,
+   "chartScore": 93,
    "currentPrice": 28,
    "description": {
     "en": "Explore, talk, and piece together the truth. Your choices will decide where this journey ends.",
@@ -4368,12 +4409,12 @@
    "hue": 44,
    "id": "g054",
    "motif": "mountain",
-   "popularity": 41,
+   "popularity": 40,
    "publisherId": "pub15",
    "publisherName": "蜜柑堂",
    "releaseDate": "2025-07-02",
    "released": true,
-   "reviewCount": 676,
+   "reviewCount": 678,
    "reviewPct": 89,
    "saleReason": {
     "type": "season"
@@ -4391,7 +4432,7 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 111,
+   "chartScore": 108,
    "currentPrice": 199,
    "description": {
     "en": "A letter from an unknown sender, a forgotten past. Beneath a Paper Moon takes you into a small town full of secrets.",
@@ -4404,12 +4445,12 @@
    "hue": 271,
    "id": "g055",
    "motif": "mountain",
-   "popularity": 55,
+   "popularity": 53,
    "publisherId": "pub13",
    "publisherName": "Paper Lantern Games",
    "releaseDate": "2025-01-28",
    "released": true,
-   "reviewCount": 878,
+   "reviewCount": 881,
    "reviewPct": 95,
    "saleReason": {
     "publisherId": "pub13",
@@ -4461,7 +4502,7 @@
   },
   {
    "basePrice": 488,
-   "chartScore": 65,
+   "chartScore": 70,
    "currentPrice": 68,
    "description": {
     "en": "A letter of unknown origin, a past long forgotten. The Lighthouse Keeper's Daughter leads you into a small town full of secrets.",
@@ -4474,12 +4515,12 @@
    "hue": 315,
    "id": "g057",
    "motif": "mountain",
-   "popularity": 44,
+   "popularity": 46,
    "publisherId": "pub5",
    "publisherName": "Studio Brume",
    "releaseDate": "2025-06-07",
    "released": true,
-   "reviewCount": 629,
+   "reviewCount": 630,
    "reviewPct": 81,
    "saleReason": {
     "type": "season"
@@ -4497,14 +4538,14 @@
   },
   {
    "basePrice": 698,
-   "chartScore": 139,
-   "currentPrice": 383,
+   "chartScore": 135,
+   "currentPrice": 278,
    "description": {
     "en": "Hand-drawn landscapes, a moving score, and a story of farewell and reunion. Perfect for a quiet evening.",
     "ja": "手描きの風景、心に響く音楽、そして別れと再会の物語。静かな夜にぴったりの一作。",
     "zh": "手繪的風景、動人的配樂，以及一個關於告別與重逢的故事。適合一個安靜的夜晚。"
    },
-   "discountPct": 45,
+   "discountPct": 60,
    "dlcCount": 1,
    "genre": "adventure",
    "hue": 105,
@@ -4515,10 +4556,10 @@
    "publisherName": "山茶花堂",
    "releaseDate": "2026-10-24",
    "released": true,
-   "reviewCount": 729,
+   "reviewCount": 733,
    "reviewPct": 73,
    "saleReason": {
-    "type": "season"
+    "type": "weekend"
    },
    "sequelOf": null,
    "seriesId": null,
@@ -4533,7 +4574,7 @@
   },
   {
    "basePrice": 0,
-   "chartScore": 118,
+   "chartScore": 116,
    "currentPrice": 0,
    "description": {
     "en": "A letter of unknown origin, a past long forgotten. Paper Plane Post leads you into a small town full of secrets.",
@@ -4546,12 +4587,12 @@
    "hue": 2,
    "id": "g059",
    "motif": "mountain",
-   "popularity": 72,
+   "popularity": 70,
    "publisherId": "pub13",
    "publisherName": "Paper Lantern Games",
    "releaseDate": "2026-12-20",
    "released": true,
-   "reviewCount": 559,
+   "reviewCount": 565,
    "reviewPct": 66,
    "saleReason": null,
    "sequelOf": null,
@@ -4599,7 +4640,7 @@
   },
   {
    "basePrice": 1498,
-   "chartScore": 74,
+   "chartScore": 79,
    "currentPrice": 674,
    "description": {
     "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
@@ -4612,12 +4653,12 @@
    "hue": 96,
    "id": "g061",
    "motif": "target",
-   "popularity": 31,
+   "popularity": 30,
    "publisherId": "pub10",
    "publisherName": "NEON HARBOR",
    "releaseDate": "2025-09-29",
    "released": true,
-   "reviewCount": 391,
+   "reviewCount": 393,
    "reviewPct": 81,
    "saleReason": {
     "type": "season"
@@ -4635,7 +4676,7 @@
   },
   {
    "basePrice": 898,
-   "chartScore": 114,
+   "chartScore": 117,
    "currentPrice": 539,
    "description": {
     "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
@@ -4648,12 +4689,12 @@
    "hue": 24,
    "id": "g062",
    "motif": "target",
-   "popularity": 58,
+   "popularity": 56,
    "publisherId": "pub6",
    "publisherName": "鉄と薔薇社",
    "releaseDate": "2026-11-26",
    "released": true,
-   "reviewCount": 505,
+   "reviewCount": 509,
    "reviewPct": 82,
    "saleReason": {
     "publisherId": "pub6",
@@ -4672,7 +4713,7 @@
   },
   {
    "basePrice": 1198,
-   "chartScore": 46,
+   "chartScore": 44,
    "currentPrice": 479,
    "description": {
     "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
@@ -4690,7 +4731,7 @@
    "publisherName": "Velvet Circuit",
    "releaseDate": "2026-07-31",
    "released": true,
-   "reviewCount": 236,
+   "reviewCount": 239,
    "reviewPct": 72,
    "saleReason": {
     "type": "season"
@@ -4742,7 +4783,7 @@
   },
   {
    "basePrice": 0,
-   "chartScore": 97,
+   "chartScore": 99,
    "currentPrice": 0,
    "description": {
     "en": "The battlefield of the future knows no mercy. Precise aim and team coordination decide who makes it out alive.",
@@ -4755,12 +4796,12 @@
    "hue": 211,
    "id": "g065",
    "motif": "target",
-   "popularity": 81,
+   "popularity": 82,
    "publisherId": "pub12",
    "publisherName": "黒曜石ソフトウェア",
    "releaseDate": "2026-01-28",
    "released": true,
-   "reviewCount": 1622,
+   "reviewCount": 1625,
    "reviewPct": 81,
    "saleReason": null,
    "sequelOf": null,
@@ -4809,7 +4850,7 @@
   },
   {
    "basePrice": 898,
-   "chartScore": 73,
+   "chartScore": 74,
    "currentPrice": 538,
    "description": {
     "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
@@ -4822,12 +4863,12 @@
    "hue": 18,
    "id": "g067",
    "motif": "target",
-   "popularity": 45,
+   "popularity": 43,
    "publisherId": "pub7",
    "publisherName": "Velvet Circuit",
    "releaseDate": "2026-11-28",
    "released": true,
-   "reviewCount": 223,
+   "reviewCount": 224,
    "reviewPct": 66,
    "saleReason": {
     "publisherId": "pub7",
@@ -4846,7 +4887,7 @@
   },
   {
    "basePrice": 798,
-   "chartScore": 100,
+   "chartScore": 101,
    "currentPrice": 399,
    "description": {
     "en": "Survive between neon and gun smoke. Team up, gear up, and break through—every match is a new tactical test.",
@@ -4859,12 +4900,12 @@
    "hue": 122,
    "id": "g068",
    "motif": "target",
-   "popularity": 49,
+   "popularity": 48,
    "publisherId": "pub14",
    "publisherName": "Vostok Nine",
    "releaseDate": "2025-03-25",
    "released": true,
-   "reviewCount": 963,
+   "reviewCount": 964,
    "reviewPct": 72,
    "saleReason": {
     "type": "season"
@@ -4915,28 +4956,28 @@
   },
   {
    "basePrice": 299,
-   "chartScore": 49,
-   "currentPrice": 44,
+   "chartScore": 47,
+   "currentPrice": 120,
    "description": {
     "en": "A symphony of color, shape, and sound. Perfect for a spare moment—and just as perfect for clearing in one sitting.",
     "ja": "色彩と形と音のシンフォニー。ちょっとした空き時間にも、一気にクリアするのにもぴったり。",
     "zh": "色彩、形狀與聲音的交響。適合碎片時間，也適合一口氣通關。"
    },
-   "discountPct": 85,
+   "discountPct": 60,
    "dlcCount": 0,
    "genre": "puzzle",
    "hue": 187,
    "id": "g070",
    "motif": "prism",
-   "popularity": 29,
+   "popularity": 27,
    "publisherId": "pub2",
    "publisherName": "Pixelforge",
    "releaseDate": "2025-07-10",
    "released": true,
-   "reviewCount": 241,
+   "reviewCount": 243,
    "reviewPct": 70,
    "saleReason": {
-    "type": "daily"
+    "type": "season"
    },
    "sequelOf": null,
    "seriesId": null,
@@ -4985,7 +5026,7 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 80,
+   "chartScore": 77,
    "currentPrice": 199,
    "description": {
     "en": "A symphony of color, shape, and sound. Perfect for a spare moment—and just as perfect for clearing in one sitting.",
@@ -4998,12 +5039,12 @@
    "hue": 194,
    "id": "g072",
    "motif": "prism",
-   "popularity": 64,
+   "popularity": 66,
    "publisherId": "pub5",
    "publisherName": "Studio Brume",
    "releaseDate": "2026-07-26",
    "released": true,
-   "reviewCount": 722,
+   "reviewCount": 725,
    "reviewPct": 87,
    "saleReason": {
     "publisherId": "pub5",
@@ -5056,7 +5097,7 @@
   },
   {
    "basePrice": 0,
-   "chartScore": 88,
+   "chartScore": 83,
    "currentPrice": 0,
    "description": {
     "en": "Simple rules, endless possibilities. Quantum Chess Club challenges your logic and imagination with elegant puzzle design.",
@@ -5069,12 +5110,12 @@
    "hue": 238,
    "id": "g074",
    "motif": "prism",
-   "popularity": 47,
+   "popularity": 46,
    "publisherId": "pub2",
    "publisherName": "Pixelforge",
    "releaseDate": "2026-11-26",
    "released": true,
-   "reviewCount": 254,
+   "reviewCount": 256,
    "reviewPct": 71,
    "saleReason": null,
    "sequelOf": null,
@@ -5089,7 +5130,7 @@
   },
   {
    "basePrice": 199,
-   "chartScore": 49,
+   "chartScore": 48,
    "currentPrice": 68,
    "description": {
     "en": "Every stage is a small epiphany. No time pressure—just the satisfaction of solving each puzzle.",
@@ -5102,12 +5143,12 @@
    "hue": 173,
    "id": "g075",
    "motif": "prism",
-   "popularity": 33,
+   "popularity": 32,
    "publisherId": "pub15",
    "publisherName": "蜜柑堂",
    "releaseDate": "2025-01-16",
    "released": true,
-   "reviewCount": 308,
+   "reviewCount": 310,
    "reviewPct": 73,
    "saleReason": {
     "type": "season"
@@ -5125,28 +5166,28 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 136,
-   "currentPrice": 159,
+   "chartScore": 139,
+   "currentPrice": 98,
    "description": {
     "en": "Every stage is a small epiphany. No time pressure—just the satisfaction of solving each puzzle.",
     "ja": "どのステージも、小さなひらめきの連続。時間制限はなし。謎が解けたときの満足感だけが残る。",
     "zh": "每一關都是一個小小的頓悟。沒有時間壓力，只有解開謎題時的滿足感。"
    },
-   "discountPct": 60,
+   "discountPct": 75,
    "dlcCount": 2,
    "genre": "puzzle",
    "hue": 213,
    "id": "g076",
    "motif": "prism",
-   "popularity": 68,
+   "popularity": 69,
    "publisherId": "pub11",
    "publisherName": "Atelier Fable",
    "releaseDate": "2026-09-19",
    "released": true,
-   "reviewCount": 673,
+   "reviewCount": 678,
    "reviewPct": 69,
    "saleReason": {
-    "type": "season"
+    "type": "weekend"
    },
    "sequelOf": null,
    "seriesId": null,
@@ -5228,7 +5269,7 @@
   },
   {
    "basePrice": 698,
-   "chartScore": 74,
+   "chartScore": 80,
    "currentPrice": 279,
    "description": {
     "en": "Engines roar, neon blurs past. 峠のドリフト王 puts you head-to-head with rivals on midnight streets.",
@@ -5241,12 +5282,12 @@
    "hue": 338,
    "id": "g079",
    "motif": "road",
-   "popularity": 62,
+   "popularity": 64,
    "publisherId": "pub3",
    "publisherName": "銀河鉄道ゲームス",
    "releaseDate": "2026-07-08",
    "released": true,
-   "reviewCount": 675,
+   "reviewCount": 679,
    "reviewPct": 90,
    "saleReason": {
     "publisherId": "pub3",
@@ -5299,7 +5340,7 @@
   },
   {
    "basePrice": 588,
-   "chartScore": 116,
+   "chartScore": 115,
    "currentPrice": 208,
    "description": {
     "en": "Engines roar, neon blurs past. 雪原ラリー選手権 puts you head-to-head with rivals on midnight streets.",
@@ -5312,12 +5353,12 @@
    "hue": 219,
    "id": "g081",
    "motif": "road",
-   "popularity": 56,
+   "popularity": 58,
    "publisherId": "pub0",
    "publisherName": "Northlight Works",
    "releaseDate": "2026-10-08",
    "released": true,
-   "reviewCount": 415,
+   "reviewCount": 418,
    "reviewPct": 87,
    "saleReason": {
     "type": "season"
@@ -5335,7 +5376,7 @@
   },
   {
    "basePrice": 798,
-   "chartScore": 112,
+   "chartScore": 116,
    "currentPrice": 268,
    "description": {
     "en": "Engines roar, neon blurs past. Neon Drift: Osaka Nights puts you head-to-head with rivals on midnight streets.",
@@ -5348,12 +5389,12 @@
    "hue": 85,
    "id": "g082",
    "motif": "road",
-   "popularity": 63,
+   "popularity": 62,
    "publisherId": "pub10",
    "publisherName": "NEON HARBOR",
    "releaseDate": "2026-06-10",
    "released": true,
-   "reviewCount": 648,
+   "reviewCount": 652,
    "reviewPct": 74,
    "saleReason": {
     "type": "season"
@@ -5371,7 +5412,7 @@
   },
   {
    "basePrice": 488,
-   "chartScore": 56,
+   "chartScore": 61,
    "currentPrice": 195,
    "description": {
     "en": "Engines roar, neon blurs past. 蒸気機関車レース puts you head-to-head with rivals on midnight streets.",
@@ -5389,7 +5430,7 @@
    "publisherName": "銀河鉄道ゲームス",
    "releaseDate": "2026-10-05",
    "released": true,
-   "reviewCount": 274,
+   "reviewCount": 275,
    "reviewPct": 90,
    "saleReason": {
     "type": "season"
@@ -5407,7 +5448,7 @@
   },
   {
    "basePrice": 588,
-   "chartScore": 65,
+   "chartScore": 64,
    "currentPrice": 294,
    "description": {
     "en": "Flickering corridors, whispers just at the edge of hearing. What happened here—and why are you here?",
@@ -5420,12 +5461,12 @@
    "hue": 234,
    "id": "g084",
    "motif": "moon",
-   "popularity": 53,
+   "popularity": 54,
    "publisherId": "pub5",
    "publisherName": "Studio Brume",
    "releaseDate": "2026-08-31",
    "released": true,
-   "reviewCount": 369,
+   "reviewCount": 373,
    "reviewPct": 72,
    "saleReason": {
     "publisherId": "pub5",
@@ -5478,7 +5519,7 @@
   },
   {
    "basePrice": 698,
-   "chartScore": 117,
+   "chartScore": 114,
    "currentPrice": 314,
    "description": {
     "en": "Resources are scarce; fear is endless. Feel your way toward the truth in the darkness—or become part of it.",
@@ -5491,12 +5532,12 @@
    "hue": 174,
    "id": "g086",
    "motif": "moon",
-   "popularity": 67,
+   "popularity": 68,
    "publisherId": "pub14",
    "publisherName": "Vostok Nine",
    "releaseDate": "2026-07-11",
    "released": true,
-   "reviewCount": 786,
+   "reviewCount": 788,
    "reviewPct": 80,
    "saleReason": {
     "type": "season"
@@ -5548,7 +5589,7 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 30,
+   "chartScore": 32,
    "currentPrice": 148,
    "description": {
     "en": "Don't look back. Whispers in the Static tests the limits of your courage with an oppressive atmosphere and a story that grows more terrifying the more you think about it.",
@@ -5561,12 +5602,12 @@
    "hue": 278,
    "id": "g088",
    "motif": "moon",
-   "popularity": 22,
+   "popularity": 24,
    "publisherId": "pub5",
    "publisherName": "Studio Brume",
    "releaseDate": "2026-03-27",
    "released": true,
-   "reviewCount": 135,
+   "reviewCount": 137,
    "reviewPct": 76,
    "saleReason": {
     "type": "season"
@@ -5602,7 +5643,7 @@
    "publisherName": "Vostok Nine",
    "releaseDate": "2026-07-03",
    "released": true,
-   "reviewCount": 437,
+   "reviewCount": 439,
    "reviewPct": 75,
    "saleReason": {
     "type": "season"
@@ -5620,28 +5661,28 @@
   },
   {
    "basePrice": 488,
-   "chartScore": 75,
-   "currentPrice": 122,
+   "chartScore": 74,
+   "currentPrice": 244,
    "description": {
     "en": "A perfect balance of luck and strategy. Draw cards, roll dice, and make your choices as you descend, step by step, into the abyss.",
     "ja": "運と戦略の完璧なバランス。カードを引き、ダイスを振り、選択を重ねながら、深淵へ一歩ずつ降りていこう。",
     "zh": "運氣與策略的完美平衡。抽牌、擲骰、抉擇，在深淵中一步步向下。"
    },
-   "discountPct": 75,
+   "discountPct": 50,
    "dlcCount": 0,
    "genre": "roguelike",
    "hue": 79,
    "id": "g090",
    "motif": "dice",
-   "popularity": 43,
+   "popularity": 45,
    "publisherId": "pub4",
    "publisherName": "Hollow Crown Interactive",
    "releaseDate": "2026-03-08",
    "released": true,
-   "reviewCount": 408,
+   "reviewCount": 411,
    "reviewPct": 77,
    "saleReason": {
-    "type": "daily"
+    "type": "season"
    },
    "sequelOf": null,
    "seriesId": null,
@@ -5656,7 +5697,7 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 54,
+   "chartScore": 60,
    "currentPrice": 138,
    "description": {
     "en": "No two runs are ever the same. Unlock new characters and relics, and take on ever-deeper dungeons.",
@@ -5669,12 +5710,12 @@
    "hue": 270,
    "id": "g091",
    "motif": "dice",
-   "popularity": 33,
+   "popularity": 34,
    "publisherId": "pub15",
    "publisherName": "蜜柑堂",
    "releaseDate": "2026-02-22",
    "released": true,
-   "reviewCount": 216,
+   "reviewCount": 217,
    "reviewPct": 85,
    "saleReason": {
     "type": "season"
@@ -5726,7 +5767,7 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 94,
+   "chartScore": 99,
    "currentPrice": 179,
    "description": {
     "en": "Every death is a new beginning. Procedurally generated dungeons and countless build styles make カードバトラー・クロニクル impossible to put down, run after run.",
@@ -5739,12 +5780,12 @@
    "hue": 32,
    "id": "g093",
    "motif": "dice",
-   "popularity": 52,
+   "popularity": 53,
    "publisherId": "pub2",
    "publisherName": "Pixelforge",
    "releaseDate": "2026-11-29",
    "released": true,
-   "reviewCount": 372,
+   "reviewCount": 374,
    "reviewPct": 86,
    "saleReason": {
     "type": "season"
@@ -5762,7 +5803,7 @@
   },
   {
    "basePrice": 349,
-   "chartScore": 83,
+   "chartScore": 88,
    "currentPrice": 174,
    "description": {
     "en": "No two runs are ever the same. Unlock new characters and relics, and take on ever-deeper dungeons.",
@@ -5775,12 +5816,12 @@
    "hue": 206,
    "id": "g094",
    "motif": "dice",
-   "popularity": 47,
+   "popularity": 45,
    "publisherId": "pub11",
    "publisherName": "Atelier Fable",
    "releaseDate": "2026-12-15",
    "released": true,
-   "reviewCount": 301,
+   "reviewCount": 304,
    "reviewPct": 66,
    "saleReason": {
     "publisherId": "pub11",
@@ -5817,7 +5858,7 @@
    "publisherName": "Paper Lantern Games",
    "releaseDate": "2026-03-27",
    "released": true,
-   "reviewCount": 671,
+   "reviewCount": 672,
    "reviewPct": 73,
    "saleReason": {
     "type": "season"
@@ -5903,7 +5944,7 @@
   },
   {
    "basePrice": 488,
-   "chartScore": 91,
+   "chartScore": 92,
    "currentPrice": 342,
    "description": {
     "en": "A blizzard has sealed off the mountain town, and one last sack of undelivered letters remains at the post office. On Christmas Eve night, go door to door delivering each letter into its recipient's hands—every one holds something left unsaid.",
@@ -5916,12 +5957,12 @@
    "hue": 212,
    "id": "g098",
    "motif": "mountain",
-   "popularity": 66,
+   "popularity": 64,
    "publisherId": "pub5",
    "publisherName": "Studio Brume",
    "releaseDate": "2026-12-24",
    "released": true,
-   "reviewCount": 334,
+   "reviewCount": 336,
    "reviewPct": 93,
    "saleReason": {
     "publisherId": "pub5",
@@ -5940,7 +5981,7 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 114,
+   "chartScore": 116,
    "currentPrice": 318,
    "description": {
     "en": "Run a tiny bakery on a snowy shopping street at night. Knead, proof, and bake, leaving a light on—and a piping-hot Christmas loaf—for those still on their way home.",
@@ -5953,12 +5994,12 @@
    "hue": 32,
    "id": "g099",
    "motif": "house",
-   "popularity": 57,
+   "popularity": 59,
    "publisherId": "pub15",
    "publisherName": "蜜柑堂",
    "releaseDate": "2026-12-24",
    "released": true,
-   "reviewCount": 275,
+   "reviewCount": 280,
    "reviewPct": 91,
    "saleReason": {
     "type": "season"
@@ -5976,7 +6017,7 @@
   },
   {
    "basePrice": 588,
-   "chartScore": 113,
+   "chartScore": 116,
    "currentPrice": 441,
    "description": {
     "en": "Race your sleigh across snowy tracks beneath a starry sky! Drift, jump, and gather starlight, and cross the finish line before the midnight bells toll. Supports up to four players.",
@@ -5989,12 +6030,12 @@
    "hue": 350,
    "id": "g100",
    "motif": "road",
-   "popularity": 64,
+   "popularity": 63,
    "publisherId": "pub7",
    "publisherName": "Velvet Circuit",
    "releaseDate": "2026-12-24",
    "released": true,
-   "reviewCount": 386,
+   "reviewCount": 390,
    "reviewPct": 84,
    "saleReason": {
     "publisherId": "pub7",
@@ -6047,7 +6088,7 @@
   },
   {
    "basePrice": 498,
-   "chartScore": 83,
+   "chartScore": 86,
    "currentPrice": 323,
    "description": {
     "en": "On Christmas night, the lighthouse light goes out in a blizzard. As its final keeper, climb ninety-nine steps before dawn to relight the beacon that guides ships home—behind every window along the way lives a piece of the town's past.",
@@ -6060,12 +6101,12 @@
    "hue": 42,
    "id": "g102",
    "motif": "moon",
-   "popularity": 58,
+   "popularity": 60,
    "publisherId": "pub8",
    "publisherName": "山茶花堂",
    "releaseDate": "2026-12-25",
    "released": true,
-   "reviewCount": 248,
+   "reviewCount": 251,
    "reviewPct": 90,
    "saleReason": {
     "type": "season"
@@ -6083,7 +6124,7 @@
   },
   {
    "basePrice": 398,
-   "chartScore": 94,
+   "chartScore": 90,
    "currentPrice": 238,
    "description": {
     "en": "The Sugarplum King has locked away every Christmas present in the kingdom deep inside a dungeon. Venture through gingerbread corridors and peppermint traps, and reclaim the gifts one by one from a turn-based army of desserts—buying it and keeping it at home is its own kind of guardianship, too.",
@@ -6096,12 +6137,12 @@
    "hue": 285,
    "id": "g103",
    "motif": "dice",
-   "popularity": 60,
+   "popularity": 61,
    "publisherId": "pub2",
    "publisherName": "Pixelforge",
    "releaseDate": "2026-12-25",
    "released": true,
-   "reviewCount": 291,
+   "reviewCount": 294,
    "reviewPct": 85,
    "saleReason": {
     "type": "season"
@@ -6154,27 +6195,27 @@
   {
    "basePrice": 698,
    "chartScore": 101,
-   "currentPrice": 558,
+   "currentPrice": 454,
    "description": {
     "en": "A library room that opens only at midnight, where the library card bears your name—in handwriting that isn't yours. Before the closing bell rings, gather the scattered 'lost chapters' from shelves on every floor—some books, once borrowed, can never be returned.",
     "ja": "真夜中0時にだけ開く図書室。貸出カードにはあなたの名前が書かれているが、それはあなたの字ではない。閉館の鐘が鳴る前に、各階の書棚に散らばった「失われた章」を一ページずつ集めよう。一度借りたら、二度と返せない本もある。",
     "zh": "只在午夜零時開門的圖書室，借書證上寫著你的名字，卻不是你的筆跡。在打烊的鐘聲響起前，把散落各層書架的「遺失章節」一頁頁找齊——有些書一旦借出，就再也還不回來了。"
    },
-   "discountPct": 20,
+   "discountPct": 35,
    "dlcCount": 1,
    "genre": "horror",
    "hue": 262,
    "id": "g105",
    "motif": "moon",
-   "popularity": 54,
+   "popularity": 55,
    "publisherId": "pub12",
    "publisherName": "黒曜石ソフトウェア",
    "releaseDate": "2026-12-26",
    "released": true,
-   "reviewCount": 179,
+   "reviewCount": 181,
    "reviewPct": 87,
    "saleReason": {
-    "type": "launch"
+    "type": "season"
    },
    "sequelOf": null,
    "seriesId": null,
@@ -6190,27 +6231,27 @@
   {
    "basePrice": 398,
    "chartScore": 87,
-   "currentPrice": 338,
+   "currentPrice": 278,
    "description": {
     "en": "On the frozen river, the annual lantern festival lasts just seven nights. Set up stalls, mix hot drinks, and write a wish on every river lantern to light up the town's winter before the ice melts—long after the festival ends, the lanterns in your library will keep on glowing.",
     "ja": "凍った川の上で開かれる年に一度の灯籠祭りは、わずか七夜だけ。屋台を並べ、温かい飲み物を用意し、川灯籠の一つひとつに願いを書いて、氷が溶ける前に町の冬を照らそう。祭りが終わった後も、ライブラリの灯籠は光り続ける。",
     "zh": "結冰的河面上，一年一度的燈會只辦七個晚上。佈置攤位、調配熱飲、為每一盞河燈寫下願望，在冰層融化之前把小鎮的冬天點亮——燈會結束後，收藏庫裡的燈還會繼續亮著。"
    },
-   "discountPct": 15,
+   "discountPct": 30,
    "dlcCount": 1,
    "genre": "sim",
    "hue": 18,
    "id": "g106",
    "motif": "banner",
-   "popularity": 56,
+   "popularity": 58,
    "publisherId": "pub13",
    "publisherName": "Paper Lantern Games",
    "releaseDate": "2026-12-26",
    "released": true,
-   "reviewCount": 187,
+   "reviewCount": 191,
    "reviewPct": 91,
    "saleReason": {
-    "type": "launch"
+    "type": "season"
    },
    "sequelOf": null,
    "seriesId": null,
@@ -6225,7 +6266,7 @@
   },
   {
    "basePrice": 498,
-   "chartScore": 93,
+   "chartScore": 91,
    "currentPrice": 398,
    "description": {
     "en": "In a glass greenhouse lives a swarm of bees with translucent, light-filled wings; each time they gather nectar, they leave a small memory that belongs to no one on a petal. With only seven days left in the year-end flower season, guide the swarm to the right flowers and piece together who this garden truly belongs to.",
@@ -6238,12 +6279,12 @@
    "hue": 140,
    "id": "g107",
    "motif": "prism",
-   "popularity": 57,
+   "popularity": 56,
    "publisherId": "pub11",
    "publisherName": "Atelier Fable",
    "releaseDate": "2026-12-27",
    "released": true,
-   "reviewCount": 169,
+   "reviewCount": 173,
    "reviewPct": 90,
    "saleReason": {
     "type": "launch"
@@ -6261,7 +6302,7 @@
   },
   {
    "basePrice": 898,
-   "chartScore": 95,
+   "chartScore": 91,
    "currentPrice": 763,
    "description": {
     "en": "The succession duels of the Order of the Rosy Cross are held on the night before New Year's Eve, where roses and rust bloom together at the tip of every blade. Fight through one-on-one duels to climb to the order's pinnacle—win each bout, and another unfading rose joins your library.",
@@ -6274,12 +6315,12 @@
    "hue": 350,
    "id": "g108",
    "motif": "blade",
-   "popularity": 62,
+   "popularity": 60,
    "publisherId": "pub6",
    "publisherName": "鉄と薔薇社",
    "releaseDate": "2026-12-27",
    "released": true,
-   "reviewCount": 173,
+   "reviewCount": 177,
    "reviewPct": 87,
    "saleReason": {
     "type": "launch"
@@ -6315,7 +6356,7 @@
    "publisherName": "NEON HARBOR",
    "releaseDate": "2026-12-28",
    "released": true,
-   "reviewCount": 119,
+   "reviewCount": 121,
    "reviewPct": 88,
    "saleReason": {
     "type": "launch"
@@ -6333,7 +6374,7 @@
   },
   {
    "basePrice": 498,
-   "chartScore": 93,
+   "chartScore": 90,
    "currentPrice": 423,
    "description": {
     "en": "The post office in Fuyuzora Town is busy only one week a year, at year's end. This year, one New Year's card has no recipient and no sender, yet appears on the sorting table right on time every day. Before the New Year's Eve bells toll, decide whose hands it should finally reach.",
@@ -6346,12 +6387,12 @@
    "hue": 205,
    "id": "g110",
    "motif": "house",
-   "popularity": 55,
+   "popularity": 53,
    "publisherId": "pub1",
    "publisherName": "株式会社あおぞら工房",
    "releaseDate": "2026-12-28",
    "released": true,
-   "reviewCount": 98,
+   "reviewCount": 101,
    "reviewPct": 91,
    "saleReason": {
     "type": "launch"
@@ -6369,7 +6410,7 @@
   },
   {
    "basePrice": 588,
-   "chartScore": 99,
+   "chartScore": 98,
    "currentPrice": 468,
    "description": {
     "en": "Start with a single fried-chicken stall and light up the whole night market, one lantern at a time. Arrange stalls, invent signature snacks, and handle sudden queues and afternoon thunderstorms so every weekend night stays packed with regulars.",
@@ -6382,12 +6423,12 @@
    "hue": 32,
    "id": "g111",
    "motif": "house",
-   "popularity": 60,
+   "popularity": 62,
    "publisherId": "pub16",
    "publisherName": "青禾互動",
    "releaseDate": "2026-12-29",
    "released": true,
-   "reviewCount": 151,
+   "reviewCount": 155,
    "reviewPct": 92,
    "saleReason": {
     "type": "launch"
@@ -6405,7 +6446,7 @@
   },
   {
    "basePrice": 498,
-   "chartScore": 91,
+   "chartScore": 93,
    "currentPrice": 423,
    "description": {
     "en": "In a seaside town where the monsoon is turning, fly paper kites filled with residents' unspoken wishes. Follow the wind to untangle knots and misunderstandings, so every unsent letter finds a place to land.",
@@ -6418,12 +6459,12 @@
    "hue": 168,
    "id": "g112",
    "motif": "prism",
-   "popularity": 55,
+   "popularity": 56,
    "publisherId": "pub16",
    "publisherName": "青禾互動",
    "releaseDate": "2026-12-29",
    "released": true,
-   "reviewCount": 132,
+   "reviewCount": 136,
    "reviewPct": 94,
    "saleReason": {
     "type": "launch"
@@ -6441,7 +6482,7 @@
   },
   {
    "basePrice": 698,
-   "chartScore": 100,
+   "chartScore": 97,
    "currentPrice": 558,
    "description": {
     "en": "On a galactic line where the comet train stops only once a year, timetable every service across the nebulae. Assign platforms, calm passengers, and bring delayed starlight into the terminus on time.",
@@ -6454,12 +6495,12 @@
    "hue": 222,
    "id": "g113",
    "motif": "road",
-   "popularity": 61,
+   "popularity": 62,
    "publisherId": "pub3",
    "publisherName": "銀河鉄道ゲームス",
    "releaseDate": "2026-12-30",
    "released": true,
-   "reviewCount": 120,
+   "reviewCount": 121,
    "reviewPct": 92,
    "saleReason": {
     "type": "launch"
@@ -6477,7 +6518,7 @@
   },
   {
    "basePrice": 598,
-   "chartScore": 95,
+   "chartScore": 91,
    "currentPrice": 508,
    "description": {
     "en": "In an archipelago where fog rewrites the coastline, redraw maps that change shape every morning. Follow lighthouse beams and gull cries to recover villages hidden by the mist.",
@@ -6495,7 +6536,7 @@
    "publisherName": "Studio Brume",
    "releaseDate": "2026-12-30",
    "released": true,
-   "reviewCount": 101,
+   "reviewCount": 103,
    "reviewPct": 94,
    "saleReason": {
     "type": "launch"
@@ -6513,7 +6554,7 @@
   },
   {
    "basePrice": 698,
-   "chartScore": 97,
+   "chartScore": 93,
    "currentPrice": 558,
    "description": {
     "en": "On New Year's Eve, the ninth bell tower tolls a thirteenth time that nobody rang. Climb the frozen stairs, relight each landing, and decide which memory the final chime is asking you to leave behind.",
@@ -6531,7 +6572,7 @@
    "publisherName": "Vostok Nine",
    "releaseDate": "2026-12-31",
    "released": true,
-   "reviewCount": 84,
+   "reviewCount": 89,
    "reviewPct": 91,
    "saleReason": {
     "type": "launch"
@@ -6549,7 +6590,7 @@
   },
   {
    "basePrice": 498,
-   "chartScore": 91,
+   "chartScore": 86,
    "currentPrice": 423,
    "description": {
     "en": "Keep the year-end vigil for a whole lane of neighbours: simmer the reunion dinner, fold red envelopes, hang spring couplets, and keep every lamp lit until the countdown fireworks.",
@@ -6557,17 +6598,17 @@
     "zh": "替整條巷子的鄰居守歲：燉好年夜飯、摺好紅包、貼上春聯，讓每一盞燈都亮著，直到倒數的煙火升起。"
    },
    "discountPct": 15,
-   "dlcCount": 1,
+   "dlcCount": 2,
    "genre": "sim",
    "hue": 18,
    "id": "g116",
    "motif": "house",
-   "popularity": 60,
+   "popularity": 62,
    "publisherId": "pub16",
    "publisherName": "青禾互動",
    "releaseDate": "2026-12-31",
    "released": true,
-   "reviewCount": 94,
+   "reviewCount": 99,
    "reviewPct": 95,
    "saleReason": {
     "type": "launch"
@@ -6585,7 +6626,7 @@
   },
   {
    "basePrice": 598,
-   "chartScore": 94,
+   "chartScore": 95,
    "currentPrice": 478,
    "description": {
     "en": "On the first morning of the year, the archive of dawns opens for one day only. Catalogue a century of first lights, solve the index puzzles left by past archivists, and decide which sunrise the city will remember.",
@@ -6598,12 +6639,12 @@
    "hue": 45,
    "id": "g117",
    "motif": "prism",
-   "popularity": 61,
+   "popularity": 63,
    "publisherId": "pub4",
    "publisherName": "Hollow Crown Interactive",
    "releaseDate": "2027-01-01",
    "released": true,
-   "reviewCount": 64,
+   "reviewCount": 69,
    "reviewPct": 92,
    "saleReason": {
     "type": "launch"
@@ -6621,7 +6662,7 @@
   },
   {
    "basePrice": 498,
-   "chartScore": 92,
+   "chartScore": 95,
    "currentPrice": 423,
    "description": {
     "en": "Ring in the new year by descending a shrine dungeon of 108 wishes. Each floor grants a fortune, each bell toll reshuffles the halls, and every run ends with a wish written on an ema plaque.",
@@ -6634,12 +6675,12 @@
    "hue": 350,
    "id": "g118",
    "motif": "banner",
-   "popularity": 59,
+   "popularity": 61,
    "publisherId": "pub12",
    "publisherName": "黒曜石ソフトウェア",
    "releaseDate": "2027-01-01",
    "released": true,
-   "reviewCount": 57,
+   "reviewCount": 59,
    "reviewPct": 90,
    "saleReason": {
     "type": "launch"
@@ -6654,11 +6695,83 @@
     "single-player"
    ],
    "title": "初詣ダンジョン：鈴の音と108の願い"
+  },
+  {
+   "basePrice": 498,
+   "chartScore": 90,
+   "currentPrice": 398,
+   "description": {
+    "en": "Run a tiny shop on an old street corner that only repairs antique watches. Each watch stopped at its owner's most unforgettable moment; mend the gears, and hear a life story.",
+    "ja": "旧市街の角で、古い時計だけを直す小さな店を営もう。持ち込まれる時計はどれも、持ち主の忘れられない瞬間で止まっている。歯車を直し、人生の物語に耳を傾けよう。",
+    "zh": "在老街轉角經營一家只修舊錶的小店。每只送修的錶都停在主人最難忘的那一刻，修好齒輪，也聽完一段人生。"
+   },
+   "discountPct": 20,
+   "dlcCount": 1,
+   "genre": "sim",
+   "hue": 38,
+   "id": "g119",
+   "motif": "house",
+   "popularity": 58,
+   "publisherId": "pub16",
+   "publisherName": "青禾互動",
+   "releaseDate": "2027-01-02",
+   "released": true,
+   "reviewCount": 46,
+   "reviewPct": 93,
+   "saleReason": {
+    "type": "launch"
+   },
+   "sequelOf": null,
+   "seriesId": null,
+   "tags": [
+    "management",
+    "cozy",
+    "story-rich",
+    "single-player",
+    "hand-drawn"
+   ],
+   "title": "拾光修錶店"
+  },
+  {
+   "basePrice": 598,
+   "chartScore": 88,
+   "currentPrice": 508,
+   "description": {
+    "en": "Inside the kotatsu your grandmother left behind hides a letter meant to be sent in March. Spend the winter with her cat, visit the old friends named in the letter, and piece together a family secret.",
+    "ja": "祖母が残した炬燵の中に、三月に送るはずだった手紙が眠っていた。猫と冬を過ごし、手紙に記された旧友を訪ねて、家族の秘密を紐解こう。",
+    "zh": "祖母留下的炬燵裡，藏著一封約定三月寄出的信。與貓一起度過冬日，逐一拜訪信中提到的老朋友，拼湊家族的秘密。"
+   },
+   "discountPct": 15,
+   "dlcCount": 1,
+   "genre": "adventure",
+   "hue": 322,
+   "id": "g120",
+   "motif": "moon",
+   "popularity": 56,
+   "publisherId": "pub8",
+   "publisherName": "山茶花堂",
+   "releaseDate": "2027-01-02",
+   "released": true,
+   "reviewCount": 39,
+   "reviewPct": 91,
+   "saleReason": {
+    "type": "launch"
+   },
+   "sequelOf": null,
+   "seriesId": null,
+   "tags": [
+    "story-rich",
+    "cozy",
+    "female-protagonist",
+    "single-player",
+    "hand-drawn"
+   ],
+   "title": "猫と炬燵と三月の手紙"
   }
  ],
- "generatedAtMs": 1798799351644,
+ "generatedAtMs": 1798885699214,
  "nextSale": {
-  "daysUntil": 36,
+  "daysUntil": 35,
   "name": {
    "en": "Lunar New Year Sale",
    "ja": "春節セール",
@@ -6666,7 +6779,7 @@
   },
   "startsOn": "2027-02-06"
  },
- "nextUpdateAtMs": 1798885800000,
+ "nextUpdateAtMs": 1798972200000,
  "publisherSales": [
   {
    "endsOn": null,
@@ -6705,7 +6818,7 @@
    "publisherId": "pub1"
   },
   {
-   "endsOn": "2027-01-05",
+   "endsOn": "2027-01-08",
    "publisherId": "pub16"
   },
   {
@@ -6719,6 +6832,10 @@
   {
    "endsOn": "2027-01-06",
    "publisherId": "pub7"
+  },
+  {
+   "endsOn": "2027-01-08",
+   "publisherId": "pub8"
   }
  ],
  "publishers": [
@@ -6812,32 +6929,32 @@
  "updateReport": {
   "lines": {
    "en": [
-    "New releases: Hollow Crown Interactive's adventure The First Light Archive (launch sale -20%) and 黒曜石ソフトウェア's roguelike 初詣ダンジョン：鈴の音と108の願い (-15%) launch on New Year's Day, alongside the Vineyard of the Valley Season Pass (launch sale -20%).",
-    "The Hollow Crown Interactive celebration sale runs until Jan 7 with its complete collection boosted to an extra 30% off; the 黒曜石ソフトウェア sale is extended to Jan 7 and the roguelike collection is boosted to an extra 30% off.",
-    "Daily deals rotate: Dice of the Fallen God -75% and Prismatica -85%; yesterday's Ashes of the Ninth Legion and Labyrinth of Echoes move into the Winter Sale at -50% and -60%.",
-    "Winter Sale wave eight: Blade of the Hollow Moon deepens to -75% and カードバトラー・クロニクル to -55%. The Winter Sale runs until Jan 2 — 1 day left; the 蜜柑堂 and 山茶花堂 publisher sales have ended, their games move into the Winter Sale and their collection boosts end.",
-    "Launch sales end for 聖夜の灯台守 and Dungeon of the Sugarplum King, moving into the Winter Sale at -35% and -40%. A wave of new releases arrives on Jan 6."
+    "New releases: 青禾互動's management sim 拾光修錶店 (launch sale -20%) and 山茶花堂's adventure 猫と炬燵と三月の手紙 (-15%) launch this weekend, alongside the 除夕守歲人 Original Soundtrack (launch sale -20%).",
+    "The 山茶花堂 celebration sale runs until Jan 8 with its complete collection boosted to an extra 25% off; the 青禾互動 sale is extended to Jan 8 and the Cozy Management Collection is boosted to an extra 30% off.",
+    "Weekend deals arrive: Ashes of the Ninth Legion -70%, 千年樹の約束 -60%, and Labyrinth of Echoes -75%. Yesterday's daily deals Dice of the Fallen God and Prismatica move into the Winter Sale at -50% and -60%.",
+    "Winter Sale wave nine — and its final day: Crimson Valkyrie Protocol deepens to -65% and The Long Winter War to -60% before the sale ends tonight. The Paper Lantern Games publisher sale is also on its final day.",
+    "Launch sales end for 真夜中の図書室 and The Frozen River Lantern Festival, moving into the Winter Sale at -35% and -30%. Seven new releases arrive together on Jan 6."
    ],
    "ja": [
-    "新作発売：Hollow Crown Interactive のアドベンチャー『The First Light Archive』（発売記念セール -20%）と黒曜石ソフトウェアのローグライク『初詣ダンジョン：鈴の音と108の願い』（-15%）が元日に同時発売。Vineyard of the Valley のシーズンパス（-20%）も登場しました。",
-    "Hollow Crown Interactive の発売記念セールは1月7日まで、コンプリートコレクションは追加30%オフにブースト中。黒曜石ソフトウェアのセールは1月7日まで延長され、ローグライクコレクションも追加30%オフにブーストされました。",
-    "日替わりセール更新：Dice of the Fallen God -75%、Prismatica -85%。昨日の Ashes of the Ninth Legion と Labyrinth of Echoes はウィンターセール -50% と -60% へ移行しました。",
-    "ウィンターセール第8波：Blade of the Hollow Moon は -75%、カードバトラー・クロニクルは -55% に深化。ウィンターセールは1月2日まで、あと1日です。蜜柑堂と山茶花堂のパブリッシャーセールは終了し、対象作品はウィンターセールへ移行、コレクションのブーストも終了しました。",
-    "聖夜の灯台守と Dungeon of the Sugarplum King の発売記念セールが終了し、ウィンターセール -35% と -40% へ移行しました。1月6日には新作が集中発売します。"
+    "新作発売：青禾互動の経営シミュレーション『拾光修錶店』（発売記念セール -20%）と山茶花堂のアドベンチャー『猫と炬燵と三月の手紙』（-15%）が週末に同時発売。『除夕守歲人』のオリジナルサウンドトラック（-20%）も登場しました。",
+    "山茶花堂の発売記念セールは1月8日まで、コンプリートコレクションは追加25%オフにブースト中。青禾互動のセールは1月8日まで延長され、癒し経営コレクションも追加30%オフにブーストされました。",
+    "週末セール登場：Ashes of the Ninth Legion -70%、千年樹の約束 -60%、Labyrinth of Echoes -75%。日替わりセールの Dice of the Fallen God と Prismatica はウィンターセールへ移行し、それぞれ -50% と -60% です。",
+    "ウィンターセール第九波にして最終日：Crimson Valkyrie Protocol は -65%、The Long Winter War は -60% に深化。今夜の終了までにお見逃しなく。Paper Lantern Games のパブリッシャーセールも最終日です。",
+    "真夜中の図書室と The Frozen River Lantern Festival の発売記念セールが終了し、ウィンターセール -35% と -30% に移行しました。1月6日には新作7タイトルが集中発売されます。"
    ],
    "zh": [
-    "新作上架：Hollow Crown Interactive 的冒險《The First Light Archive》（上市特惠 -20%）與黒曜石ソフトウェア的 Roguelike《初詣ダンジョン：鈴の音と108の願い》（-15%）元旦同步發行；Vineyard of the Valley 季票也正式推出（上市特惠 -20%）。",
-    "Hollow Crown Interactive 新作紀念特賣開跑至 1 月 7 日，完整收藏包加碼至額外 30% 折扣；黒曜石ソフトウェア特賣延長至 1 月 7 日，Roguelike 合輯同步加碼至額外 30%。",
-    "每日特惠輪替：Dice of the Fallen God -75%、Prismatica -85%；昨日的 Ashes of the Ninth Legion 與 Labyrinth of Echoes 轉入冬季特賣，分別為 -50% 與 -60%。",
-    "冬季特賣第八波：Blade of the Hollow Moon 加深至 -75%、カードバトラー・クロニクル加深至 -55%。冬季特賣至 1 月 2 日，還剩 1 天；蜜柑堂與山茶花堂發行商特賣已結束，相關遊戲轉入冬季特賣，兩家收藏包加碼同步結束。",
-    "聖夜の灯台守與 Dungeon of the Sugarplum King 上市特惠結束，轉入冬季特賣 -35% 與 -40%。1 月 6 日將有多款新作集中發行，敬請期待。"
+    "新作上架：青禾互動的模擬經營《拾光修錶店》（上市特惠 -20%）與山茶花堂的冒險《猫と炬燵と三月の手紙》（-15%）週末同步發行；《除夕守歲人》原聲帶也正式推出（上市特惠 -20%）。",
+    "山茶花堂新作紀念特賣開跑至 1 月 8 日，完整收藏包加碼至額外 25% 折扣；青禾互動特賣延長至 1 月 8 日，療癒經營合輯同步加碼至額外 30%。",
+    "週末特惠登場：Ashes of the Ninth Legion -70%、千年樹の約束 -60%、Labyrinth of Echoes -75%；每日特惠的 Dice of the Fallen God 與 Prismatica 轉入冬季特賣，分別為 -50% 與 -60%。",
+    "冬季特賣第九波、也是最後一天：Crimson Valkyrie Protocol 加深至 -65%、The Long Winter War 加深至 -60%，今晚結束前把握機會。Paper Lantern Games 發行商特賣同樣進入最後一天。",
+    "真夜中の図書室與 The Frozen River Lantern Festival 上市特惠結束，轉入冬季特賣 -35% 與 -30%。1 月 6 日將有七款新作集中發行，敬請期待。"
    ]
   },
   "title": {
-   "en": "Jan 1 World Update: The First Light Archive and a New Year Shrine Dungeon",
-   "ja": "1月1日ワールド更新：夜明けのアーカイブと初詣ダンジョン",
-   "zh": "1 月 1 日世界更新：黎明檔案館與初詣地城"
+   "en": "Jan 2 World Update: The Clockmending Shop and a Letter by the Kotatsu",
+   "ja": "1月2日ワールド更新：時計修理店と炬燵猫の手紙",
+   "zh": "1 月 2 日世界更新：拾光修錶店與炬燵貓咪的信"
   }
  },
- "worldDate": "2027-01-01"
+ "worldDate": "2027-01-02"
 }
